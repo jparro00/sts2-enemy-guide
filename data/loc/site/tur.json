@@ -245,6 +245,10 @@
       "en": "Loading data...",
       "text": "Veriler yükleniyor..."
     },
+    "mod_next": {
+      "en": "Next",
+      "text": "Sıradaki"
+    },
     "mod_offline": {
       "en": "Spire Codex data unavailable",
       "text": "Spire Codex verileri kullanılamıyor"
@@ -264,6 +268,10 @@
     "mod_pop_out": {
       "en": "Pop out",
       "text": "Ayır"
+    },
+    "mod_seen": {
+      "en": "Already seen",
+      "text": "Zaten karşılaşıldı"
     },
     "mod_update": {
       "en": "Mod update available",

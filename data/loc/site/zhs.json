@@ -245,6 +245,10 @@
       "en": "Loading data...",
       "text": "正在加载数据……"
     },
+    "mod_next": {
+      "en": "Next",
+      "text": "下回合"
+    },
     "mod_offline": {
       "en": "Spire Codex data unavailable",
       "text": "无法获取Spire Codex数据"
@@ -264,6 +268,10 @@
     "mod_pop_out": {
       "en": "Pop out",
       "text": "弹出"
+    },
+    "mod_seen": {
+      "en": "Already seen",
+      "text": "已遭遇"
     },
     "mod_update": {
       "en": "Mod update available",

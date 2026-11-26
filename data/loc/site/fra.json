@@ -245,6 +245,10 @@
       "en": "Loading data...",
       "text": "Chargement des données..."
     },
+    "mod_next": {
+      "en": "Next",
+      "text": "Suivante"
+    },
     "mod_offline": {
       "en": "Spire Codex data unavailable",
       "text": "Données Spire Codex indisponibles"
@@ -264,6 +268,10 @@
     "mod_pop_out": {
       "en": "Pop out",
       "text": "Détacher"
+    },
+    "mod_seen": {
+      "en": "Already seen",
+      "text": "Déjà rencontré"
     },
     "mod_update": {
       "en": "Mod update available",

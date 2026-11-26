@@ -9482,6 +9482,29 @@
     "at": "2026-11-16"
    }
   },
+  "ui:mod_next": {
+   "text": "Nächste",
+   "en": "Next",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-26",
+   "review": {
+    "text": "Nächste",
+    "back": "Next (substantivized adjective, no noun: 'the next one'; form fits der/die/das after an article or plural without one, so gender/number not marked)",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-26"
+   }
+  },
   "ui:mod_offline": {
    "text": "Spire-Codex-Daten nicht verfügbar",
    "en": "Spire Codex data unavailable",
@@ -9595,6 +9618,29 @@
      "model": "claude-opus-5-5"
     },
     "at": "2026-11-16"
+   }
+  },
+  "ui:mod_seen": {
+   "text": "Bereits begegnet",
+   "en": "Already seen",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-26",
+   "review": {
+    "text": "Bereits begegnet",
+    "back": "Already encountered (met) (past participle, no gender/number marking; 'met', not 'seen')",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-26"
    }
   },
   "ui:mod_update": {

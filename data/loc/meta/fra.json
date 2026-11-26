@@ -9482,6 +9482,29 @@
     "at": "2026-11-16"
    }
   },
+  "ui:mod_next": {
+   "text": "Suivante",
+   "en": "Next",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-26",
+   "review": {
+    "text": "Suivante",
+    "back": "Next (feminine singular: 'the next [one, feminine noun]')",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-26"
+   }
+  },
   "ui:mod_offline": {
    "text": "Données Spire Codex indisponibles",
    "en": "Spire Codex data unavailable",
@@ -9595,6 +9618,29 @@
      "model": "claude-opus-5-5"
     },
     "at": "2026-11-16"
+   }
+  },
+  "ui:mod_seen": {
+   "text": "Déjà rencontré",
+   "en": "Already seen",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-26",
+   "review": {
+    "text": "Déjà rencontré",
+    "back": "Already encountered (met) (masculine singular past participle; 'met', not 'seen')",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-26"
    }
   },
   "ui:mod_update": {

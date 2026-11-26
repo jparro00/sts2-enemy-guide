@@ -245,6 +245,10 @@
       "en": "Loading data...",
       "text": "データを読み込み中……"
     },
+    "mod_next": {
+      "en": "Next",
+      "text": "次"
+    },
     "mod_offline": {
       "en": "Spire Codex data unavailable",
       "text": "Spire Codexのデータを取得できません"
@@ -264,6 +268,10 @@
     "mod_pop_out": {
       "en": "Pop out",
       "text": "ポップアウト"
+    },
+    "mod_seen": {
+      "en": "Already seen",
+      "text": "遭遇済み"
     },
     "mod_update": {
       "en": "Mod update available",

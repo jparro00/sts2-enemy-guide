@@ -9482,6 +9482,29 @@
     "at": "2026-11-16"
    }
   },
+  "ui:mod_next": {
+   "text": "다음",
+   "en": "Next",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-26",
+   "review": {
+    "text": "다음",
+    "back": "Next",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-26"
+   }
+  },
   "ui:mod_offline": {
    "text": "Spire Codex 데이터를 불러올 수 없음",
    "en": "Spire Codex data unavailable",
@@ -9595,6 +9618,29 @@
      "model": "claude-opus-5-5"
     },
     "at": "2026-11-16"
+   }
+  },
+  "ui:mod_seen": {
+   "text": "이미 조우함",
+   "en": "Already seen",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-26",
+   "review": {
+    "text": "이미 조우함",
+    "back": "Already encountered (have run into) [formal 'encounter', past tense]",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-26"
    }
   },
   "ui:mod_update": {

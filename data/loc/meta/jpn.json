@@ -9482,6 +9482,29 @@
     "at": "2026-11-16"
    }
   },
+  "ui:mod_next": {
+   "text": "次",
+   "en": "Next",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-26",
+   "review": {
+    "text": "次",
+    "back": "Next",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-26"
+   }
+  },
   "ui:mod_offline": {
    "text": "Spire Codexのデータを取得できません",
    "en": "Spire Codex data unavailable",
@@ -9595,6 +9618,29 @@
      "model": "claude-opus-5-5"
     },
     "at": "2026-11-16"
+   }
+  },
+  "ui:mod_seen": {
+   "text": "遭遇済み",
+   "en": "Already seen",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-26",
+   "review": {
+    "text": "遭遇済み",
+    "back": "Encountered already (encounter done) [formal 'encounter' as in an enemy encounter]",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-26"
    }
   },
   "ui:mod_update": {

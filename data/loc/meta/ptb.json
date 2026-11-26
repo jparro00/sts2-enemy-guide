@@ -9482,6 +9482,29 @@
     "at": "2026-11-16"
    }
   },
+  "ui:mod_next": {
+   "text": "Próximo",
+   "en": "Next",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-26",
+   "review": {
+    "text": "Próximo",
+    "back": "Next [masculine singular]",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-26"
+   }
+  },
   "ui:mod_offline": {
    "text": "Dados do Spire Codex indisponíveis",
    "en": "Spire Codex data unavailable",
@@ -9595,6 +9618,29 @@
      "model": "claude-opus-5-5"
     },
     "at": "2026-11-16"
+   }
+  },
+  "ui:mod_seen": {
+   "text": "Já encontrado",
+   "en": "Already seen",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-26",
+   "review": {
+    "text": "Já encontrado",
+    "back": "Already encountered (found/met) [masculine singular past participle]",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-26"
    }
   },
   "ui:mod_update": {
