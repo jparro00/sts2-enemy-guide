@@ -309,9 +309,9 @@ function renderEnemySection(key, collapsible, enc, current) {
     const note = m.notes ? ascensionText(m.notes) : '';
     const times = marks.filter(s => s === slugify(m.name)).length;
     const rowClass = [fx.dread ? 'dread-row' : '', times ? 'move-current' : ''].filter(Boolean).join(' ');
-    // On a page that marks moves, each row says which move it is: the in-game panel tags the one an enemy makes
-    // the turn after (its certain next move), which is mostly not a marked one
-    const moveAttr = current && current.length ? ` data-move="${key}:${slugify(m.name)}"` : '';
+    // On a page that can mark moves (given a list, even an empty one: a stunned enemy's move has no row), each row
+    // says which move it is: the in-game panel tags the one an enemy makes the turn after (its certain next move)
+    const moveAttr = current ? ` data-move="${key}:${slugify(m.name)}"` : '';
     return `
     <tr${rowClass ? ` class="${rowClass}"` : ''}${moveAttr}>
       <td><span class="intent-icons">${renderIntents(m.intent)}</span></td>
