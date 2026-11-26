@@ -309,8 +309,10 @@ function renderEnemySection(key, collapsible, enc, current) {
     const note = m.notes ? ascensionText(m.notes) : '';
     const times = marks.filter(s => s === slugify(m.name)).length;
     const rowClass = [fx.dread ? 'dread-row' : '', times ? 'move-current' : ''].filter(Boolean).join(' ');
+    // A marked row says which mark it is: the in-game panel tags some of them (an enemy's certain next move)
+    const markAttr = times ? ` data-mark="${key}:${slugify(m.name)}"` : '';
     return `
-    <tr${rowClass ? ` class="${rowClass}"` : ''}>
+    <tr${rowClass ? ` class="${rowClass}"` : ''}${markAttr}>
       <td><span class="intent-icons">${renderIntents(m.intent)}</span></td>
       <td><strong>${moveName(key, m)}</strong>${times > 1 ? `<span class="move-count">×${times}</span>` : ''}</td>
       <td>${fx.dread
