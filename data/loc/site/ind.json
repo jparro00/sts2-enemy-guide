@@ -245,6 +245,10 @@
       "en": "Loading data...",
       "text": "Memuat data..."
     },
+    "mod_next": {
+      "en": "Next",
+      "text": "Berikutnya"
+    },
     "mod_offline": {
       "en": "Spire Codex data unavailable",
       "text": "Data Spire Codex tidak tersedia"
@@ -264,6 +268,10 @@
     "mod_pop_out": {
       "en": "Pop out",
       "text": "Lepaskan"
+    },
+    "mod_seen": {
+      "en": "Already seen",
+      "text": "Sudah ditemui"
     },
     "mod_update": {
       "en": "Mod update available",
