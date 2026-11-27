@@ -784,6 +784,29 @@
     "at": "2026-11-16"
    }
   },
+  "text:After {m1}: Chooses randomly from {m2}, {m3}.": {
+   "text": "После действия {m1}: выбирает случайно: {m2}, {m3}.",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "page": "encounter fake-merchant",
+   "review": {
+    "text": "После действия {m1}: выбирает случайно: {m2}, {m3}.",
+    "back": "After the action {m1}: picks at random: {m2}, {m3}.",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
   "text:After {n1} stacks of Personal Hive: {m1} gains {n2} Strength instead.": {
    "text": "Когда «Личный улей» достигает {n1}: {m1} вместо этого дает {n2} силы.",
    "by": "engine",
@@ -4838,34 +4861,6 @@
    "review": {
     "text": "Прислужники, присоединившиеся во время боя, не получают ничего",
     "back": "Minions that join during combat get nothing",
-    "verdict": "ok",
-    "backBy": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5",
-     "translator": ""
-    },
-    "judge": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5"
-    },
-    "at": "2026-11-16"
-   }
-  },
-  "text:Mysterious Knight is a Flail Knight that starts with {n1} Stregnth and {n2} Plating and has {n3} HP.": {
-   "text": "Таинственный рыцарь — это Цепной рыцарь, который начинает бой с {n1} силы и {n2} панциря и имеет {n3} ОЗ.",
-   "by": "engine",
-   "engine": "claude-code",
-   "model": "claude-opus-5-5",
-   "at": "2026-11-16",
-   "page": "event the_lantern_key",
-   "terms": {
-    "monsters:MYSTERIOUS_KNIGHT.name": "Таинственный рыцарь",
-    "monsters:FLAIL_KNIGHT.name": "Цепной рыцарь",
-    "powers:PLATING_POWER.title": "Панцирь"
-   },
-   "review": {
-    "text": "Таинственный рыцарь — это Цепной рыцарь, который начинает бой с {n1} силы и {n2} панциря и имеет {n3} ОЗ.",
-    "back": "The Mysterious Knight is a Chain Knight [Цепной рыцарь] that starts combat with {n1} Strength and {n2} Plating/Armor [панцирь] and has {n3} HP.",
     "verdict": "ok",
     "backBy": {
      "engine": "claude-code",

@@ -177,6 +177,29 @@ function encountersWithEnemy(enemyKey) {
   return found;
 }
 
+// An encounter by its Key, in whatever zone and category it is, or null
+function encounterByKey(key) {
+  const at = slugToEncounter[key];
+  return at ? (encounters[at.act][at.cat] || []).find(e => e.key === key) || null : null;
+}
+
+// The fights an event leads to (events.csv Fights: encounters of Category "event")
+function eventFights(ev) {
+  return (ev.fights || []).map(encounterByKey).filter(Boolean);
+}
+
+// fn()'s HTML scaled as fight `enc`: getActMultiplier reads the act and category from openPanelInfo, and an event
+// panel's fights scale in their own act (the event's panel has none)
+function inFightScaling(enc, fn) {
+  const saved = openPanelInfo;
+  openPanelInfo = Object.assign({}, saved, { act: enc.zone, cat: enc.cat });
+  try {
+    return fn();
+  } finally {
+    openPanelInfo = saved;
+  }
+}
+
 // Zones whose non-boss fights include the enemy (where a Dominion can reach it)
 function enemyFightZones(enemyKey) {
   return [...new Set(encountersWithEnemy(enemyKey).filter(e => e.cat !== 'boss').map(e => e.zone))];

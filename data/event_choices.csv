@@ -74,7 +74,7 @@ lost_wisp,Capture the Wisp,Add [red]Decay[/red] to your [gold]Deck[/gold]. Obtai
 lost_wisp,Search the Nearby Area,Gain [blue]45-75[/blue] [gold]Gold[/gold].,,,INITIAL.SEARCH,Gold=45-75
 spirit_grafter,Let It In,Heal [green]25[/green] HP. Add [gold]Metamorphosis[/gold] to your [gold]Deck[/gold].,,metamorphosis,INITIAL.LET_IT_IN,LetItInHealAmount=25
 spirit_grafter,Rejection,Lose [red]10[/red] HP. [gold]Upgrade[/gold] a card.,,,INITIAL.REJECTION,RejectionHpLoss=10
-the_lantern_key,Keep the Key,Fight to obtain the Key.,Initiates a fight with Mysterious Knight that gives normal rewards in addition to the Lantern Key,"lantern_key,strength,plating",INITIAL.KEEP_THE_KEY,
+the_lantern_key,Keep the Key,Fight to obtain the Key.,Initiates a fight with Mysterious Knight that gives normal rewards in addition to the Lantern Key,lantern_key,INITIAL.KEEP_THE_KEY,
 the_lantern_key,Return the Key,Gain [blue]100[/blue] [gold]Gold[/gold].,,,INITIAL.RETURN_THE_KEY,Gold=100
 zen_weaver,Arachnid Acupuncture,Pay [red]250[/red] [gold]Gold[/gold]. Remove [blue]2[/blue] cards from your [gold]Deck[/gold].,,,INITIAL.ARACHNID_ACUPUNCTURE,ArachnidAcupunctureCost=250
 zen_weaver,Breathing Techniques,Pay [red]25[/red] [gold]Gold[/gold]. Add an [gold]Enlightenment[/gold] to your [gold]Deck[/gold].,,enlightenment,INITIAL.BREATHING_TECHNIQUES,BreathingTechniquesCost=25

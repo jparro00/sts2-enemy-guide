@@ -7,9 +7,7 @@ monster,BIG_DUMMY,
 monster,BYRDINE_MONSTER,
 monster,BYRDPIP,
 monster,DEPRECATED_MONSTER,deprecated in the game
-monster,FAKE_MERCHANT_MONSTER,
 monster,MULTI_ATTACK_MOVE_MONSTER,test monster
-monster,MYSTERIOUS_KNIGHT,
 monster,ONE_HP_MONSTER,test monster
 monster,OSTY,
 monster,PAELS_LEGION,
@@ -38,8 +36,6 @@ encounter,BATTLEWORN_DUMMY_EVENT_V2_ENCOUNTER,event fight
 encounter,BATTLEWORN_DUMMY_EVENT_V3_ENCOUNTER,event fight
 encounter,DENSE_VEGETATION_EVENT_ENCOUNTER,event fight
 encounter,DEPRECATED_ENCOUNTER,deprecated in the game
-encounter,FAKE_MERCHANT_EVENT_ENCOUNTER,event fight
-encounter,MYSTERIOUS_KNIGHT_EVENT_ENCOUNTER,event fight
 encounter,PUNCH_OFF_EVENT_ENCOUNTER,event fight
 encounter,THE_ARCHITECT_EVENT_ENCOUNTER,event fight
 event,DARV,Ancient

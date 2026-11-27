@@ -286,3 +286,10 @@ waterfall-giant,Ram,Damage 10 (11); Gain 3 {steam_eruption},,"attack, buff",,Dam
 waterfall-giant,Siphon,Heal 10 (A8 15)*; Gain 3 {steam_eruption},,"heal, buff",,Heal 15*; Gain 4 {steam_eruption},,SIPHON_MOVE
 waterfall-giant,Pressure Gun,Damage 20 (23) + 5*N; N = # of times this move was used; Gain 3 {steam_eruption},,"attack, buff",,Damage 23 + 5*N; N = # of times this move was used; Gain 4 {steam_eruption},,PRESSURE_GUN_MOVE
 waterfall-giant,Pressure Up,Damage 13 (14); Gain 3 {steam_eruption},,"attack, buff",,Damage 14; Gain 4 {steam_eruption},,PRESSURE_UP_MOVE
+fake-merchant,Swipe,Damage 13 (15),,attack,Cannot repeat.,,,SWIPE_MOVE
+fake-merchant,Spew Coins,Damage 2x8,,multi_attack,Cannot repeat.,,,SPEW_COINS_MOVE
+fake-merchant,Throw Relic,Damage 9 (10); Apply 1 {frail},,"attack, debuff",Cannot repeat.,,,THROW_RELIC_MOVE
+fake-merchant,Enrage,Gain 2 {strength},,buff,3-turn cooldown.,,,ENRAGE_MOVE
+mysterious-knight,Ram,Damage 15 (17),,attack,Max 2 in a row.,,,RAM_MOVE
+mysterious-knight,War Chant,Gain 3 {strength},,buff,Cannot repeat.,,,WAR_CHANT
+mysterious-knight,Flail,Damage 9x2 (10x2),,multi_attack,Max 2 in a row.,,,FLAIL_MOVE

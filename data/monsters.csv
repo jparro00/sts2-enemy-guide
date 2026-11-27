@@ -158,3 +158,8 @@ kin-follower,Kin Follower,58 - 59 (62 - 63),Cycles <Quick Slash> → <Boomerang>
 vantom,Vantom,173 (183),Cycles <Ink Blot> → <Inky Lance> → <Dismember> → <Prepare>.,,slippery,{slippery} 8 (A8 9),,,,,{slippery} 11,,VANTOM,
 waterfall-giant,Waterfall Giant,240 (250),"Opens with <Pressurize>.
 Then cycles <Stomp> → <Ram> → <Siphon> → <Pressure Gun> → <Pressure Up>.",[info] Heal is multiplied by player count in co-op.,steam_eruption,,,,,,,,WATERFALL_GIANT,
+fake-merchant,The Merchant???,165 (175),"Opens with <Swipe>.
+Then chooses randomly from all moves.
+After <Throw Relic>: Chooses randomly from <Swipe>, <Spew Coins>.",,,,,,,,,,FAKE_MERCHANT_MONSTER,
+mysterious-knight,Mysterious Knight,101 (108),"Opens with <Ram>.
+Then chooses randomly from <War Chant>, <Flail>, <Ram>.",,strength; plating,{strength} 6 and {plating} 6,,,,,,,MYSTERIOUS_KNIGHT,

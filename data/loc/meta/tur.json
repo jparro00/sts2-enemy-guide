@@ -784,6 +784,29 @@
     "at": "2026-11-16"
    }
   },
+  "text:After {m1}: Chooses randomly from {m2}, {m3}.": {
+   "text": "{m1} sonrası: {m2}, {m3} arasından rastgele seçer.",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "page": "encounter fake-merchant",
+   "review": {
+    "text": "{m1} sonrası: {m2}, {m3} arasından rastgele seçer.",
+    "back": "After {m1}: picks randomly from among {m2}, {m3}.",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
   "text:After {n1} stacks of Personal Hive: {m1} gains {n2} Strength instead.": {
    "text": "{n1} Kişisel Kovan yığınından sonra: {m1} hamlesi bunun yerine {n2} Kuvvet verir.",
    "by": "engine",
@@ -4838,34 +4861,6 @@
    "review": {
     "text": "Savaşın ortasında katılan yancılar bunu elde etmez",
     "back": "Sidekicks/minions (yancılar) that join mid-combat do not gain this",
-    "verdict": "ok",
-    "backBy": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5",
-     "translator": ""
-    },
-    "judge": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5"
-    },
-    "at": "2026-11-16"
-   }
-  },
-  "text:Mysterious Knight is a Flail Knight that starts with {n1} Stregnth and {n2} Plating and has {n3} HP.": {
-   "text": "Gizemli Şövalye, {n1} Kuvvet ve {n2} Zırh ile başlayan ve {n3} CP'si olan bir Gürzlü Şövalye'dir.",
-   "by": "engine",
-   "engine": "claude-code",
-   "model": "claude-opus-5-5",
-   "at": "2026-11-16",
-   "page": "event the_lantern_key",
-   "terms": {
-    "monsters:MYSTERIOUS_KNIGHT.name": "Gizemli Şövalye",
-    "monsters:FLAIL_KNIGHT.name": "Gürzlü Şövalye",
-    "powers:PLATING_POWER.title": "Zırh"
-   },
-   "review": {
-    "text": "Gizemli Şövalye, {n1} Kuvvet ve {n2} Zırh ile başlayan ve {n3} CP'si olan bir Gürzlü Şövalye'dir.",
-    "back": "Mysterious Knight is a Mace Knight (Gürzlü Şövalye) that starts with {n1} Strength and {n2} Armor (Zırh) and has {n3} HP.",
     "verdict": "ok",
     "backBy": {
      "engine": "claude-code",

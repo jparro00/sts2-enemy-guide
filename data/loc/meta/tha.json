@@ -772,6 +772,29 @@
     "at": "2026-11-16"
    }
   },
+  "text:After {m1}: Chooses randomly from {m2}, {m3}.": {
+   "text": "หลัง {m1}: สุ่มเลือกจาก {m2}, {m3}",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "page": "encounter fake-merchant",
+   "review": {
+    "text": "หลัง {m1}: สุ่มเลือกจาก {m2}, {m3}",
+    "back": "After {m1}: randomly picks from {m2}, {m3}",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
   "text:After {n1} stacks of Personal Hive: {m1} gains {n2} Strength instead.": {
    "text": "เมื่อมี Personal Hive ถึง {n1}: {m1} จะได้รับ {n2} ความแข็งแรงแทน",
    "by": "engine",
@@ -4782,33 +4805,6 @@
    "review": {
     "text": "ลูกน้องที่เข้าร่วมระหว่างการต่อสู้จะไม่ได้รับ",
     "back": "Minions that join during combat do not receive it",
-    "verdict": "ok",
-    "backBy": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5",
-     "translator": ""
-    },
-    "judge": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5"
-    },
-    "at": "2026-11-16"
-   }
-  },
-  "text:Mysterious Knight is a Flail Knight that starts with {n1} Stregnth and {n2} Plating and has {n3} HP.": {
-   "text": "อัศวินปริศนาคือ Flail Knight ที่เริ่มต้นด้วย {n1} ความแข็งแรง และ {n2} เกราะโลหะ โดยมี {n3} HP",
-   "by": "engine",
-   "engine": "claude-code",
-   "model": "claude-opus-5-5",
-   "at": "2026-11-16",
-   "page": "event the_lantern_key",
-   "terms": {
-    "monsters:MYSTERIOUS_KNIGHT.name": "อัศวินปริศนา",
-    "powers:PLATING_POWER.title": "เกราะโลหะ"
-   },
-   "review": {
-    "text": "อัศวินปริศนาคือ Flail Knight ที่เริ่มต้นด้วย {n1} ความแข็งแรง และ {n2} เกราะโลหะ โดยมี {n3} HP",
-    "back": "The Mysterious Knight is a Flail Knight that starts with {n1} Strength and {n2} Metallicize (lit. 'metal armor'), with {n3} HP",
     "verdict": "ok",
     "backBy": {
      "engine": "claude-code",

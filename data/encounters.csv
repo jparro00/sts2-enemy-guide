@@ -79,3 +79,5 @@ soul-nexus,3,Glory,elite,Soul Nexus,soul-nexus,,💜,,,,,,,,SOUL_NEXUS_ELITE
 aeonglass,3,Glory,boss,Aeonglass,aeonglass,,⏳,,,,,"At the start of your turn, add 1 Wither to the top of your Draw Pile",,,AEONGLASS_BOSS
 queen,3,Glory,boss,Queen,queen;torch-head-amalgam,2 enemies,👑,,queen.webp,,,"At the start of turn 2, gain 3 {weak}, 3 {vulnerable} and 3 {frail}",,,QUEEN_BOSS
 test-subject,3,Glory,boss,Test Subject,test-subject-stage-1;test-subject-stage-2;test-subject-stage-3,,🧪,,test-subject.webp,,,All enemies gain 3 {strength},{strength} 3,,TEST_SUBJECT_BOSS
+fake-merchant,"2,3",Shared,event,The Merchant???,fake-merchant,,💰,,,,,,,,FAKE_MERCHANT_EVENT_ENCOUNTER
+mysterious-knight,2,Hive,event,Mysterious Knight,mysterious-knight,,🗝️,,,,,,,,MYSTERIOUS_KNIGHT_EVENT_ENCOUNTER

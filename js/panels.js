@@ -222,12 +222,13 @@ function buildSearchResultsHtml(q) {
     }
   }
 
-  // Also search events
+  // Also search events, by name or by the enemies of their fights (an event's fight has no card of its own)
   const eventMatches = [];
   for (const act in eventsData) {
     if (hiddenZones.includes(act)) continue;
     for (const ev of eventsData[act]) {
-      if (nameMatches(ev.name, eventCardName(ev), q)) {
+      const fightMatch = eventFights(ev).some(enc => enc.enemies.some(k => nameMatches(enemyDatabase[k] ? enemyDatabase[k].name : k, enemyName(k), q)));
+      if (nameMatches(ev.name, eventCardName(ev), q) || fightMatch) {
         eventMatches.push({ ev, zone: act });
       }
     }
@@ -376,6 +377,11 @@ function renderEnemySection(key, collapsible, enc, current) {
 // encounter's list are ignored, and none valid means the whole list.
 // `current`: marked moves (see renderEnemySection).
 function buildEncounterPanelBody(enc, encounterKey, picks, current) {
+  return encounterBodyHtml(enc, encounterKey, picks, current) + panelFeedbackLink();
+}
+
+// An encounter panel's content without the feedback link (an event panel shows its fights with it)
+function encounterBodyHtml(enc, encounterKey, picks, current) {
   const enemies = enc ? encounterEnemies(enc) : [];
   const uniqueEnemies = enemies.filter((key, idx, arr) => arr.indexOf(key) === idx);
   const picked = uniqueEnemies.filter(key => (picks || []).includes(key));
@@ -395,9 +401,9 @@ function buildEncounterPanelBody(enc, encounterKey, picks, current) {
     const sections = shown
       .map(key => renderEnemySection(key, collapsible, enc, current))
       .join('');
-    return compositionHtml + sections + panelFeedbackLink();
+    return compositionHtml + sections;
   }
-  return compositionHtml + renderEnemySection(encounterKey, false, undefined, current) + panelFeedbackLink();
+  return compositionHtml + renderEnemySection(encounterKey, false, undefined, current);
 }
 
 // One tile per pool enemy; toggleEncounterEnemy lives in ui.js. With nothing
@@ -521,6 +527,9 @@ function buildEventPanelBody(ev, choices) {
   const allRefKeys = [...new Set(choices.filter(c => c.references).flatMap(c => c.references.split(',').map(s => s.trim())).filter(Boolean))];
   const refsHtml = renderReferenceSections(allRefKeys);
 
+  // The event's fights: their enemies as the fight's own panel shows them
+  const fightsHtml = eventFights(ev).map(enc => inFightScaling(enc, () => encounterBodyHtml(enc, enc.key))).join('');
+
   return `
     <div class="enemy-section">
       <div class="enemy-section-header">
@@ -534,6 +543,6 @@ function buildEventPanelBody(ev, choices) {
       ${notesHtml}
       ${refsHtml}
     </div>
-    ${panelFeedbackLink()}
+    ${fightsHtml}${panelFeedbackLink()}
   `;
 }

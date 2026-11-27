@@ -138,7 +138,9 @@ function buildDataStructures(texts) {
       gameIds: gameIdList(ev.GameIds),
       gameLore: gameIdList(ev.GameLore),   // the game pages the lore is (js/i18n.js eventLorePages)
       panelName: ev.PanelName || '',   // the panel's title where it shows more than Name: js/i18n.js eventName
-      gameVars: ev.GameVars || ''
+      gameVars: ev.GameVars || '',
+      // encounter Keys of the event's fights (Category "event"): its panel shows their enemies
+      fights: ev.Fights ? ev.Fights.split(';').map(s => s.trim()).filter(Boolean) : []
     });
   }
 

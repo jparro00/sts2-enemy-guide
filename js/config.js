@@ -89,6 +89,8 @@ const ACTS = [
 // Event-only pseudo-zone (events.csv Act column may also be "Shared")
 // Labels: data/loc/site/eng.json zone_shared, cat_<key> (tab) and cat_<key>_title (section heading)
 const SHARED_ZONE = { key: 'shared', csvName: 'Shared' };
+// encounters.csv may also use Category "event" (a fight an event starts): it has no tab or act page, its event's
+// panel shows it (events.csv Fights)
 const ENCOUNTER_CATS = [{ key: 'easy' }, { key: 'hard' }, { key: 'elite' }, { key: 'boss' }];
 
 // Languages the site and the in-game panel can show: the game's languages (LocManager), in its order, but Arabic

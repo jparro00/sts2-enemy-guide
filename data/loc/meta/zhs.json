@@ -784,6 +784,29 @@
     "at": "2026-11-16"
    }
   },
+  "text:After {m1}: Chooses randomly from {m2}, {m3}.": {
+   "text": "{m1}之后：从{m2}、{m3}中随机选择。",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "page": "encounter fake-merchant",
+   "review": {
+    "text": "{m1}之后：从{m2}、{m3}中随机选择。",
+    "back": "After {m1}: randomly select from {m2}, {m3}.",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
   "text:After {n1} stacks of Personal Hive: {m1} gains {n2} Strength instead.": {
    "text": "人体蜂房达到{n1}层后：{m1}改为获得{n2}点力量。",
    "by": "engine",
@@ -4838,34 +4861,6 @@
    "review": {
     "text": "战斗中途加入的爪牙不获得",
     "back": "Minions that join mid-combat do not gain",
-    "verdict": "ok",
-    "backBy": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5",
-     "translator": ""
-    },
-    "judge": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5"
-    },
-    "at": "2026-11-16"
-   }
-  },
-  "text:Mysterious Knight is a Flail Knight that starts with {n1} Stregnth and {n2} Plating and has {n3} HP.": {
-   "text": "神秘骑士是一名连枷骑士，初始拥有{n1}点力量和{n2}层覆甲，生命值为{n3}。",
-   "by": "engine",
-   "engine": "claude-code",
-   "model": "claude-opus-5-5",
-   "at": "2026-11-16",
-   "page": "event the_lantern_key",
-   "terms": {
-    "monsters:MYSTERIOUS_KNIGHT.name": "神秘骑士",
-    "monsters:FLAIL_KNIGHT.name": "连枷骑士",
-    "powers:PLATING_POWER.title": "覆甲"
-   },
-   "review": {
-    "text": "神秘骑士是一名连枷骑士，初始拥有{n1}点力量和{n2}层覆甲，生命值为{n3}。",
-    "back": "The Mysterious Knight is a Flail Knight, starting with {n1} Strength and {n2} Plating, with {n3} HP.",
     "verdict": "ok",
     "backBy": {
      "engine": "claude-code",
