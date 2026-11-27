@@ -269,6 +269,246 @@
       "en": "Pop out",
       "text": "Lepaskan"
     },
+    "mod_req_ancient": {
+      "en": "Not with {name}",
+      "text": "Tidak dengan {name}"
+    },
+    "mod_req_ancient_tip": {
+      "en": "Can't appear when this act's Ancient is {name}",
+      "text": "Tidak bisa muncul jika Ancient Babak ini adalah {name}"
+    },
+    "mod_req_basic": {
+      "en": "Basic card",
+      "text": "Kartu Awalan"
+    },
+    "mod_req_basic_ally": {
+      "en": "A teammate needs a removable Basic card",
+      "text": "Pemain lain butuh kartu Awalan yang bisa dibuang"
+    },
+    "mod_req_basic_tip": {
+      "en": "Needs a removable Basic card",
+      "text": "Butuh kartu Awalan yang bisa dibuang"
+    },
+    "mod_req_defends": {
+      "en": "{n} Defend",
+      "text": "{n} Tahan"
+    },
+    "mod_req_defends_ally": {
+      "en": "A teammate needs {n} removable Basic Defends",
+      "text": "Pemain lain butuh {n} Tahan Awalan yang bisa dibuang"
+    },
+    "mod_req_defends_tip": {
+      "en": "Needs {n} removable Basic Defends",
+      "text": "Butuh {n} Tahan Awalan yang bisa dibuang"
+    },
+    "mod_req_exhaust": {
+      "en": "Exhaust card",
+      "text": "Kartu Hangus"
+    },
+    "mod_req_exhaust_ally": {
+      "en": "A teammate needs a card with Exhaust",
+      "text": "Pemain lain butuh kartu dengan Hangus"
+    },
+    "mod_req_exhaust_tip": {
+      "en": "Needs a card with Exhaust",
+      "text": "Butuh kartu dengan Hangus"
+    },
+    "mod_req_floor": {
+      "en": "Floor {n}+",
+      "text": "Lantai {n}+"
+    },
+    "mod_req_floor_tip": {
+      "en": "Appears from floor {n}",
+      "text": "Muncul mulai lantai {n}"
+    },
+    "mod_req_gold": {
+      "en": "{n} Gold",
+      "text": "{n} Emas"
+    },
+    "mod_req_gold_ally": {
+      "en": "A teammate needs {n} Gold",
+      "text": "Pemain lain butuh {n} Emas"
+    },
+    "mod_req_gold_or_foul_tip": {
+      "en": "Needs {n} Gold or a Foul Potion",
+      "text": "Butuh {n} Emas atau Ramuan Busuk"
+    },
+    "mod_req_gold_tip": {
+      "en": "Needs {n} Gold",
+      "text": "Butuh {n} Emas"
+    },
+    "mod_req_hp": {
+      "en": "{n} HP",
+      "text": "{n} HP"
+    },
+    "mod_req_hp_ally": {
+      "en": "A teammate needs {n} HP",
+      "text": "Pemain lain butuh {n} HP"
+    },
+    "mod_req_hp_max": {
+      "en": "≤{n}% HP",
+      "text": "≤{n}% HP"
+    },
+    "mod_req_hp_max_ally": {
+      "en": "A teammate needs HP at or below {n}% of Max HP",
+      "text": "Pemain lain butuh HP paling banyak {n}% dari HP Maksimal"
+    },
+    "mod_req_hp_max_tip": {
+      "en": "Needs HP at or below {n}% of Max HP",
+      "text": "Butuh HP paling banyak {n}% dari HP Maksimal"
+    },
+    "mod_req_hp_tip": {
+      "en": "Needs {n} HP",
+      "text": "Butuh {n} HP"
+    },
+    "mod_req_lantern": {
+      "en": "Lantern Key",
+      "text": "Kunci Lentera"
+    },
+    "mod_req_lantern_tip": {
+      "en": "Appears in Act 3's first ? room with the Lantern Key",
+      "text": "Muncul di ruang Misteri (?) pertama Babak 3 dengan Kunci Lentera"
+    },
+    "mod_req_locked": {
+      "en": "Locked",
+      "text": "Terkunci"
+    },
+    "mod_req_locked_tip": {
+      "en": "Can't appear right now",
+      "text": "Tidak bisa muncul sekarang"
+    },
+    "mod_req_or_foul": {
+      "en": "or Foul Potion",
+      "text": "atau Ramuan Busuk"
+    },
+    "mod_req_perfect_fit": {
+      "en": "Perfect Fit card",
+      "text": "Kartu untuk “Sangat Pas”"
+    },
+    "mod_req_perfect_fit_ally": {
+      "en": "A teammate needs a card that can take Perfect Fit",
+      "text": "Pemain lain butuh kartu yang bisa diberi Efek Sangat Pas"
+    },
+    "mod_req_perfect_fit_tip": {
+      "en": "Needs a card that can take Perfect Fit",
+      "text": "Butuh kartu yang bisa diberi Efek Sangat Pas"
+    },
+    "mod_req_pet": {
+      "en": "Has event pet",
+      "text": "Punya peliharaan event"
+    },
+    "mod_req_pet_ally": {
+      "en": "Can't appear while a teammate has an event pet",
+      "text": "Tidak bisa muncul selama pemain lain punya peliharaan event"
+    },
+    "mod_req_pet_tip": {
+      "en": "Can't appear while you have an event pet",
+      "text": "Tidak bisa muncul selama kamu punya peliharaan event"
+    },
+    "mod_req_potion": {
+      "en": "1 Potion",
+      "text": "1 Ramuan"
+    },
+    "mod_req_potion_ally": {
+      "en": "A teammate needs a potion",
+      "text": "Pemain lain butuh sebuah ramuan"
+    },
+    "mod_req_potion_tip": {
+      "en": "Needs a potion",
+      "text": "Butuh sebuah ramuan"
+    },
+    "mod_req_potions": {
+      "en": "{n} Potions",
+      "text": "{n} Ramuan"
+    },
+    "mod_req_potions_ally": {
+      "en": "A teammate needs {n} potions",
+      "text": "Pemain lain butuh {n} ramuan"
+    },
+    "mod_req_potions_tip": {
+      "en": "Needs {n} potions",
+      "text": "Butuh {n} ramuan"
+    },
+    "mod_req_relic": {
+      "en": "1 Relic",
+      "text": "1 Pusaka"
+    },
+    "mod_req_relic_ally": {
+      "en": "A teammate needs a tradable relic",
+      "text": "Pemain lain butuh pusaka yang bisa ditukar"
+    },
+    "mod_req_relic_tip": {
+      "en": "Needs a tradable relic",
+      "text": "Butuh pusaka yang bisa ditukar"
+    },
+    "mod_req_relics": {
+      "en": "{n} Relics",
+      "text": "{n} Pusaka"
+    },
+    "mod_req_relics_ally": {
+      "en": "A teammate needs {n} tradable relics",
+      "text": "Pemain lain butuh {n} pusaka yang bisa ditukar"
+    },
+    "mod_req_relics_tip": {
+      "en": "Needs {n} tradable relics",
+      "text": "Butuh {n} pusaka yang bisa ditukar"
+    },
+    "mod_req_removable": {
+      "en": "Removable card",
+      "text": "Kartu yang bisa dibuang"
+    },
+    "mod_req_removable_ally": {
+      "en": "A teammate needs a removable card",
+      "text": "Pemain lain butuh kartu yang bisa dibuang"
+    },
+    "mod_req_removable_tip": {
+      "en": "Needs a removable card",
+      "text": "Butuh kartu yang bisa dibuang"
+    },
+    "mod_req_solo": {
+      "en": "Solo only",
+      "text": "Hanya solo"
+    },
+    "mod_req_solo_tip": {
+      "en": "Single-player only",
+      "text": "Hanya Pemain Tunggal"
+    },
+    "mod_req_spiral": {
+      "en": "Spiral card",
+      "text": "Kartu untuk “Spiral”"
+    },
+    "mod_req_spiral_ally": {
+      "en": "A teammate needs a card that can take Spiral",
+      "text": "Pemain lain butuh kartu yang bisa diberi Efek Spiral"
+    },
+    "mod_req_spiral_tip": {
+      "en": "Needs a card that can take Spiral",
+      "text": "Butuh kartu yang bisa diberi Efek Spiral"
+    },
+    "mod_req_strikes": {
+      "en": "{n} Strike",
+      "text": "{n} Tebas"
+    },
+    "mod_req_strikes_ally": {
+      "en": "A teammate needs {n} removable Basic Strikes",
+      "text": "Pemain lain butuh {n} Tebas Awalan yang bisa dibuang"
+    },
+    "mod_req_strikes_tip": {
+      "en": "Needs {n} removable Basic Strikes",
+      "text": "Butuh {n} Tebas Awalan yang bisa dibuang"
+    },
+    "mod_req_transform": {
+      "en": "{n} Transformable",
+      "text": "{n} Bisa Ditransformasi"
+    },
+    "mod_req_transform_ally": {
+      "en": "A teammate needs {n} transformable cards",
+      "text": "Pemain lain butuh {n} kartu yang bisa ditransformasi"
+    },
+    "mod_req_transform_tip": {
+      "en": "Needs {n} transformable cards",
+      "text": "Butuh {n} kartu yang bisa ditransformasi"
+    },
     "mod_seen": {
       "en": "Already seen",
       "text": "Sudah ditemui"

@@ -269,6 +269,246 @@
       "en": "Pop out",
       "text": "창 분리"
     },
+    "mod_req_ancient": {
+      "en": "Not with {name}",
+      "text": "{name}일 때 불가"
+    },
+    "mod_req_ancient_tip": {
+      "en": "Can't appear when this act's Ancient is {name}",
+      "text": "이번 막의 고대의 존재가 {name}일 때는 등장할 수 없습니다"
+    },
+    "mod_req_basic": {
+      "en": "Basic card",
+      "text": "기본 카드"
+    },
+    "mod_req_basic_ally": {
+      "en": "A teammate needs a removable Basic card",
+      "text": "다른 플레이어에게 제거할 수 있는 기본 카드가 필요합니다"
+    },
+    "mod_req_basic_tip": {
+      "en": "Needs a removable Basic card",
+      "text": "제거할 수 있는 기본 카드가 필요합니다"
+    },
+    "mod_req_defends": {
+      "en": "{n} Defend",
+      "text": "수비 {n}장"
+    },
+    "mod_req_defends_ally": {
+      "en": "A teammate needs {n} removable Basic Defends",
+      "text": "다른 플레이어에게 제거할 수 있는 기본 수비가 {n}장 필요합니다"
+    },
+    "mod_req_defends_tip": {
+      "en": "Needs {n} removable Basic Defends",
+      "text": "제거할 수 있는 기본 수비가 {n}장 필요합니다"
+    },
+    "mod_req_exhaust": {
+      "en": "Exhaust card",
+      "text": "소멸 카드"
+    },
+    "mod_req_exhaust_ally": {
+      "en": "A teammate needs a card with Exhaust",
+      "text": "다른 플레이어에게 소멸 카드가 필요합니다"
+    },
+    "mod_req_exhaust_tip": {
+      "en": "Needs a card with Exhaust",
+      "text": "소멸 카드가 필요합니다"
+    },
+    "mod_req_floor": {
+      "en": "Floor {n}+",
+      "text": "{n}층 이상"
+    },
+    "mod_req_floor_tip": {
+      "en": "Appears from floor {n}",
+      "text": "{n}층부터 등장합니다"
+    },
+    "mod_req_gold": {
+      "en": "{n} Gold",
+      "text": "{n} 골드"
+    },
+    "mod_req_gold_ally": {
+      "en": "A teammate needs {n} Gold",
+      "text": "다른 플레이어에게 골드가 {n} 필요합니다"
+    },
+    "mod_req_gold_or_foul_tip": {
+      "en": "Needs {n} Gold or a Foul Potion",
+      "text": "골드 {n} 또는 역겨운 포션이 필요합니다"
+    },
+    "mod_req_gold_tip": {
+      "en": "Needs {n} Gold",
+      "text": "골드가 {n} 필요합니다"
+    },
+    "mod_req_hp": {
+      "en": "{n} HP",
+      "text": "체력 {n}"
+    },
+    "mod_req_hp_ally": {
+      "en": "A teammate needs {n} HP",
+      "text": "다른 플레이어에게 체력이 {n} 필요합니다"
+    },
+    "mod_req_hp_max": {
+      "en": "≤{n}% HP",
+      "text": "체력 ≤{n}%"
+    },
+    "mod_req_hp_max_ally": {
+      "en": "A teammate needs HP at or below {n}% of Max HP",
+      "text": "다른 플레이어의 체력이 최대 체력의 {n}% 이하여야 합니다"
+    },
+    "mod_req_hp_max_tip": {
+      "en": "Needs HP at or below {n}% of Max HP",
+      "text": "체력이 최대 체력의 {n}% 이하여야 합니다"
+    },
+    "mod_req_hp_tip": {
+      "en": "Needs {n} HP",
+      "text": "체력이 {n} 필요합니다"
+    },
+    "mod_req_lantern": {
+      "en": "Lantern Key",
+      "text": "랜턴 열쇠"
+    },
+    "mod_req_lantern_tip": {
+      "en": "Appears in Act 3's first ? room with the Lantern Key",
+      "text": "랜턴 열쇠가 있으면 3막의 첫 번째 미지(?) 방에서 등장합니다"
+    },
+    "mod_req_locked": {
+      "en": "Locked",
+      "text": "잠김"
+    },
+    "mod_req_locked_tip": {
+      "en": "Can't appear right now",
+      "text": "지금은 등장할 수 없습니다"
+    },
+    "mod_req_or_foul": {
+      "en": "or Foul Potion",
+      "text": "또는 역겨운 포션"
+    },
+    "mod_req_perfect_fit": {
+      "en": "Perfect Fit card",
+      "text": "“안성맞춤” 대상 카드"
+    },
+    "mod_req_perfect_fit_ally": {
+      "en": "A teammate needs a card that can take Perfect Fit",
+      "text": "다른 플레이어에게 안성맞춤을 인챈트할 수 있는 카드가 필요합니다"
+    },
+    "mod_req_perfect_fit_tip": {
+      "en": "Needs a card that can take Perfect Fit",
+      "text": "안성맞춤을 인챈트할 수 있는 카드가 필요합니다"
+    },
+    "mod_req_pet": {
+      "en": "Has event pet",
+      "text": "이벤트 펫 보유"
+    },
+    "mod_req_pet_ally": {
+      "en": "Can't appear while a teammate has an event pet",
+      "text": "다른 플레이어가 이벤트 펫을 보유하고 있으면 등장할 수 없습니다"
+    },
+    "mod_req_pet_tip": {
+      "en": "Can't appear while you have an event pet",
+      "text": "이벤트 펫을 보유하고 있으면 등장할 수 없습니다"
+    },
+    "mod_req_potion": {
+      "en": "1 Potion",
+      "text": "포션 1개"
+    },
+    "mod_req_potion_ally": {
+      "en": "A teammate needs a potion",
+      "text": "다른 플레이어에게 포션이 필요합니다"
+    },
+    "mod_req_potion_tip": {
+      "en": "Needs a potion",
+      "text": "포션이 필요합니다"
+    },
+    "mod_req_potions": {
+      "en": "{n} Potions",
+      "text": "포션 {n}개"
+    },
+    "mod_req_potions_ally": {
+      "en": "A teammate needs {n} potions",
+      "text": "다른 플레이어에게 포션이 {n}개 필요합니다"
+    },
+    "mod_req_potions_tip": {
+      "en": "Needs {n} potions",
+      "text": "포션이 {n}개 필요합니다"
+    },
+    "mod_req_relic": {
+      "en": "1 Relic",
+      "text": "유물 1개"
+    },
+    "mod_req_relic_ally": {
+      "en": "A teammate needs a tradable relic",
+      "text": "다른 플레이어에게 거래할 수 있는 유물이 필요합니다"
+    },
+    "mod_req_relic_tip": {
+      "en": "Needs a tradable relic",
+      "text": "거래할 수 있는 유물이 필요합니다"
+    },
+    "mod_req_relics": {
+      "en": "{n} Relics",
+      "text": "유물 {n}개"
+    },
+    "mod_req_relics_ally": {
+      "en": "A teammate needs {n} tradable relics",
+      "text": "다른 플레이어에게 거래할 수 있는 유물이 {n}개 필요합니다"
+    },
+    "mod_req_relics_tip": {
+      "en": "Needs {n} tradable relics",
+      "text": "거래할 수 있는 유물이 {n}개 필요합니다"
+    },
+    "mod_req_removable": {
+      "en": "Removable card",
+      "text": "제거 가능 카드"
+    },
+    "mod_req_removable_ally": {
+      "en": "A teammate needs a removable card",
+      "text": "다른 플레이어에게 제거할 수 있는 카드가 필요합니다"
+    },
+    "mod_req_removable_tip": {
+      "en": "Needs a removable card",
+      "text": "제거할 수 있는 카드가 필요합니다"
+    },
+    "mod_req_solo": {
+      "en": "Solo only",
+      "text": "싱글플레이 전용"
+    },
+    "mod_req_solo_tip": {
+      "en": "Single-player only",
+      "text": "싱글플레이에서만 등장합니다"
+    },
+    "mod_req_spiral": {
+      "en": "Spiral card",
+      "text": "소용돌이 대상 카드"
+    },
+    "mod_req_spiral_ally": {
+      "en": "A teammate needs a card that can take Spiral",
+      "text": "다른 플레이어에게 소용돌이를 인챈트할 수 있는 카드가 필요합니다"
+    },
+    "mod_req_spiral_tip": {
+      "en": "Needs a card that can take Spiral",
+      "text": "소용돌이를 인챈트할 수 있는 카드가 필요합니다"
+    },
+    "mod_req_strikes": {
+      "en": "{n} Strike",
+      "text": "타격 {n}장"
+    },
+    "mod_req_strikes_ally": {
+      "en": "A teammate needs {n} removable Basic Strikes",
+      "text": "다른 플레이어에게 제거할 수 있는 기본 타격이 {n}장 필요합니다"
+    },
+    "mod_req_strikes_tip": {
+      "en": "Needs {n} removable Basic Strikes",
+      "text": "제거할 수 있는 기본 타격이 {n}장 필요합니다"
+    },
+    "mod_req_transform": {
+      "en": "{n} Transformable",
+      "text": "변화 가능 카드 {n}장"
+    },
+    "mod_req_transform_ally": {
+      "en": "A teammate needs {n} transformable cards",
+      "text": "다른 플레이어에게 변화시킬 수 있는 카드가 {n}장 필요합니다"
+    },
+    "mod_req_transform_tip": {
+      "en": "Needs {n} transformable cards",
+      "text": "변화시킬 수 있는 카드가 {n}장 필요합니다"
+    },
     "mod_seen": {
       "en": "Already seen",
       "text": "이미 조우함"
