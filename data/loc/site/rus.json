@@ -269,6 +269,246 @@
       "en": "Pop out",
       "text": "Открепить"
     },
+    "mod_req_ancient": {
+      "en": "Not with {name}",
+      "text": "Древний: не {name}"
+    },
+    "mod_req_ancient_tip": {
+      "en": "Can't appear when this act's Ancient is {name}",
+      "text": "Не появляется, если Древний этого акта — {name}"
+    },
+    "mod_req_basic": {
+      "en": "Basic card",
+      "text": "Начальная карта"
+    },
+    "mod_req_basic_ally": {
+      "en": "A teammate needs a removable Basic card",
+      "text": "Союзнику нужна начальная карта, которую можно удалить"
+    },
+    "mod_req_basic_tip": {
+      "en": "Needs a removable Basic card",
+      "text": "Нужна начальная карта, которую можно удалить"
+    },
+    "mod_req_defends": {
+      "en": "{n} Defend",
+      "text": "{n} «Обороны»"
+    },
+    "mod_req_defends_ally": {
+      "en": "A teammate needs {n} removable Basic Defends",
+      "text": "Союзнику нужны {n} начальные «Обороны», которые можно удалить"
+    },
+    "mod_req_defends_tip": {
+      "en": "Needs {n} removable Basic Defends",
+      "text": "Нужны {n} начальные «Обороны», которые можно удалить"
+    },
+    "mod_req_exhaust": {
+      "en": "Exhaust card",
+      "text": "Карта «Сжигается»"
+    },
+    "mod_req_exhaust_ally": {
+      "en": "A teammate needs a card with Exhaust",
+      "text": "Союзнику нужна карта со свойством «Сжигается»"
+    },
+    "mod_req_exhaust_tip": {
+      "en": "Needs a card with Exhaust",
+      "text": "Нужна карта со свойством «Сжигается»"
+    },
+    "mod_req_floor": {
+      "en": "Floor {n}+",
+      "text": "Этаж {n}+"
+    },
+    "mod_req_floor_tip": {
+      "en": "Appears from floor {n}",
+      "text": "Появляется с {n}-го этажа"
+    },
+    "mod_req_gold": {
+      "en": "{n} Gold",
+      "text": "{n} золота"
+    },
+    "mod_req_gold_ally": {
+      "en": "A teammate needs {n} Gold",
+      "text": "Союзнику нужно {n} золота"
+    },
+    "mod_req_gold_or_foul_tip": {
+      "en": "Needs {n} Gold or a Foul Potion",
+      "text": "Нужно {n} золота или «Мерзкое зелье»"
+    },
+    "mod_req_gold_tip": {
+      "en": "Needs {n} Gold",
+      "text": "Нужно {n} золота"
+    },
+    "mod_req_hp": {
+      "en": "{n} HP",
+      "text": "{n} ОЗ"
+    },
+    "mod_req_hp_ally": {
+      "en": "A teammate needs {n} HP",
+      "text": "Союзнику нужно {n} ОЗ"
+    },
+    "mod_req_hp_max": {
+      "en": "≤{n}% HP",
+      "text": "≤{n}% ОЗ"
+    },
+    "mod_req_hp_max_ally": {
+      "en": "A teammate needs HP at or below {n}% of Max HP",
+      "text": "Нужно, чтобы ОЗ союзника были не выше {n}% от максимальных"
+    },
+    "mod_req_hp_max_tip": {
+      "en": "Needs HP at or below {n}% of Max HP",
+      "text": "Нужно, чтобы ваши ОЗ были не выше {n}% от максимальных"
+    },
+    "mod_req_hp_tip": {
+      "en": "Needs {n} HP",
+      "text": "Нужно {n} ОЗ"
+    },
+    "mod_req_lantern": {
+      "en": "Lantern Key",
+      "text": "Ключ-фонарь"
+    },
+    "mod_req_lantern_tip": {
+      "en": "Appears in Act 3's first ? room with the Lantern Key",
+      "text": "Появляется в первой неизвестной комнате 3-го акта, если у вас есть «Ключ-фонарь»"
+    },
+    "mod_req_locked": {
+      "en": "Locked",
+      "text": "Недоступно"
+    },
+    "mod_req_locked_tip": {
+      "en": "Can't appear right now",
+      "text": "Сейчас не может появиться"
+    },
+    "mod_req_or_foul": {
+      "en": "or Foul Potion",
+      "text": "или «Мерзкое зелье»"
+    },
+    "mod_req_perfect_fit": {
+      "en": "Perfect Fit card",
+      "text": "Карта под «Свое место»"
+    },
+    "mod_req_perfect_fit_ally": {
+      "en": "A teammate needs a card that can take Perfect Fit",
+      "text": "Союзнику нужна карта, на которую можно наложить чары «Свое место»"
+    },
+    "mod_req_perfect_fit_tip": {
+      "en": "Needs a card that can take Perfect Fit",
+      "text": "Нужна карта, на которую можно наложить чары «Свое место»"
+    },
+    "mod_req_pet": {
+      "en": "Has event pet",
+      "text": "Есть питомец из события"
+    },
+    "mod_req_pet_ally": {
+      "en": "Can't appear while a teammate has an event pet",
+      "text": "Не появляется, пока у союзника есть питомец из события"
+    },
+    "mod_req_pet_tip": {
+      "en": "Can't appear while you have an event pet",
+      "text": "Не появляется, пока у вас есть питомец из события"
+    },
+    "mod_req_potion": {
+      "en": "1 Potion",
+      "text": "1 зелье"
+    },
+    "mod_req_potion_ally": {
+      "en": "A teammate needs a potion",
+      "text": "Союзнику нужно зелье"
+    },
+    "mod_req_potion_tip": {
+      "en": "Needs a potion",
+      "text": "Нужно зелье"
+    },
+    "mod_req_potions": {
+      "en": "{n} Potions",
+      "text": "{n} зелья"
+    },
+    "mod_req_potions_ally": {
+      "en": "A teammate needs {n} potions",
+      "text": "Союзнику нужно {n} зелья"
+    },
+    "mod_req_potions_tip": {
+      "en": "Needs {n} potions",
+      "text": "Нужно {n} зелья"
+    },
+    "mod_req_relic": {
+      "en": "1 Relic",
+      "text": "1 реликвия"
+    },
+    "mod_req_relic_ally": {
+      "en": "A teammate needs a tradable relic",
+      "text": "Союзнику нужна реликвия для обмена"
+    },
+    "mod_req_relic_tip": {
+      "en": "Needs a tradable relic",
+      "text": "Нужна реликвия для обмена"
+    },
+    "mod_req_relics": {
+      "en": "{n} Relics",
+      "text": "{n} реликвий"
+    },
+    "mod_req_relics_ally": {
+      "en": "A teammate needs {n} tradable relics",
+      "text": "Союзнику нужно {n} реликвий для обмена"
+    },
+    "mod_req_relics_tip": {
+      "en": "Needs {n} tradable relics",
+      "text": "Нужно {n} реликвий для обмена"
+    },
+    "mod_req_removable": {
+      "en": "Removable card",
+      "text": "Удаляемая карта"
+    },
+    "mod_req_removable_ally": {
+      "en": "A teammate needs a removable card",
+      "text": "Союзнику нужна карта, которую можно удалить"
+    },
+    "mod_req_removable_tip": {
+      "en": "Needs a removable card",
+      "text": "Нужна карта, которую можно удалить"
+    },
+    "mod_req_solo": {
+      "en": "Solo only",
+      "text": "Только одиночная игра"
+    },
+    "mod_req_solo_tip": {
+      "en": "Single-player only",
+      "text": "Только в одиночной игре"
+    },
+    "mod_req_spiral": {
+      "en": "Spiral card",
+      "text": "Карта под «Спираль»"
+    },
+    "mod_req_spiral_ally": {
+      "en": "A teammate needs a card that can take Spiral",
+      "text": "Союзнику нужна карта, на которую можно наложить чары «Спираль»"
+    },
+    "mod_req_spiral_tip": {
+      "en": "Needs a card that can take Spiral",
+      "text": "Нужна карта, на которую можно наложить чары «Спираль»"
+    },
+    "mod_req_strikes": {
+      "en": "{n} Strike",
+      "text": "{n} «Удара»"
+    },
+    "mod_req_strikes_ally": {
+      "en": "A teammate needs {n} removable Basic Strikes",
+      "text": "Союзнику нужно {n} начальных «Удара», которые можно удалить"
+    },
+    "mod_req_strikes_tip": {
+      "en": "Needs {n} removable Basic Strikes",
+      "text": "Нужно {n} начальных «Удара», которые можно удалить"
+    },
+    "mod_req_transform": {
+      "en": "{n} Transformable",
+      "text": "{n} преобразуемые карты"
+    },
+    "mod_req_transform_ally": {
+      "en": "A teammate needs {n} transformable cards",
+      "text": "Союзнику нужны {n} карты, которые можно преобразовать"
+    },
+    "mod_req_transform_tip": {
+      "en": "Needs {n} transformable cards",
+      "text": "Нужны {n} карты, которые можно преобразовать"
+    },
     "mod_seen": {
       "en": "Already seen",
       "text": "Уже встречено"

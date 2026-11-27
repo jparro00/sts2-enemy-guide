@@ -269,6 +269,246 @@
       "en": "Pop out",
       "text": "Desacoplar"
     },
+    "mod_req_ancient": {
+      "en": "Not with {name}",
+      "text": "Exceto com {name}"
+    },
+    "mod_req_ancient_tip": {
+      "en": "Can't appear when this act's Ancient is {name}",
+      "text": "Não aparece quando o Ancestral deste Ato é {name}"
+    },
+    "mod_req_basic": {
+      "en": "Basic card",
+      "text": "Carta Básica"
+    },
+    "mod_req_basic_ally": {
+      "en": "A teammate needs a removable Basic card",
+      "text": "Um aliado precisa de uma carta Básica removível"
+    },
+    "mod_req_basic_tip": {
+      "en": "Needs a removable Basic card",
+      "text": "Requer uma carta Básica removível"
+    },
+    "mod_req_defends": {
+      "en": "{n} Defend",
+      "text": "{n} Defesas"
+    },
+    "mod_req_defends_ally": {
+      "en": "A teammate needs {n} removable Basic Defends",
+      "text": "Um aliado precisa de {n} Defesas Básicas removíveis"
+    },
+    "mod_req_defends_tip": {
+      "en": "Needs {n} removable Basic Defends",
+      "text": "Requer {n} Defesas Básicas removíveis"
+    },
+    "mod_req_exhaust": {
+      "en": "Exhaust card",
+      "text": "Carta com Exaurir"
+    },
+    "mod_req_exhaust_ally": {
+      "en": "A teammate needs a card with Exhaust",
+      "text": "Um aliado precisa de uma carta com Exaurir"
+    },
+    "mod_req_exhaust_tip": {
+      "en": "Needs a card with Exhaust",
+      "text": "Requer uma carta com Exaurir"
+    },
+    "mod_req_floor": {
+      "en": "Floor {n}+",
+      "text": "Andar {n}+"
+    },
+    "mod_req_floor_tip": {
+      "en": "Appears from floor {n}",
+      "text": "Aparece a partir do andar {n}"
+    },
+    "mod_req_gold": {
+      "en": "{n} Gold",
+      "text": "{n} de Ouro"
+    },
+    "mod_req_gold_ally": {
+      "en": "A teammate needs {n} Gold",
+      "text": "Um aliado precisa de {n} de Ouro"
+    },
+    "mod_req_gold_or_foul_tip": {
+      "en": "Needs {n} Gold or a Foul Potion",
+      "text": "Requer {n} de Ouro ou uma Poção Nefasta"
+    },
+    "mod_req_gold_tip": {
+      "en": "Needs {n} Gold",
+      "text": "Requer {n} de Ouro"
+    },
+    "mod_req_hp": {
+      "en": "{n} HP",
+      "text": "{n} PV"
+    },
+    "mod_req_hp_ally": {
+      "en": "A teammate needs {n} HP",
+      "text": "Um aliado precisa de {n} PV"
+    },
+    "mod_req_hp_max": {
+      "en": "≤{n}% HP",
+      "text": "≤{n}% PV"
+    },
+    "mod_req_hp_max_ally": {
+      "en": "A teammate needs HP at or below {n}% of Max HP",
+      "text": "Um aliado precisa ter PV em {n}% ou menos dos PV Máximos"
+    },
+    "mod_req_hp_max_tip": {
+      "en": "Needs HP at or below {n}% of Max HP",
+      "text": "Requer PV em {n}% ou menos dos PV Máximos"
+    },
+    "mod_req_hp_tip": {
+      "en": "Needs {n} HP",
+      "text": "Requer {n} PV"
+    },
+    "mod_req_lantern": {
+      "en": "Lantern Key",
+      "text": "Chave Lamparina"
+    },
+    "mod_req_lantern_tip": {
+      "en": "Appears in Act 3's first ? room with the Lantern Key",
+      "text": "Aparece na primeira sala desconhecida (?) do Ato 3 com a Chave Lamparina"
+    },
+    "mod_req_locked": {
+      "en": "Locked",
+      "text": "Bloqueado"
+    },
+    "mod_req_locked_tip": {
+      "en": "Can't appear right now",
+      "text": "Não pode aparecer agora"
+    },
+    "mod_req_or_foul": {
+      "en": "or Foul Potion",
+      "text": "ou Poção Nefasta"
+    },
+    "mod_req_perfect_fit": {
+      "en": "Perfect Fit card",
+      "text": "Carta p/ “Encaixe Perfeito”"
+    },
+    "mod_req_perfect_fit_ally": {
+      "en": "A teammate needs a card that can take Perfect Fit",
+      "text": "Um aliado precisa de uma carta que aceite Encaixe Perfeito"
+    },
+    "mod_req_perfect_fit_tip": {
+      "en": "Needs a card that can take Perfect Fit",
+      "text": "Requer uma carta que aceite Encaixe Perfeito"
+    },
+    "mod_req_pet": {
+      "en": "Has event pet",
+      "text": "Tem mascote de evento"
+    },
+    "mod_req_pet_ally": {
+      "en": "Can't appear while a teammate has an event pet",
+      "text": "Não pode aparecer enquanto um aliado tiver um mascote de evento"
+    },
+    "mod_req_pet_tip": {
+      "en": "Can't appear while you have an event pet",
+      "text": "Não pode aparecer enquanto você tiver um mascote de evento"
+    },
+    "mod_req_potion": {
+      "en": "1 Potion",
+      "text": "1 Poção"
+    },
+    "mod_req_potion_ally": {
+      "en": "A teammate needs a potion",
+      "text": "Um aliado precisa de uma Poção"
+    },
+    "mod_req_potion_tip": {
+      "en": "Needs a potion",
+      "text": "Requer uma Poção"
+    },
+    "mod_req_potions": {
+      "en": "{n} Potions",
+      "text": "{n} Poções"
+    },
+    "mod_req_potions_ally": {
+      "en": "A teammate needs {n} potions",
+      "text": "Um aliado precisa de {n} Poções"
+    },
+    "mod_req_potions_tip": {
+      "en": "Needs {n} potions",
+      "text": "Requer {n} Poções"
+    },
+    "mod_req_relic": {
+      "en": "1 Relic",
+      "text": "1 Relíquia"
+    },
+    "mod_req_relic_ally": {
+      "en": "A teammate needs a tradable relic",
+      "text": "Um aliado precisa de uma Relíquia trocável"
+    },
+    "mod_req_relic_tip": {
+      "en": "Needs a tradable relic",
+      "text": "Requer uma Relíquia trocável"
+    },
+    "mod_req_relics": {
+      "en": "{n} Relics",
+      "text": "{n} Relíquias"
+    },
+    "mod_req_relics_ally": {
+      "en": "A teammate needs {n} tradable relics",
+      "text": "Um aliado precisa de {n} Relíquias trocáveis"
+    },
+    "mod_req_relics_tip": {
+      "en": "Needs {n} tradable relics",
+      "text": "Requer {n} Relíquias trocáveis"
+    },
+    "mod_req_removable": {
+      "en": "Removable card",
+      "text": "Carta removível"
+    },
+    "mod_req_removable_ally": {
+      "en": "A teammate needs a removable card",
+      "text": "Um aliado precisa de uma carta removível"
+    },
+    "mod_req_removable_tip": {
+      "en": "Needs a removable card",
+      "text": "Requer uma carta removível"
+    },
+    "mod_req_solo": {
+      "en": "Solo only",
+      "text": "Só Jogo Individual"
+    },
+    "mod_req_solo_tip": {
+      "en": "Single-player only",
+      "text": "Apenas no Jogo Individual"
+    },
+    "mod_req_spiral": {
+      "en": "Spiral card",
+      "text": "Carta p/ Espiral"
+    },
+    "mod_req_spiral_ally": {
+      "en": "A teammate needs a card that can take Spiral",
+      "text": "Um aliado precisa de uma carta que aceite Espiral"
+    },
+    "mod_req_spiral_tip": {
+      "en": "Needs a card that can take Spiral",
+      "text": "Requer uma carta que aceite Espiral"
+    },
+    "mod_req_strikes": {
+      "en": "{n} Strike",
+      "text": "{n} Golpes"
+    },
+    "mod_req_strikes_ally": {
+      "en": "A teammate needs {n} removable Basic Strikes",
+      "text": "Um aliado precisa de {n} Golpes Básicos removíveis"
+    },
+    "mod_req_strikes_tip": {
+      "en": "Needs {n} removable Basic Strikes",
+      "text": "Requer {n} Golpes Básicos removíveis"
+    },
+    "mod_req_transform": {
+      "en": "{n} Transformable",
+      "text": "{n} Transformáveis"
+    },
+    "mod_req_transform_ally": {
+      "en": "A teammate needs {n} transformable cards",
+      "text": "Um aliado precisa de {n} cartas transformáveis"
+    },
+    "mod_req_transform_tip": {
+      "en": "Needs {n} transformable cards",
+      "text": "Requer {n} cartas transformáveis"
+    },
     "mod_seen": {
       "en": "Already seen",
       "text": "Já encontrado"

@@ -269,6 +269,246 @@
       "en": "Pop out",
       "text": "Sgancia"
     },
+    "mod_req_ancient": {
+      "en": "Not with {name}",
+      "text": "Non con {name}"
+    },
+    "mod_req_ancient_tip": {
+      "en": "Can't appear when this act's Ancient is {name}",
+      "text": "Non può comparire se l'Antico di questo Atto è {name}"
+    },
+    "mod_req_basic": {
+      "en": "Basic card",
+      "text": "Carta base"
+    },
+    "mod_req_basic_ally": {
+      "en": "A teammate needs a removable Basic card",
+      "text": "Un compagno di squadra ha bisogno di una carta base rimovibile"
+    },
+    "mod_req_basic_tip": {
+      "en": "Needs a removable Basic card",
+      "text": "Hai bisogno di una carta base rimovibile"
+    },
+    "mod_req_defends": {
+      "en": "{n} Defend",
+      "text": "{n} carte Difendi"
+    },
+    "mod_req_defends_ally": {
+      "en": "A teammate needs {n} removable Basic Defends",
+      "text": "Un compagno di squadra ha bisogno di {n} carte base Difendi rimovibili"
+    },
+    "mod_req_defends_tip": {
+      "en": "Needs {n} removable Basic Defends",
+      "text": "Hai bisogno di {n} carte base Difendi rimovibili"
+    },
+    "mod_req_exhaust": {
+      "en": "Exhaust card",
+      "text": "Carta con Esaurimento"
+    },
+    "mod_req_exhaust_ally": {
+      "en": "A teammate needs a card with Exhaust",
+      "text": "Un compagno di squadra ha bisogno di una carta con Esaurimento"
+    },
+    "mod_req_exhaust_tip": {
+      "en": "Needs a card with Exhaust",
+      "text": "Hai bisogno di una carta con Esaurimento"
+    },
+    "mod_req_floor": {
+      "en": "Floor {n}+",
+      "text": "Piano {n}+"
+    },
+    "mod_req_floor_tip": {
+      "en": "Appears from floor {n}",
+      "text": "Compare dal piano {n} in poi"
+    },
+    "mod_req_gold": {
+      "en": "{n} Gold",
+      "text": "{n} Oro"
+    },
+    "mod_req_gold_ally": {
+      "en": "A teammate needs {n} Gold",
+      "text": "Un compagno di squadra ha bisogno di {n} unità d'oro"
+    },
+    "mod_req_gold_or_foul_tip": {
+      "en": "Needs {n} Gold or a Foul Potion",
+      "text": "Hai bisogno di {n} unità d'oro o di una Pozione Nefasta"
+    },
+    "mod_req_gold_tip": {
+      "en": "Needs {n} Gold",
+      "text": "Hai bisogno di {n} unità d'oro"
+    },
+    "mod_req_hp": {
+      "en": "{n} HP",
+      "text": "{n} PV"
+    },
+    "mod_req_hp_ally": {
+      "en": "A teammate needs {n} HP",
+      "text": "Un compagno di squadra ha bisogno di {n} PV"
+    },
+    "mod_req_hp_max": {
+      "en": "≤{n}% HP",
+      "text": "≤{n}% PV"
+    },
+    "mod_req_hp_max_ally": {
+      "en": "A teammate needs HP at or below {n}% of Max HP",
+      "text": "Un compagno di squadra deve avere PV pari o inferiori al {n}% dei PV massimi"
+    },
+    "mod_req_hp_max_tip": {
+      "en": "Needs HP at or below {n}% of Max HP",
+      "text": "Devi avere PV pari o inferiori al {n}% dei PV massimi"
+    },
+    "mod_req_hp_tip": {
+      "en": "Needs {n} HP",
+      "text": "Hai bisogno di {n} PV"
+    },
+    "mod_req_lantern": {
+      "en": "Lantern Key",
+      "text": "Chiave Ardente"
+    },
+    "mod_req_lantern_tip": {
+      "en": "Appears in Act 3's first ? room with the Lantern Key",
+      "text": "Compare nella prima stanza ? dell'Atto 3 se hai la Chiave Ardente"
+    },
+    "mod_req_locked": {
+      "en": "Locked",
+      "text": "Bloccato"
+    },
+    "mod_req_locked_tip": {
+      "en": "Can't appear right now",
+      "text": "Al momento non può comparire"
+    },
+    "mod_req_or_foul": {
+      "en": "or Foul Potion",
+      "text": "o Pozione Nefasta"
+    },
+    "mod_req_perfect_fit": {
+      "en": "Perfect Fit card",
+      "text": "Carta per \"Incastro Perfetto\""
+    },
+    "mod_req_perfect_fit_ally": {
+      "en": "A teammate needs a card that can take Perfect Fit",
+      "text": "Un compagno di squadra ha bisogno di una carta incantabile con Incastro Perfetto"
+    },
+    "mod_req_perfect_fit_tip": {
+      "en": "Needs a card that can take Perfect Fit",
+      "text": "Hai bisogno di una carta incantabile con Incastro Perfetto"
+    },
+    "mod_req_pet": {
+      "en": "Has event pet",
+      "text": "Ha un animaletto di un evento"
+    },
+    "mod_req_pet_ally": {
+      "en": "Can't appear while a teammate has an event pet",
+      "text": "Non può comparire se un compagno di squadra ha un animaletto di un evento"
+    },
+    "mod_req_pet_tip": {
+      "en": "Can't appear while you have an event pet",
+      "text": "Non può comparire se hai un animaletto di un evento"
+    },
+    "mod_req_potion": {
+      "en": "1 Potion",
+      "text": "1 pozione"
+    },
+    "mod_req_potion_ally": {
+      "en": "A teammate needs a potion",
+      "text": "Un compagno di squadra ha bisogno di una pozione"
+    },
+    "mod_req_potion_tip": {
+      "en": "Needs a potion",
+      "text": "Hai bisogno di una pozione"
+    },
+    "mod_req_potions": {
+      "en": "{n} Potions",
+      "text": "{n} pozioni"
+    },
+    "mod_req_potions_ally": {
+      "en": "A teammate needs {n} potions",
+      "text": "Un compagno di squadra ha bisogno di {n} pozioni"
+    },
+    "mod_req_potions_tip": {
+      "en": "Needs {n} potions",
+      "text": "Hai bisogno di {n} pozioni"
+    },
+    "mod_req_relic": {
+      "en": "1 Relic",
+      "text": "1 reliquia"
+    },
+    "mod_req_relic_ally": {
+      "en": "A teammate needs a tradable relic",
+      "text": "Un compagno di squadra ha bisogno di una reliquia scambiabile"
+    },
+    "mod_req_relic_tip": {
+      "en": "Needs a tradable relic",
+      "text": "Hai bisogno di una reliquia scambiabile"
+    },
+    "mod_req_relics": {
+      "en": "{n} Relics",
+      "text": "{n} reliquie"
+    },
+    "mod_req_relics_ally": {
+      "en": "A teammate needs {n} tradable relics",
+      "text": "Un compagno di squadra ha bisogno di {n} reliquie scambiabili"
+    },
+    "mod_req_relics_tip": {
+      "en": "Needs {n} tradable relics",
+      "text": "Hai bisogno di {n} reliquie scambiabili"
+    },
+    "mod_req_removable": {
+      "en": "Removable card",
+      "text": "Carta rimovibile"
+    },
+    "mod_req_removable_ally": {
+      "en": "A teammate needs a removable card",
+      "text": "Un compagno di squadra ha bisogno di una carta rimovibile"
+    },
+    "mod_req_removable_tip": {
+      "en": "Needs a removable card",
+      "text": "Hai bisogno di una carta rimovibile"
+    },
+    "mod_req_solo": {
+      "en": "Solo only",
+      "text": "Solo in singolo"
+    },
+    "mod_req_solo_tip": {
+      "en": "Single-player only",
+      "text": "Solo in modalità giocatore singolo"
+    },
+    "mod_req_spiral": {
+      "en": "Spiral card",
+      "text": "Carta per Spirale"
+    },
+    "mod_req_spiral_ally": {
+      "en": "A teammate needs a card that can take Spiral",
+      "text": "Un compagno di squadra ha bisogno di una carta incantabile con Spirale"
+    },
+    "mod_req_spiral_tip": {
+      "en": "Needs a card that can take Spiral",
+      "text": "Hai bisogno di una carta incantabile con Spirale"
+    },
+    "mod_req_strikes": {
+      "en": "{n} Strike",
+      "text": "{n} carte Colpo"
+    },
+    "mod_req_strikes_ally": {
+      "en": "A teammate needs {n} removable Basic Strikes",
+      "text": "Un compagno di squadra ha bisogno di {n} carte base Colpo rimovibili"
+    },
+    "mod_req_strikes_tip": {
+      "en": "Needs {n} removable Basic Strikes",
+      "text": "Hai bisogno di {n} carte base Colpo rimovibili"
+    },
+    "mod_req_transform": {
+      "en": "{n} Transformable",
+      "text": "{n} trasformabili"
+    },
+    "mod_req_transform_ally": {
+      "en": "A teammate needs {n} transformable cards",
+      "text": "Un compagno di squadra ha bisogno di {n} carte trasformabili"
+    },
+    "mod_req_transform_tip": {
+      "en": "Needs {n} transformable cards",
+      "text": "Hai bisogno di {n} carte trasformabili"
+    },
     "mod_seen": {
       "en": "Already seen",
       "text": "Già incontrato"

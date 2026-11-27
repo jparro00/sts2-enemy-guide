@@ -269,6 +269,246 @@
       "en": "Pop out",
       "text": "Abdocken"
     },
+    "mod_req_ancient": {
+      "en": "Not with {name}",
+      "text": "Nicht mit {name}"
+    },
+    "mod_req_ancient_tip": {
+      "en": "Can't appear when this act's Ancient is {name}",
+      "text": "Kann nicht erscheinen, wenn {name} Ahne dieses Aktes ist"
+    },
+    "mod_req_basic": {
+      "en": "Basic card",
+      "text": "Basis-Karte"
+    },
+    "mod_req_basic_ally": {
+      "en": "A teammate needs a removable Basic card",
+      "text": "Ein Mitspieler benötigt eine entfernbare Basis-Karte"
+    },
+    "mod_req_basic_tip": {
+      "en": "Needs a removable Basic card",
+      "text": "Benötigt eine entfernbare Basis-Karte"
+    },
+    "mod_req_defends": {
+      "en": "{n} Defend",
+      "text": "{n} Verteidigen"
+    },
+    "mod_req_defends_ally": {
+      "en": "A teammate needs {n} removable Basic Defends",
+      "text": "Ein Mitspieler benötigt {n} entfernbare Basis-Verteidigen"
+    },
+    "mod_req_defends_tip": {
+      "en": "Needs {n} removable Basic Defends",
+      "text": "Benötigt {n} entfernbare Basis-Verteidigen"
+    },
+    "mod_req_exhaust": {
+      "en": "Exhaust card",
+      "text": "Erschöpft-Karte"
+    },
+    "mod_req_exhaust_ally": {
+      "en": "A teammate needs a card with Exhaust",
+      "text": "Ein Mitspieler benötigt eine Karte, die Erschöpft"
+    },
+    "mod_req_exhaust_tip": {
+      "en": "Needs a card with Exhaust",
+      "text": "Benötigt eine Karte, die Erschöpft"
+    },
+    "mod_req_floor": {
+      "en": "Floor {n}+",
+      "text": "Ebene {n}+"
+    },
+    "mod_req_floor_tip": {
+      "en": "Appears from floor {n}",
+      "text": "Erscheint ab Ebene {n}"
+    },
+    "mod_req_gold": {
+      "en": "{n} Gold",
+      "text": "{n} Gold"
+    },
+    "mod_req_gold_ally": {
+      "en": "A teammate needs {n} Gold",
+      "text": "Ein Mitspieler benötigt {n} Gold"
+    },
+    "mod_req_gold_or_foul_tip": {
+      "en": "Needs {n} Gold or a Foul Potion",
+      "text": "Benötigt {n} Gold oder einen Fauligen Trank"
+    },
+    "mod_req_gold_tip": {
+      "en": "Needs {n} Gold",
+      "text": "Benötigt {n} Gold"
+    },
+    "mod_req_hp": {
+      "en": "{n} HP",
+      "text": "{n} TP"
+    },
+    "mod_req_hp_ally": {
+      "en": "A teammate needs {n} HP",
+      "text": "Ein Mitspieler benötigt {n} TP"
+    },
+    "mod_req_hp_max": {
+      "en": "≤{n}% HP",
+      "text": "≤{n}% TP"
+    },
+    "mod_req_hp_max_ally": {
+      "en": "A teammate needs HP at or below {n}% of Max HP",
+      "text": "Ein Mitspieler benötigt TP von höchstens {n}% der max. TP"
+    },
+    "mod_req_hp_max_tip": {
+      "en": "Needs HP at or below {n}% of Max HP",
+      "text": "Benötigt TP von höchstens {n}% der max. TP"
+    },
+    "mod_req_hp_tip": {
+      "en": "Needs {n} HP",
+      "text": "Benötigt {n} TP"
+    },
+    "mod_req_lantern": {
+      "en": "Lantern Key",
+      "text": "Laternenschlüssel"
+    },
+    "mod_req_lantern_tip": {
+      "en": "Appears in Act 3's first ? room with the Lantern Key",
+      "text": "Erscheint mit dem Laternenschlüssel im ersten ?-Raum von Akt 3"
+    },
+    "mod_req_locked": {
+      "en": "Locked",
+      "text": "Gesperrt"
+    },
+    "mod_req_locked_tip": {
+      "en": "Can't appear right now",
+      "text": "Kann gerade nicht erscheinen"
+    },
+    "mod_req_or_foul": {
+      "en": "or Foul Potion",
+      "text": "oder Fauliger Trank"
+    },
+    "mod_req_perfect_fit": {
+      "en": "Perfect Fit card",
+      "text": "„Passt perfekt“-Karte"
+    },
+    "mod_req_perfect_fit_ally": {
+      "en": "A teammate needs a card that can take Perfect Fit",
+      "text": "Ein Mitspieler benötigt eine Karte, die mit Passt perfekt verzaubert werden kann"
+    },
+    "mod_req_perfect_fit_tip": {
+      "en": "Needs a card that can take Perfect Fit",
+      "text": "Benötigt eine Karte, die mit Passt perfekt verzaubert werden kann"
+    },
+    "mod_req_pet": {
+      "en": "Has event pet",
+      "text": "Hat Ereignis-Haustier"
+    },
+    "mod_req_pet_ally": {
+      "en": "Can't appear while a teammate has an event pet",
+      "text": "Kann nicht erscheinen, solange ein Mitspieler ein Ereignis-Haustier hat"
+    },
+    "mod_req_pet_tip": {
+      "en": "Can't appear while you have an event pet",
+      "text": "Kann nicht erscheinen, solange du ein Ereignis-Haustier hast"
+    },
+    "mod_req_potion": {
+      "en": "1 Potion",
+      "text": "1 Trank"
+    },
+    "mod_req_potion_ally": {
+      "en": "A teammate needs a potion",
+      "text": "Ein Mitspieler benötigt einen Trank"
+    },
+    "mod_req_potion_tip": {
+      "en": "Needs a potion",
+      "text": "Benötigt einen Trank"
+    },
+    "mod_req_potions": {
+      "en": "{n} Potions",
+      "text": "{n} Tränke"
+    },
+    "mod_req_potions_ally": {
+      "en": "A teammate needs {n} potions",
+      "text": "Ein Mitspieler benötigt {n} Tränke"
+    },
+    "mod_req_potions_tip": {
+      "en": "Needs {n} potions",
+      "text": "Benötigt {n} Tränke"
+    },
+    "mod_req_relic": {
+      "en": "1 Relic",
+      "text": "1 Relikt"
+    },
+    "mod_req_relic_ally": {
+      "en": "A teammate needs a tradable relic",
+      "text": "Ein Mitspieler benötigt ein tauschbares Relikt"
+    },
+    "mod_req_relic_tip": {
+      "en": "Needs a tradable relic",
+      "text": "Benötigt ein tauschbares Relikt"
+    },
+    "mod_req_relics": {
+      "en": "{n} Relics",
+      "text": "{n} Relikte"
+    },
+    "mod_req_relics_ally": {
+      "en": "A teammate needs {n} tradable relics",
+      "text": "Ein Mitspieler benötigt {n} tauschbare Relikte"
+    },
+    "mod_req_relics_tip": {
+      "en": "Needs {n} tradable relics",
+      "text": "Benötigt {n} tauschbare Relikte"
+    },
+    "mod_req_removable": {
+      "en": "Removable card",
+      "text": "Entfernbare Karte"
+    },
+    "mod_req_removable_ally": {
+      "en": "A teammate needs a removable card",
+      "text": "Ein Mitspieler benötigt eine entfernbare Karte"
+    },
+    "mod_req_removable_tip": {
+      "en": "Needs a removable card",
+      "text": "Benötigt eine entfernbare Karte"
+    },
+    "mod_req_solo": {
+      "en": "Solo only",
+      "text": "Nur Einzelspieler"
+    },
+    "mod_req_solo_tip": {
+      "en": "Single-player only",
+      "text": "Nur im Einzelspieler-Modus"
+    },
+    "mod_req_spiral": {
+      "en": "Spiral card",
+      "text": "Spirale-Karte"
+    },
+    "mod_req_spiral_ally": {
+      "en": "A teammate needs a card that can take Spiral",
+      "text": "Ein Mitspieler benötigt eine Karte, die mit Spirale verzaubert werden kann"
+    },
+    "mod_req_spiral_tip": {
+      "en": "Needs a card that can take Spiral",
+      "text": "Benötigt eine Karte, die mit Spirale verzaubert werden kann"
+    },
+    "mod_req_strikes": {
+      "en": "{n} Strike",
+      "text": "{n} Schläge"
+    },
+    "mod_req_strikes_ally": {
+      "en": "A teammate needs {n} removable Basic Strikes",
+      "text": "Ein Mitspieler benötigt {n} entfernbare Basis-Schläge"
+    },
+    "mod_req_strikes_tip": {
+      "en": "Needs {n} removable Basic Strikes",
+      "text": "Benötigt {n} entfernbare Basis-Schläge"
+    },
+    "mod_req_transform": {
+      "en": "{n} Transformable",
+      "text": "{n} Transformierbare"
+    },
+    "mod_req_transform_ally": {
+      "en": "A teammate needs {n} transformable cards",
+      "text": "Ein Mitspieler benötigt {n} transformierbare Karten"
+    },
+    "mod_req_transform_tip": {
+      "en": "Needs {n} transformable cards",
+      "text": "Benötigt {n} transformierbare Karten"
+    },
     "mod_seen": {
       "en": "Already seen",
       "text": "Bereits begegnet"

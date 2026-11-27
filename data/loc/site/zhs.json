@@ -269,6 +269,246 @@
       "en": "Pop out",
       "text": "弹出"
     },
+    "mod_req_ancient": {
+      "en": "Not with {name}",
+      "text": "遇{name}时不出现"
+    },
+    "mod_req_ancient_tip": {
+      "en": "Can't appear when this act's Ancient is {name}",
+      "text": "本阶段的先古之民为{name}时不会出现"
+    },
+    "mod_req_basic": {
+      "en": "Basic card",
+      "text": "基础牌"
+    },
+    "mod_req_basic_ally": {
+      "en": "A teammate needs a removable Basic card",
+      "text": "队友需要一张可移除的基础牌"
+    },
+    "mod_req_basic_tip": {
+      "en": "Needs a removable Basic card",
+      "text": "需要一张可移除的基础牌"
+    },
+    "mod_req_defends": {
+      "en": "{n} Defend",
+      "text": "{n}张防御"
+    },
+    "mod_req_defends_ally": {
+      "en": "A teammate needs {n} removable Basic Defends",
+      "text": "队友需要{n}张可移除的基础防御"
+    },
+    "mod_req_defends_tip": {
+      "en": "Needs {n} removable Basic Defends",
+      "text": "需要{n}张可移除的基础防御"
+    },
+    "mod_req_exhaust": {
+      "en": "Exhaust card",
+      "text": "消耗牌"
+    },
+    "mod_req_exhaust_ally": {
+      "en": "A teammate needs a card with Exhaust",
+      "text": "队友需要一张带有消耗的牌"
+    },
+    "mod_req_exhaust_tip": {
+      "en": "Needs a card with Exhaust",
+      "text": "需要一张带有消耗的牌"
+    },
+    "mod_req_floor": {
+      "en": "Floor {n}+",
+      "text": "第{n}层起"
+    },
+    "mod_req_floor_tip": {
+      "en": "Appears from floor {n}",
+      "text": "从第{n}层起出现"
+    },
+    "mod_req_gold": {
+      "en": "{n} Gold",
+      "text": "{n}金币"
+    },
+    "mod_req_gold_ally": {
+      "en": "A teammate needs {n} Gold",
+      "text": "队友需要{n}金币"
+    },
+    "mod_req_gold_or_foul_tip": {
+      "en": "Needs {n} Gold or a Foul Potion",
+      "text": "需要{n}金币或一瓶污浊药水"
+    },
+    "mod_req_gold_tip": {
+      "en": "Needs {n} Gold",
+      "text": "需要{n}金币"
+    },
+    "mod_req_hp": {
+      "en": "{n} HP",
+      "text": "{n}点生命"
+    },
+    "mod_req_hp_ally": {
+      "en": "A teammate needs {n} HP",
+      "text": "队友需要{n}点生命"
+    },
+    "mod_req_hp_max": {
+      "en": "≤{n}% HP",
+      "text": "生命≤{n}%"
+    },
+    "mod_req_hp_max_ally": {
+      "en": "A teammate needs HP at or below {n}% of Max HP",
+      "text": "队友的生命值需在最大生命值的{n}%或以下"
+    },
+    "mod_req_hp_max_tip": {
+      "en": "Needs HP at or below {n}% of Max HP",
+      "text": "需要生命值在最大生命值的{n}%或以下"
+    },
+    "mod_req_hp_tip": {
+      "en": "Needs {n} HP",
+      "text": "需要{n}点生命"
+    },
+    "mod_req_lantern": {
+      "en": "Lantern Key",
+      "text": "灯火钥匙"
+    },
+    "mod_req_lantern_tip": {
+      "en": "Appears in Act 3's first ? room with the Lantern Key",
+      "text": "持有灯火钥匙时，出现在阶段3的第一个未知房间（？）"
+    },
+    "mod_req_locked": {
+      "en": "Locked",
+      "text": "锁定"
+    },
+    "mod_req_locked_tip": {
+      "en": "Can't appear right now",
+      "text": "当前无法出现"
+    },
+    "mod_req_or_foul": {
+      "en": "or Foul Potion",
+      "text": "或污浊药水"
+    },
+    "mod_req_perfect_fit": {
+      "en": "Perfect Fit card",
+      "text": "可附魔“完美契合”的牌"
+    },
+    "mod_req_perfect_fit_ally": {
+      "en": "A teammate needs a card that can take Perfect Fit",
+      "text": "队友需要一张可附魔完美契合的牌"
+    },
+    "mod_req_perfect_fit_tip": {
+      "en": "Needs a card that can take Perfect Fit",
+      "text": "需要一张可附魔完美契合的牌"
+    },
+    "mod_req_pet": {
+      "en": "Has event pet",
+      "text": "持有事件宠物"
+    },
+    "mod_req_pet_ally": {
+      "en": "Can't appear while a teammate has an event pet",
+      "text": "队友持有事件宠物时不会出现"
+    },
+    "mod_req_pet_tip": {
+      "en": "Can't appear while you have an event pet",
+      "text": "你持有事件宠物时不会出现"
+    },
+    "mod_req_potion": {
+      "en": "1 Potion",
+      "text": "1瓶药水"
+    },
+    "mod_req_potion_ally": {
+      "en": "A teammate needs a potion",
+      "text": "队友需要一瓶药水"
+    },
+    "mod_req_potion_tip": {
+      "en": "Needs a potion",
+      "text": "需要一瓶药水"
+    },
+    "mod_req_potions": {
+      "en": "{n} Potions",
+      "text": "{n}瓶药水"
+    },
+    "mod_req_potions_ally": {
+      "en": "A teammate needs {n} potions",
+      "text": "队友需要{n}瓶药水"
+    },
+    "mod_req_potions_tip": {
+      "en": "Needs {n} potions",
+      "text": "需要{n}瓶药水"
+    },
+    "mod_req_relic": {
+      "en": "1 Relic",
+      "text": "1件遗物"
+    },
+    "mod_req_relic_ally": {
+      "en": "A teammate needs a tradable relic",
+      "text": "队友需要一件可交易的遗物"
+    },
+    "mod_req_relic_tip": {
+      "en": "Needs a tradable relic",
+      "text": "需要一件可交易的遗物"
+    },
+    "mod_req_relics": {
+      "en": "{n} Relics",
+      "text": "{n}件遗物"
+    },
+    "mod_req_relics_ally": {
+      "en": "A teammate needs {n} tradable relics",
+      "text": "队友需要{n}件可交易的遗物"
+    },
+    "mod_req_relics_tip": {
+      "en": "Needs {n} tradable relics",
+      "text": "需要{n}件可交易的遗物"
+    },
+    "mod_req_removable": {
+      "en": "Removable card",
+      "text": "可移除的牌"
+    },
+    "mod_req_removable_ally": {
+      "en": "A teammate needs a removable card",
+      "text": "队友需要一张可移除的牌"
+    },
+    "mod_req_removable_tip": {
+      "en": "Needs a removable card",
+      "text": "需要一张可移除的牌"
+    },
+    "mod_req_solo": {
+      "en": "Solo only",
+      "text": "仅限单人"
+    },
+    "mod_req_solo_tip": {
+      "en": "Single-player only",
+      "text": "仅限单人模式"
+    },
+    "mod_req_spiral": {
+      "en": "Spiral card",
+      "text": "可附魔涡旋的牌"
+    },
+    "mod_req_spiral_ally": {
+      "en": "A teammate needs a card that can take Spiral",
+      "text": "队友需要一张可附魔涡旋的牌"
+    },
+    "mod_req_spiral_tip": {
+      "en": "Needs a card that can take Spiral",
+      "text": "需要一张可附魔涡旋的牌"
+    },
+    "mod_req_strikes": {
+      "en": "{n} Strike",
+      "text": "{n}张打击"
+    },
+    "mod_req_strikes_ally": {
+      "en": "A teammate needs {n} removable Basic Strikes",
+      "text": "队友需要{n}张可移除的基础打击"
+    },
+    "mod_req_strikes_tip": {
+      "en": "Needs {n} removable Basic Strikes",
+      "text": "需要{n}张可移除的基础打击"
+    },
+    "mod_req_transform": {
+      "en": "{n} Transformable",
+      "text": "{n}张可变化牌"
+    },
+    "mod_req_transform_ally": {
+      "en": "A teammate needs {n} transformable cards",
+      "text": "队友需要{n}张可变化的牌"
+    },
+    "mod_req_transform_tip": {
+      "en": "Needs {n} transformable cards",
+      "text": "需要{n}张可变化的牌"
+    },
     "mod_seen": {
       "en": "Already seen",
       "text": "已遭遇"

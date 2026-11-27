@@ -9620,6 +9620,1447 @@
     "at": "2026-11-16"
    }
   },
+  "ui:mod_req_ancient": {
+   "text": "Sin {name}",
+   "en": "Not with {name}",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "Sin {name}",
+    "back": "Without {name}",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_ancient_tip": {
+   "text": "No puede aparecer si el Antiguo de este Acto es {name}",
+   "en": "Can't appear when this act's Ancient is {name}",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "terms": {
+    "static_hover_tips:ROOM_ANCIENT.title": "Antiguo"
+   },
+   "review": {
+    "text": "No puede aparecer si el Antiguo de este Acto es {name}",
+    "back": "Cannot appear if this Act's Ancient is {name}",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_basic": {
+   "text": "Carta básica",
+   "en": "Basic card",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "Carta básica",
+    "back": "Basic card",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_basic_ally": {
+   "text": "Un aliado necesita una carta básica eliminable",
+   "en": "A teammate needs a removable Basic card",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "Un aliado necesita una carta básica eliminable",
+    "back": "An ally needs a removable basic card",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_basic_tip": {
+   "text": "Necesitas una carta básica eliminable",
+   "en": "Needs a removable Basic card",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "Necesitas una carta básica eliminable",
+    "back": "You need a removable basic card",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_defends": {
+   "text": "{n} Defender",
+   "en": "{n} Defend",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "terms": {
+    "cards:DEFEND_DEFECT.title": "Defender"
+   },
+   "review": {
+    "text": "{n} Defender",
+    "back": "{n} Defend",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_defends_ally": {
+   "text": "Un aliado necesita {n} cartas Defender básicas eliminables",
+   "en": "A teammate needs {n} removable Basic Defends",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "Un aliado necesita {n} cartas Defender básicas eliminables",
+    "back": "An ally needs {n} removable basic Defend cards",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_defends_tip": {
+   "text": "Necesitas {n} cartas Defender básicas eliminables",
+   "en": "Needs {n} removable Basic Defends",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "Necesitas {n} cartas Defender básicas eliminables",
+    "back": "You need {n} removable basic Defend cards",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_exhaust": {
+   "text": "Carta con Agotamiento",
+   "en": "Exhaust card",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "terms": {
+    "card_keywords:EXHAUST.title": "Agotamiento"
+   },
+   "review": {
+    "text": "Carta con Agotamiento",
+    "back": "Card with Exhaust",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_exhaust_ally": {
+   "text": "Un aliado necesita una carta con Agotamiento",
+   "en": "A teammate needs a card with Exhaust",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "terms": {
+    "card_keywords:EXHAUST.title": "Agotamiento"
+   },
+   "review": {
+    "text": "Un aliado necesita una carta con Agotamiento",
+    "back": "An ally needs a card with Exhaust",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_exhaust_tip": {
+   "text": "Necesitas una carta con Agotamiento",
+   "en": "Needs a card with Exhaust",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "terms": {
+    "card_keywords:EXHAUST.title": "Agotamiento"
+   },
+   "review": {
+    "text": "Necesitas una carta con Agotamiento",
+    "back": "You need a card with Exhaust",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_floor": {
+   "text": "Piso {n}+",
+   "en": "Floor {n}+",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "terms": {
+    "static_hover_tips:FLOOR.title": "Piso"
+   },
+   "review": {
+    "text": "Piso {n}+",
+    "back": "Floor {n}+",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_floor_tip": {
+   "text": "Aparece a partir del piso {n}",
+   "en": "Appears from floor {n}",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "Aparece a partir del piso {n}",
+    "back": "Appears from floor {n} onward",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_gold": {
+   "text": "{n} de Oro",
+   "en": "{n} Gold",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "terms": {
+    "static_hover_tips:MONEY_POUCH.title": "Oro"
+   },
+   "review": {
+    "text": "{n} de Oro",
+    "back": "{n} Gold",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_gold_ally": {
+   "text": "Un aliado necesita {n} de Oro",
+   "en": "A teammate needs {n} Gold",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "terms": {
+    "static_hover_tips:MONEY_POUCH.title": "Oro"
+   },
+   "review": {
+    "text": "Un aliado necesita {n} de Oro",
+    "back": "An ally needs {n} Gold",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_gold_or_foul_tip": {
+   "text": "Necesitas {n} de Oro o una Poción nauseabunda",
+   "en": "Needs {n} Gold or a Foul Potion",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "terms": {
+    "potions:FOUL_POTION.title": "Poción nauseabunda",
+    "static_hover_tips:MONEY_POUCH.title": "Oro"
+   },
+   "review": {
+    "text": "Necesitas {n} de Oro o una Poción nauseabunda",
+    "back": "You need {n} Gold or a Foul Potion",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_gold_tip": {
+   "text": "Necesitas {n} de Oro",
+   "en": "Needs {n} Gold",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "terms": {
+    "static_hover_tips:MONEY_POUCH.title": "Oro"
+   },
+   "review": {
+    "text": "Necesitas {n} de Oro",
+    "back": "You need {n} Gold",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_hp": {
+   "text": "{n} PV",
+   "en": "{n} HP",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "{n} PV",
+    "back": "{n} HP",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_hp_ally": {
+   "text": "Un aliado necesita {n} PV",
+   "en": "A teammate needs {n} HP",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "Un aliado necesita {n} PV",
+    "back": "An ally needs {n} HP",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_hp_max": {
+   "text": "≤{n} % de PV",
+   "en": "≤{n}% HP",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "≤{n} % de PV",
+    "back": "≤{n}% HP",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_hp_max_ally": {
+   "text": "Un aliado necesita tener un {n} % de sus PV máx. o menos",
+   "en": "A teammate needs HP at or below {n}% of Max HP",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "Un aliado necesita tener un {n} % de sus PV máx. o menos",
+    "back": "An ally needs to be at {n}% of their max HP or less",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_hp_max_tip": {
+   "text": "Necesitas tener un {n} % de tus PV máx. o menos",
+   "en": "Needs HP at or below {n}% of Max HP",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "Necesitas tener un {n} % de tus PV máx. o menos",
+    "back": "You need to be at {n}% of your max HP or less",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_hp_tip": {
+   "text": "Necesitas {n} PV",
+   "en": "Needs {n} HP",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "Necesitas {n} PV",
+    "back": "You need {n} HP",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_lantern": {
+   "text": "Llave ígnea",
+   "en": "Lantern Key",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "terms": {
+    "cards:LANTERN_KEY.title": "Llave ígnea"
+   },
+   "review": {
+    "text": "Llave ígnea",
+    "back": "Fiery Key (Igneous Key)",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_lantern_tip": {
+   "text": "Aparece en la primera sala desconocida (?) del Acto 3 si tienes la Llave ígnea",
+   "en": "Appears in Act 3's first ? room with the Lantern Key",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "terms": {
+    "cards:LANTERN_KEY.title": "Llave ígnea"
+   },
+   "review": {
+    "text": "Aparece en la primera sala desconocida (?) del Acto 3 si tienes la Llave ígnea",
+    "back": "Appears in the first unknown room (?) of Act 3 if you have the Fiery Key (Igneous Key)",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_locked": {
+   "text": "Bloqueado",
+   "en": "Locked",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "Bloqueado",
+    "back": "Locked",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_locked_tip": {
+   "text": "No puede aparecer ahora mismo",
+   "en": "Can't appear right now",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "No puede aparecer ahora mismo",
+    "back": "Cannot appear right now",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_or_foul": {
+   "text": "o Poción nauseabunda",
+   "en": "or Foul Potion",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "terms": {
+    "potions:FOUL_POTION.title": "Poción nauseabunda"
+   },
+   "review": {
+    "text": "o Poción nauseabunda",
+    "back": "or Foul Potion",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_perfect_fit": {
+   "text": "Carta para «A medida»",
+   "en": "Perfect Fit card",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "terms": {
+    "enchantments:PERFECT_FIT.title": "A medida"
+   },
+   "review": {
+    "text": "Carta para «A medida»",
+    "back": "Card for \"Tailored\" (Made to Measure)",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_perfect_fit_ally": {
+   "text": "Un aliado necesita una carta que se pueda encantar con A medida",
+   "en": "A teammate needs a card that can take Perfect Fit",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "terms": {
+    "enchantments:PERFECT_FIT.title": "A medida"
+   },
+   "review": {
+    "text": "Un aliado necesita una carta que se pueda encantar con A medida",
+    "back": "An ally needs a card that can be enchanted with Tailored (\"Made to Measure\")",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_perfect_fit_tip": {
+   "text": "Necesitas una carta que se pueda encantar con A medida",
+   "en": "Needs a card that can take Perfect Fit",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "terms": {
+    "enchantments:PERFECT_FIT.title": "A medida"
+   },
+   "review": {
+    "text": "Necesitas una carta que se pueda encantar con A medida",
+    "back": "You need a card that can be enchanted with Tailored (\"Made to Measure\")",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_pet": {
+   "text": "Con mascota de evento",
+   "en": "Has event pet",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "Con mascota de evento",
+    "back": "With event pet",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_pet_ally": {
+   "text": "No puede aparecer mientras un aliado tenga una mascota de evento",
+   "en": "Can't appear while a teammate has an event pet",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "No puede aparecer mientras un aliado tenga una mascota de evento",
+    "back": "Cannot appear while an ally has an event pet",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_pet_tip": {
+   "text": "No puede aparecer mientras tengas una mascota de evento",
+   "en": "Can't appear while you have an event pet",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "No puede aparecer mientras tengas una mascota de evento",
+    "back": "Cannot appear while you have an event pet",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_potion": {
+   "text": "1 Poción",
+   "en": "1 Potion",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "1 Poción",
+    "back": "1 Potion",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_potion_ally": {
+   "text": "Un aliado necesita una poción",
+   "en": "A teammate needs a potion",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "Un aliado necesita una poción",
+    "back": "An ally needs a potion",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_potion_tip": {
+   "text": "Necesitas una poción",
+   "en": "Needs a potion",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "Necesitas una poción",
+    "back": "You need a potion",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_potions": {
+   "text": "{n} Pociones",
+   "en": "{n} Potions",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "{n} Pociones",
+    "back": "{n} Potions",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_potions_ally": {
+   "text": "Un aliado necesita {n} pociones",
+   "en": "A teammate needs {n} potions",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "Un aliado necesita {n} pociones",
+    "back": "An ally needs {n} potions",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_potions_tip": {
+   "text": "Necesitas {n} pociones",
+   "en": "Needs {n} potions",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "Necesitas {n} pociones",
+    "back": "You need {n} potions",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_relic": {
+   "text": "1 Reliquia",
+   "en": "1 Relic",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "1 Reliquia",
+    "back": "1 Relic",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_relic_ally": {
+   "text": "Un aliado necesita una reliquia intercambiable",
+   "en": "A teammate needs a tradable relic",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "Un aliado necesita una reliquia intercambiable",
+    "back": "An ally needs a tradeable (exchangeable) relic",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_relic_tip": {
+   "text": "Necesitas una reliquia intercambiable",
+   "en": "Needs a tradable relic",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "Necesitas una reliquia intercambiable",
+    "back": "You need a tradeable (exchangeable) relic",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_relics": {
+   "text": "{n} Reliquias",
+   "en": "{n} Relics",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "{n} Reliquias",
+    "back": "{n} Relics",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_relics_ally": {
+   "text": "Un aliado necesita {n} reliquias intercambiables",
+   "en": "A teammate needs {n} tradable relics",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "Un aliado necesita {n} reliquias intercambiables",
+    "back": "An ally needs {n} tradeable (exchangeable) relics",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_relics_tip": {
+   "text": "Necesitas {n} reliquias intercambiables",
+   "en": "Needs {n} tradable relics",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "Necesitas {n} reliquias intercambiables",
+    "back": "You need {n} tradeable (exchangeable) relics",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_removable": {
+   "text": "Carta eliminable",
+   "en": "Removable card",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "Carta eliminable",
+    "back": "Removable card",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_removable_ally": {
+   "text": "Un aliado necesita una carta eliminable",
+   "en": "A teammate needs a removable card",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "Un aliado necesita una carta eliminable",
+    "back": "An ally needs a removable card",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_removable_tip": {
+   "text": "Necesitas una carta eliminable",
+   "en": "Needs a removable card",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "Necesitas una carta eliminable",
+    "back": "You need a removable card",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_solo": {
+   "text": "Solo un jugador",
+   "en": "Solo only",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "Solo un jugador",
+    "back": "Single player only",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_solo_tip": {
+   "text": "Solo en el modo de un jugador",
+   "en": "Single-player only",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "Solo en el modo de un jugador",
+    "back": "Only in single-player mode",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_spiral": {
+   "text": "Carta para «Espiral»",
+   "en": "Spiral card",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "terms": {
+    "enchantments:SPIRAL.title": "Espiral"
+   },
+   "review": {
+    "text": "Carta para «Espiral»",
+    "back": "Card for \"Spiral\"",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_spiral_ally": {
+   "text": "Un aliado necesita una carta que se pueda encantar con Espiral",
+   "en": "A teammate needs a card that can take Spiral",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "terms": {
+    "enchantments:SPIRAL.title": "Espiral"
+   },
+   "review": {
+    "text": "Un aliado necesita una carta que se pueda encantar con Espiral",
+    "back": "An ally needs a card that can be enchanted with Spiral",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_spiral_tip": {
+   "text": "Necesitas una carta que se pueda encantar con Espiral",
+   "en": "Needs a card that can take Spiral",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "terms": {
+    "enchantments:SPIRAL.title": "Espiral"
+   },
+   "review": {
+    "text": "Necesitas una carta que se pueda encantar con Espiral",
+    "back": "You need a card that can be enchanted with Spiral",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_strikes": {
+   "text": "{n} Golpes",
+   "en": "{n} Strike",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "terms": {
+    "cards:STRIKE_DEFECT.title": "Golpe"
+   },
+   "review": {
+    "text": "{n} Golpes",
+    "back": "{n} Hits (Blows/Strikes)",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_strikes_ally": {
+   "text": "Un aliado necesita {n} cartas Golpe básicas eliminables",
+   "en": "A teammate needs {n} removable Basic Strikes",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "Un aliado necesita {n} cartas Golpe básicas eliminables",
+    "back": "An ally needs {n} removable basic Strike cards",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_strikes_tip": {
+   "text": "Necesitas {n} cartas Golpe básicas eliminables",
+   "en": "Needs {n} removable Basic Strikes",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "Necesitas {n} cartas Golpe básicas eliminables",
+    "back": "You need {n} removable basic Strike cards",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_transform": {
+   "text": "{n} transformables",
+   "en": "{n} Transformable",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "{n} transformables",
+    "back": "{n} transformable",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_transform_ally": {
+   "text": "Un aliado necesita {n} cartas transformables",
+   "en": "A teammate needs {n} transformable cards",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "Un aliado necesita {n} cartas transformables",
+    "back": "An ally needs {n} transformable cards",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_transform_tip": {
+   "text": "Necesitas {n} cartas transformables",
+   "en": "Needs {n} transformable cards",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "Necesitas {n} cartas transformables",
+    "back": "You need {n} transformable cards",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
   "ui:mod_seen": {
    "text": "Ya encontrado",
    "en": "Already seen",

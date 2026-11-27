@@ -269,6 +269,246 @@
       "en": "Pop out",
       "text": "ポップアウト"
     },
+    "mod_req_ancient": {
+      "en": "Not with {name}",
+      "text": "{name}の層では不可"
+    },
+    "mod_req_ancient_tip": {
+      "en": "Can't appear when this act's Ancient is {name}",
+      "text": "この層のエンシェントが{name}の場合は出現しない"
+    },
+    "mod_req_basic": {
+      "en": "Basic card",
+      "text": "ベーシックカード"
+    },
+    "mod_req_basic_ally": {
+      "en": "A teammate needs a removable Basic card",
+      "text": "味方に削除できるベーシックカードが必要"
+    },
+    "mod_req_basic_tip": {
+      "en": "Needs a removable Basic card",
+      "text": "削除できるベーシックカードが必要"
+    },
+    "mod_req_defends": {
+      "en": "{n} Defend",
+      "text": "防御{n}枚"
+    },
+    "mod_req_defends_ally": {
+      "en": "A teammate needs {n} removable Basic Defends",
+      "text": "味方に削除できるベーシックの防御が{n}枚必要"
+    },
+    "mod_req_defends_tip": {
+      "en": "Needs {n} removable Basic Defends",
+      "text": "削除できるベーシックの防御が{n}枚必要"
+    },
+    "mod_req_exhaust": {
+      "en": "Exhaust card",
+      "text": "廃棄カード"
+    },
+    "mod_req_exhaust_ally": {
+      "en": "A teammate needs a card with Exhaust",
+      "text": "味方に廃棄を持つカードが必要"
+    },
+    "mod_req_exhaust_tip": {
+      "en": "Needs a card with Exhaust",
+      "text": "廃棄を持つカードが必要"
+    },
+    "mod_req_floor": {
+      "en": "Floor {n}+",
+      "text": "{n}階以降"
+    },
+    "mod_req_floor_tip": {
+      "en": "Appears from floor {n}",
+      "text": "{n}階以降に出現する"
+    },
+    "mod_req_gold": {
+      "en": "{n} Gold",
+      "text": "{n}ゴールド"
+    },
+    "mod_req_gold_ally": {
+      "en": "A teammate needs {n} Gold",
+      "text": "味方に{n}ゴールドが必要"
+    },
+    "mod_req_gold_or_foul_tip": {
+      "en": "Needs {n} Gold or a Foul Potion",
+      "text": "{n}ゴールドか悪臭ポーションが必要"
+    },
+    "mod_req_gold_tip": {
+      "en": "Needs {n} Gold",
+      "text": "{n}ゴールドが必要"
+    },
+    "mod_req_hp": {
+      "en": "{n} HP",
+      "text": "HP{n}"
+    },
+    "mod_req_hp_ally": {
+      "en": "A teammate needs {n} HP",
+      "text": "味方のHPが{n}必要"
+    },
+    "mod_req_hp_max": {
+      "en": "≤{n}% HP",
+      "text": "HP≤{n}%"
+    },
+    "mod_req_hp_max_ally": {
+      "en": "A teammate needs HP at or below {n}% of Max HP",
+      "text": "味方のHPが最大HPの{n}%以下である必要がある"
+    },
+    "mod_req_hp_max_tip": {
+      "en": "Needs HP at or below {n}% of Max HP",
+      "text": "HPが最大HPの{n}%以下である必要がある"
+    },
+    "mod_req_hp_tip": {
+      "en": "Needs {n} HP",
+      "text": "HPが{n}必要"
+    },
+    "mod_req_lantern": {
+      "en": "Lantern Key",
+      "text": "ランタンの鍵"
+    },
+    "mod_req_lantern_tip": {
+      "en": "Appears in Act 3's first ? room with the Lantern Key",
+      "text": "ランタンの鍵を持っていると、第3層の最初の「？」部屋に出現する"
+    },
+    "mod_req_locked": {
+      "en": "Locked",
+      "text": "ロック中"
+    },
+    "mod_req_locked_tip": {
+      "en": "Can't appear right now",
+      "text": "現在は出現しない"
+    },
+    "mod_req_or_foul": {
+      "en": "or Foul Potion",
+      "text": "または悪臭ポーション"
+    },
+    "mod_req_perfect_fit": {
+      "en": "Perfect Fit card",
+      "text": "「完璧な適合」の対象カード"
+    },
+    "mod_req_perfect_fit_ally": {
+      "en": "A teammate needs a card that can take Perfect Fit",
+      "text": "味方に完璧な適合をエンチャントできるカードが必要"
+    },
+    "mod_req_perfect_fit_tip": {
+      "en": "Needs a card that can take Perfect Fit",
+      "text": "完璧な適合をエンチャントできるカードが必要"
+    },
+    "mod_req_pet": {
+      "en": "Has event pet",
+      "text": "イベントペット所持"
+    },
+    "mod_req_pet_ally": {
+      "en": "Can't appear while a teammate has an event pet",
+      "text": "味方がイベントペットを持っている間は出現しない"
+    },
+    "mod_req_pet_tip": {
+      "en": "Can't appear while you have an event pet",
+      "text": "イベントペットを持っている間は出現しない"
+    },
+    "mod_req_potion": {
+      "en": "1 Potion",
+      "text": "ポーション1個"
+    },
+    "mod_req_potion_ally": {
+      "en": "A teammate needs a potion",
+      "text": "味方にポーションが必要"
+    },
+    "mod_req_potion_tip": {
+      "en": "Needs a potion",
+      "text": "ポーションが必要"
+    },
+    "mod_req_potions": {
+      "en": "{n} Potions",
+      "text": "ポーション{n}個"
+    },
+    "mod_req_potions_ally": {
+      "en": "A teammate needs {n} potions",
+      "text": "味方にポーションが{n}個必要"
+    },
+    "mod_req_potions_tip": {
+      "en": "Needs {n} potions",
+      "text": "ポーションが{n}個必要"
+    },
+    "mod_req_relic": {
+      "en": "1 Relic",
+      "text": "レリック1個"
+    },
+    "mod_req_relic_ally": {
+      "en": "A teammate needs a tradable relic",
+      "text": "味方に渡せるレリックが必要"
+    },
+    "mod_req_relic_tip": {
+      "en": "Needs a tradable relic",
+      "text": "渡せるレリックが必要"
+    },
+    "mod_req_relics": {
+      "en": "{n} Relics",
+      "text": "レリック{n}個"
+    },
+    "mod_req_relics_ally": {
+      "en": "A teammate needs {n} tradable relics",
+      "text": "味方に渡せるレリックが{n}個必要"
+    },
+    "mod_req_relics_tip": {
+      "en": "Needs {n} tradable relics",
+      "text": "渡せるレリックが{n}個必要"
+    },
+    "mod_req_removable": {
+      "en": "Removable card",
+      "text": "削除可能なカード"
+    },
+    "mod_req_removable_ally": {
+      "en": "A teammate needs a removable card",
+      "text": "味方に削除できるカードが必要"
+    },
+    "mod_req_removable_tip": {
+      "en": "Needs a removable card",
+      "text": "削除できるカードが必要"
+    },
+    "mod_req_solo": {
+      "en": "Solo only",
+      "text": "ソロ専用"
+    },
+    "mod_req_solo_tip": {
+      "en": "Single-player only",
+      "text": "シングルプレイ専用"
+    },
+    "mod_req_spiral": {
+      "en": "Spiral card",
+      "text": "らせんの対象カード"
+    },
+    "mod_req_spiral_ally": {
+      "en": "A teammate needs a card that can take Spiral",
+      "text": "味方にらせんをエンチャントできるカードが必要"
+    },
+    "mod_req_spiral_tip": {
+      "en": "Needs a card that can take Spiral",
+      "text": "らせんをエンチャントできるカードが必要"
+    },
+    "mod_req_strikes": {
+      "en": "{n} Strike",
+      "text": "ストライク{n}枚"
+    },
+    "mod_req_strikes_ally": {
+      "en": "A teammate needs {n} removable Basic Strikes",
+      "text": "味方に削除できるベーシックのストライクが{n}枚必要"
+    },
+    "mod_req_strikes_tip": {
+      "en": "Needs {n} removable Basic Strikes",
+      "text": "削除できるベーシックのストライクが{n}枚必要"
+    },
+    "mod_req_transform": {
+      "en": "{n} Transformable",
+      "text": "変化可能{n}枚"
+    },
+    "mod_req_transform_ally": {
+      "en": "A teammate needs {n} transformable cards",
+      "text": "味方に変化できるカードが{n}枚必要"
+    },
+    "mod_req_transform_tip": {
+      "en": "Needs {n} transformable cards",
+      "text": "変化できるカードが{n}枚必要"
+    },
     "mod_seen": {
       "en": "Already seen",
       "text": "遭遇済み"
