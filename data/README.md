@@ -26,9 +26,11 @@ Parsing is a hand-rolled CSV parser (`js/csv-parser.js`): first row is the heade
 - `monsters.Powers` — split on `;`
 - `monsters.References`, `monster_moves.References`, `event_choices.References` — split on `,` (values are `Key`s into powers/cards/relics/potions/enchantments)
 - `encounters.Enemies` — split on `;` (values are `monsters.Key`)
+- `encounters.Category` — `easy`, `hard`, `elite`, `boss` (the act page tabs, `ENCOUNTER_CATS` in `js/config.js`), or `event` (see [Event fights](#event-fights))
+- `events.Fights` — split on `;` (values are `encounters.Key` of Category `event`)
 - `events.Acts` — split on `,`
 - Booleans (`HpScalePlayerCountOnly`, `ScalesInMultiplayer`) — literal lowercase string `true`
-- `encounters.Zone` / `events.Act` values must match a `csvName` in `ACTS` (`js/config.js`) — `Overgrowth`, `Underdocks`, `Hive`, `Glory` (+ `Shared` for events)
+- `encounters.Zone` / `events.Act` values must match a `csvName` in `ACTS` (`js/config.js`) — `Overgrowth`, `Underdocks`, `Hive`, `Glory` (+ `Shared` for events and event fights)
 - In `Effects`/`Change` text, `;` renders as a line break
 
 ## Inline micro-syntax (inside cell text)
@@ -75,6 +77,14 @@ With Dread on, every `N (M)` pair renders as its ascension value `M` (it overrid
 | `encounters.csv` | `Spawns` | Monster Keys from `Enemies` that join mid-fight rather than starting it (`;`-separated), from the encounter's `GenerateMonsters()` vs. `AllPossibleMonsters`. Used by `DominionPower` scopes |
 
 The columns are trailing and optional: rows without Dread data can stop at the last regular column (the parser fills missing fields with `''`). Write power amounts in Dominion text as `7 {plating}` (number first) so multiplayer scaling, which only rewrites `{power} N`, leaves them alone. `build_snapshots.mjs` validates `{power}`/`<Move>` refs in these columns, `DreadEnemies` keys, `Mode` values, the `DominionPower` format, and that every `Spawns` key is in the encounter's enemy list.
+
+## Event fights
+
+A fight that an event starts (The Lantern Key's Mysterious Knight, The Merchant???'s fight) is an ordinary `encounters.csv` row with Category `event`, its enemies ordinary `monsters.csv` rows:
+
+- It is on no act page, tab or search result as a fight: its event's panel shows it below the event (the enemies as the fight's own panel shows them), and a search for one of its enemies finds the event. Its own page (`/encounter/<Key>/`) exists for links and the in-game panel, which finds the fight by its `GameIds` like any other.
+- `Zone`: the event's (`Shared` for an event of several acts; only event fights may use it). Enemies scale in that act in multiplayer, and in Dread they get its act boss's Dominion like any other non-boss fight (the game runs event fights as Monster rooms, so a `DominionPower` gives its default amount); a `Shared` fight shows no Dominion.
+- The event lists it in `events.Fights` (last column). Each event fight belongs to one event; `build_snapshots.mjs` fails on a Category or Zone outside these rules, a `Fights` key that isn't an event fight, and an event fight no event lists.
 
 ## Game ids (`GameIds`, `GameMoves`)
 

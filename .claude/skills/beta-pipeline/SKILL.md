@@ -115,7 +115,7 @@ Update the relevant CSVs based on verified changes (see `data/README.md` for sch
 - `data/monsters.csv` — HP, Pattern, Notes, Powers, StartsWith, References. New monsters need a `Key` (slugified display name, e.g. `ruby-raider-axe`) — it becomes the URL slug and image filename; never change an existing Key.
 - `data/monster_moves.csv` — Effects, Intent, Notes, References. `Enemy` column holds the monster's `Key`.
 - `data/encounters.csv` — Enemies (monster `Key`s, `;`-separated), Composition, Emoji, Category. New encounters need a `Key` (slugified name, plus `-<category>` if the name collides with another encounter).
-- `data/events.csv` — Notes (requirements/tags), Acts
+- `data/events.csv` — Notes (requirements/tags), Acts; `Fights` for an event that starts a fight (an `encounters.csv` row of Category `event`: `data/README.md` → "Event fights")
 - `data/event_choices.csv` — Effect, Notes, References
 - `data/powers.csv` — if new powers or description changes
 

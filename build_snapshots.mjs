@@ -156,10 +156,17 @@ const allEvents = inCtx(`(() => {
 
   const encRows = parseCSV(ctx.__texts.encounters);
   const encounterKeySet = new Set();
+  // Category: an act page's (js/config.js ENCOUNTER_CATS) or "event", a fight an event starts (on no act page: its
+  // event's Fights show it), which may sit in the Shared zone like its event
+  const encounterCats = new Set(inCtx('encounterCatKeys'));
+  const actZones = new Set(inCtx('ACTS.map(a => a.csvName)'));
+  const sharedZone = inCtx('SHARED_ZONE.csvName');
   for (const r of encRows) {
     if (!KEY_RE.test(r.Key || '')) errors.push(`encounters.csv: bad Key ${JSON.stringify(r.Key)} (${r.Encounter})`);
     else if (encounterKeySet.has(r.Key)) errors.push(`encounters.csv: duplicate Key ${r.Key}`);
     encounterKeySet.add(r.Key);
+    if (!encounterCats.has(r.Category) && r.Category !== 'event') errors.push(`encounters.csv: ${r.Key} Category ${JSON.stringify(r.Category)} is not one of ${[...encounterCats, 'event'].join(', ')}`);
+    if (!actZones.has(r.Zone) && !(r.Category === 'event' && r.Zone === sharedZone)) errors.push(`encounters.csv: ${r.Key} Zone ${JSON.stringify(r.Zone)} is not an act's csvName in js/config.js ACTS${r.Category === 'event' ? ` or ${sharedZone}` : ''}`);
     if (NAME_BAD.test(r.Encounter || '')) errors.push(`encounters.csv: Encounter contains <>\"&: ${JSON.stringify(r.Encounter)}`);
     for (const e of (r.Enemies || '').split(';').map((s) => s.trim()).filter(Boolean)) {
       if (!monsterKeySet.has(e)) errors.push(`encounters.csv: ${r.Key} references unknown monster Key ${JSON.stringify(e)}`);
@@ -180,8 +187,19 @@ const allEvents = inCtx(`(() => {
 
   const evRows = parseCSV(ctx.__texts.events);
   const eventKeySet = new Set(evRows.map((r) => r.Key));
+  // Fights: an event's fights, encounters of Category "event"; each event fight belongs to one event
+  const encounterCategory = Object.fromEntries(encRows.map((r) => [r.Key, r.Category]));
+  const fightEvent = {};
   for (const r of evRows) {
     if (NAME_BAD.test(r.Name || '')) errors.push(`events.csv: Name contains <>\"&: ${JSON.stringify(r.Name)}`);
+    for (const f of (r.Fights || '').split(';').map((s) => s.trim()).filter(Boolean)) {
+      if (encounterCategory[f] !== 'event') errors.push(`events.csv: ${r.Key} Fights lists ${JSON.stringify(f)}, which is not an encounters.csv Key of Category "event"`);
+      else if (fightEvent[f]) errors.push(`events.csv: ${f} is in the Fights of both ${fightEvent[f]} and ${r.Key}`);
+      else fightEvent[f] = r.Key;
+    }
+  }
+  for (const r of encRows) {
+    if (r.Category === 'event' && !fightEvent[r.Key]) errors.push(`encounters.csv: ${r.Key} is an event fight that no events.csv row lists in Fights (it would be on no page but its own)`);
   }
   for (const r of parseCSV(ctx.__texts.eventChoices)) {
     if (!eventKeySet.has(r.Event)) errors.push(`event_choices.csv: Event ${JSON.stringify(r.Event)} is not an events.csv Key`);
