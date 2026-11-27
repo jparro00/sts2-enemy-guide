@@ -10835,6 +10835,1447 @@
     "at": "2026-11-16"
    }
   },
+  "ui:mod_req_ancient": {
+   "text": "遇{name}时不出现",
+   "en": "Not with {name}",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "遇{name}时不出现",
+    "back": "Does not appear when encountering {name}",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_ancient_tip": {
+   "text": "本阶段的先古之民为{name}时不会出现",
+   "en": "Can't appear when this act's Ancient is {name}",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "terms": {
+    "static_hover_tips:ROOM_ANCIENT.title": "先古之民"
+   },
+   "review": {
+    "text": "本阶段的先古之民为{name}时不会出现",
+    "back": "Will not appear when this act's Ancient is {name}",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_basic": {
+   "text": "基础牌",
+   "en": "Basic card",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "基础牌",
+    "back": "Basic card",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_basic_ally": {
+   "text": "队友需要一张可移除的基础牌",
+   "en": "A teammate needs a removable Basic card",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "队友需要一张可移除的基础牌",
+    "back": "Teammate needs a removable Basic card",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_basic_tip": {
+   "text": "需要一张可移除的基础牌",
+   "en": "Needs a removable Basic card",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "需要一张可移除的基础牌",
+    "back": "Needs a removable Basic card",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_defends": {
+   "text": "{n}张防御",
+   "en": "{n} Defend",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "terms": {
+    "cards:DEFEND_DEFECT.title": "防御"
+   },
+   "review": {
+    "text": "{n}张防御",
+    "back": "{n} Defends",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_defends_ally": {
+   "text": "队友需要{n}张可移除的基础防御",
+   "en": "A teammate needs {n} removable Basic Defends",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "队友需要{n}张可移除的基础防御",
+    "back": "Teammate needs {n} removable basic Defends",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_defends_tip": {
+   "text": "需要{n}张可移除的基础防御",
+   "en": "Needs {n} removable Basic Defends",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "需要{n}张可移除的基础防御",
+    "back": "Needs {n} removable basic Defends",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_exhaust": {
+   "text": "消耗牌",
+   "en": "Exhaust card",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "terms": {
+    "card_keywords:EXHAUST.title": "消耗"
+   },
+   "review": {
+    "text": "消耗牌",
+    "back": "Exhaust card",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_exhaust_ally": {
+   "text": "队友需要一张带有消耗的牌",
+   "en": "A teammate needs a card with Exhaust",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "terms": {
+    "card_keywords:EXHAUST.title": "消耗"
+   },
+   "review": {
+    "text": "队友需要一张带有消耗的牌",
+    "back": "Teammate needs a card with Exhaust",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_exhaust_tip": {
+   "text": "需要一张带有消耗的牌",
+   "en": "Needs a card with Exhaust",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "terms": {
+    "card_keywords:EXHAUST.title": "消耗"
+   },
+   "review": {
+    "text": "需要一张带有消耗的牌",
+    "back": "Needs a card with Exhaust",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_floor": {
+   "text": "第{n}层起",
+   "en": "Floor {n}+",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "terms": {
+    "static_hover_tips:FLOOR.title": "楼层"
+   },
+   "review": {
+    "text": "第{n}层起",
+    "back": "From floor {n} onward",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_floor_tip": {
+   "text": "从第{n}层起出现",
+   "en": "Appears from floor {n}",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "从第{n}层起出现",
+    "back": "Appears from floor {n} onward",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_gold": {
+   "text": "{n}金币",
+   "en": "{n} Gold",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "terms": {
+    "static_hover_tips:MONEY_POUCH.title": "金币"
+   },
+   "review": {
+    "text": "{n}金币",
+    "back": "{n} gold",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_gold_ally": {
+   "text": "队友需要{n}金币",
+   "en": "A teammate needs {n} Gold",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "terms": {
+    "static_hover_tips:MONEY_POUCH.title": "金币"
+   },
+   "review": {
+    "text": "队友需要{n}金币",
+    "back": "Teammate needs {n} gold",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_gold_or_foul_tip": {
+   "text": "需要{n}金币或一瓶污浊药水",
+   "en": "Needs {n} Gold or a Foul Potion",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "terms": {
+    "potions:FOUL_POTION.title": "污浊药水",
+    "static_hover_tips:MONEY_POUCH.title": "金币"
+   },
+   "review": {
+    "text": "需要{n}金币或一瓶污浊药水",
+    "back": "Needs {n} gold or a Foul Potion",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_gold_tip": {
+   "text": "需要{n}金币",
+   "en": "Needs {n} Gold",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "terms": {
+    "static_hover_tips:MONEY_POUCH.title": "金币"
+   },
+   "review": {
+    "text": "需要{n}金币",
+    "back": "Needs {n} gold",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_hp": {
+   "text": "{n}点生命",
+   "en": "{n} HP",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "{n}点生命",
+    "back": "{n} HP",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_hp_ally": {
+   "text": "队友需要{n}点生命",
+   "en": "A teammate needs {n} HP",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "队友需要{n}点生命",
+    "back": "Teammate needs {n} HP",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_hp_max": {
+   "text": "生命≤{n}%",
+   "en": "≤{n}% HP",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "生命≤{n}%",
+    "back": "HP ≤ {n}%",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_hp_max_ally": {
+   "text": "队友的生命值需在最大生命值的{n}%或以下",
+   "en": "A teammate needs HP at or below {n}% of Max HP",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "队友的生命值需在最大生命值的{n}%或以下",
+    "back": "The teammate's HP must be at or below {n}% of their Max HP",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_hp_max_tip": {
+   "text": "需要生命值在最大生命值的{n}%或以下",
+   "en": "Needs HP at or below {n}% of Max HP",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "需要生命值在最大生命值的{n}%或以下",
+    "back": "Requires HP at or below {n}% of Max HP",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_hp_tip": {
+   "text": "需要{n}点生命",
+   "en": "Needs {n} HP",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "需要{n}点生命",
+    "back": "Needs {n} HP",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_lantern": {
+   "text": "灯火钥匙",
+   "en": "Lantern Key",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "terms": {
+    "cards:LANTERN_KEY.title": "灯火钥匙"
+   },
+   "review": {
+    "text": "灯火钥匙",
+    "back": "Lantern Key (lit. 'lamplight key')",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_lantern_tip": {
+   "text": "持有灯火钥匙时，出现在阶段3的第一个未知房间（？）",
+   "en": "Appears in Act 3's first ? room with the Lantern Key",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "terms": {
+    "cards:LANTERN_KEY.title": "灯火钥匙"
+   },
+   "review": {
+    "text": "持有灯火钥匙时，出现在阶段3的第一个未知房间（？）",
+    "back": "While holding the Lantern (Lamplight) Key, appears in the first Unknown room (?) of Stage/Phase 3",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_locked": {
+   "text": "锁定",
+   "en": "Locked",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "锁定",
+    "back": "Locked",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_locked_tip": {
+   "text": "当前无法出现",
+   "en": "Can't appear right now",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "当前无法出现",
+    "back": "Cannot currently appear",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_or_foul": {
+   "text": "或污浊药水",
+   "en": "or Foul Potion",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "terms": {
+    "potions:FOUL_POTION.title": "污浊药水"
+   },
+   "review": {
+    "text": "或污浊药水",
+    "back": "or a Foul Potion",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_perfect_fit": {
+   "text": "可附魔“完美契合”的牌",
+   "en": "Perfect Fit card",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "terms": {
+    "enchantments:PERFECT_FIT.title": "完美契合"
+   },
+   "review": {
+    "text": "可附魔“完美契合”的牌",
+    "back": "Cards that can be enchanted with \"Perfect Fit\"",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_perfect_fit_ally": {
+   "text": "队友需要一张可附魔完美契合的牌",
+   "en": "A teammate needs a card that can take Perfect Fit",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "terms": {
+    "enchantments:PERFECT_FIT.title": "完美契合"
+   },
+   "review": {
+    "text": "队友需要一张可附魔完美契合的牌",
+    "back": "Teammate needs a card that can be enchanted with Perfect Fit",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_perfect_fit_tip": {
+   "text": "需要一张可附魔完美契合的牌",
+   "en": "Needs a card that can take Perfect Fit",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "terms": {
+    "enchantments:PERFECT_FIT.title": "完美契合"
+   },
+   "review": {
+    "text": "需要一张可附魔完美契合的牌",
+    "back": "Needs a card that can be enchanted with Perfect Fit",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_pet": {
+   "text": "持有事件宠物",
+   "en": "Has event pet",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "持有事件宠物",
+    "back": "Holding an event pet",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_pet_ally": {
+   "text": "队友持有事件宠物时不会出现",
+   "en": "Can't appear while a teammate has an event pet",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "队友持有事件宠物时不会出现",
+    "back": "Will not appear while a teammate holds an event pet",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_pet_tip": {
+   "text": "你持有事件宠物时不会出现",
+   "en": "Can't appear while you have an event pet",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "你持有事件宠物时不会出现",
+    "back": "Will not appear while you hold an event pet",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_potion": {
+   "text": "1瓶药水",
+   "en": "1 Potion",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "1瓶药水",
+    "back": "1 potion",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_potion_ally": {
+   "text": "队友需要一瓶药水",
+   "en": "A teammate needs a potion",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "队友需要一瓶药水",
+    "back": "Teammate needs a potion",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_potion_tip": {
+   "text": "需要一瓶药水",
+   "en": "Needs a potion",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "需要一瓶药水",
+    "back": "Needs a potion",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_potions": {
+   "text": "{n}瓶药水",
+   "en": "{n} Potions",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "{n}瓶药水",
+    "back": "{n} potions",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_potions_ally": {
+   "text": "队友需要{n}瓶药水",
+   "en": "A teammate needs {n} potions",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "队友需要{n}瓶药水",
+    "back": "Teammate needs {n} potions",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_potions_tip": {
+   "text": "需要{n}瓶药水",
+   "en": "Needs {n} potions",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "需要{n}瓶药水",
+    "back": "Needs {n} potions",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_relic": {
+   "text": "1件遗物",
+   "en": "1 Relic",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "1件遗物",
+    "back": "1 relic",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_relic_ally": {
+   "text": "队友需要一件可交易的遗物",
+   "en": "A teammate needs a tradable relic",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "队友需要一件可交易的遗物",
+    "back": "Teammate needs a tradable relic",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_relic_tip": {
+   "text": "需要一件可交易的遗物",
+   "en": "Needs a tradable relic",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "需要一件可交易的遗物",
+    "back": "Needs a tradable relic",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_relics": {
+   "text": "{n}件遗物",
+   "en": "{n} Relics",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "{n}件遗物",
+    "back": "{n} relics",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_relics_ally": {
+   "text": "队友需要{n}件可交易的遗物",
+   "en": "A teammate needs {n} tradable relics",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "队友需要{n}件可交易的遗物",
+    "back": "Teammate needs {n} tradable relics",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_relics_tip": {
+   "text": "需要{n}件可交易的遗物",
+   "en": "Needs {n} tradable relics",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "需要{n}件可交易的遗物",
+    "back": "Needs {n} tradable relics",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_removable": {
+   "text": "可移除的牌",
+   "en": "Removable card",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "可移除的牌",
+    "back": "Removable card",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_removable_ally": {
+   "text": "队友需要一张可移除的牌",
+   "en": "A teammate needs a removable card",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "队友需要一张可移除的牌",
+    "back": "Teammate needs a removable card",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_removable_tip": {
+   "text": "需要一张可移除的牌",
+   "en": "Needs a removable card",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "需要一张可移除的牌",
+    "back": "Needs a removable card",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_solo": {
+   "text": "仅限单人",
+   "en": "Solo only",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "仅限单人",
+    "back": "Solo only",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_solo_tip": {
+   "text": "仅限单人模式",
+   "en": "Single-player only",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "仅限单人模式",
+    "back": "Single-player mode only",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_spiral": {
+   "text": "可附魔涡旋的牌",
+   "en": "Spiral card",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "terms": {
+    "enchantments:SPIRAL.title": "涡旋"
+   },
+   "review": {
+    "text": "可附魔涡旋的牌",
+    "back": "Cards that can be enchanted with Vortex (literally: \"can-enchant-Vortex cards\")",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_spiral_ally": {
+   "text": "队友需要一张可附魔涡旋的牌",
+   "en": "A teammate needs a card that can take Spiral",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "terms": {
+    "enchantments:SPIRAL.title": "涡旋"
+   },
+   "review": {
+    "text": "队友需要一张可附魔涡旋的牌",
+    "back": "Teammate needs a card that can be enchanted with Vortex",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_spiral_tip": {
+   "text": "需要一张可附魔涡旋的牌",
+   "en": "Needs a card that can take Spiral",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "terms": {
+    "enchantments:SPIRAL.title": "涡旋"
+   },
+   "review": {
+    "text": "需要一张可附魔涡旋的牌",
+    "back": "Needs a card that can be enchanted with Vortex",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_strikes": {
+   "text": "{n}张打击",
+   "en": "{n} Strike",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "terms": {
+    "cards:STRIKE_DEFECT.title": "打击"
+   },
+   "review": {
+    "text": "{n}张打击",
+    "back": "{n} Strikes",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_strikes_ally": {
+   "text": "队友需要{n}张可移除的基础打击",
+   "en": "A teammate needs {n} removable Basic Strikes",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "队友需要{n}张可移除的基础打击",
+    "back": "Teammate needs {n} removable basic Strikes",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_strikes_tip": {
+   "text": "需要{n}张可移除的基础打击",
+   "en": "Needs {n} removable Basic Strikes",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "需要{n}张可移除的基础打击",
+    "back": "Needs {n} removable basic Strikes",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_transform": {
+   "text": "{n}张可变化牌",
+   "en": "{n} Transformable",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "{n}张可变化牌",
+    "back": "{n} transformable cards",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_transform_ally": {
+   "text": "队友需要{n}张可变化的牌",
+   "en": "A teammate needs {n} transformable cards",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "队友需要{n}张可变化的牌",
+    "back": "Teammate needs {n} transformable cards",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
+  "ui:mod_req_transform_tip": {
+   "text": "需要{n}张可变化的牌",
+   "en": "Needs {n} transformable cards",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-11-27",
+   "review": {
+    "text": "需要{n}张可变化的牌",
+    "back": "Needs {n} transformable cards",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-11-27"
+   }
+  },
   "ui:mod_seen": {
    "text": "已遭遇",
    "en": "Already seen",

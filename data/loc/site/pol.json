@@ -269,6 +269,246 @@
       "en": "Pop out",
       "text": "Odepnij"
     },
+    "mod_req_ancient": {
+      "en": "Not with {name}",
+      "text": "Nie z: {name}"
+    },
+    "mod_req_ancient_tip": {
+      "en": "Can't appear when this act's Ancient is {name}",
+      "text": "Nie może się pojawić, gdy Starożytnym tego Aktu jest {name}"
+    },
+    "mod_req_basic": {
+      "en": "Basic card",
+      "text": "Zwykła karta"
+    },
+    "mod_req_basic_ally": {
+      "en": "A teammate needs a removable Basic card",
+      "text": "Sojusznik potrzebuje zwykłej karty, którą można usunąć"
+    },
+    "mod_req_basic_tip": {
+      "en": "Needs a removable Basic card",
+      "text": "Wymaga zwykłej karty, którą można usunąć"
+    },
+    "mod_req_defends": {
+      "en": "{n} Defend",
+      "text": "{n} Obrony"
+    },
+    "mod_req_defends_ally": {
+      "en": "A teammate needs {n} removable Basic Defends",
+      "text": "Sojusznik potrzebuje {n} zwykłych Obron, które można usunąć"
+    },
+    "mod_req_defends_tip": {
+      "en": "Needs {n} removable Basic Defends",
+      "text": "Wymaga {n} zwykłych Obron, które można usunąć"
+    },
+    "mod_req_exhaust": {
+      "en": "Exhaust card",
+      "text": "Karta z Wyczerpaniem"
+    },
+    "mod_req_exhaust_ally": {
+      "en": "A teammate needs a card with Exhaust",
+      "text": "Sojusznik potrzebuje karty z Wyczerpaniem"
+    },
+    "mod_req_exhaust_tip": {
+      "en": "Needs a card with Exhaust",
+      "text": "Wymaga karty z Wyczerpaniem"
+    },
+    "mod_req_floor": {
+      "en": "Floor {n}+",
+      "text": "Piętro {n}+"
+    },
+    "mod_req_floor_tip": {
+      "en": "Appears from floor {n}",
+      "text": "Pojawia się od piętra {n}"
+    },
+    "mod_req_gold": {
+      "en": "{n} Gold",
+      "text": "{n} Złota"
+    },
+    "mod_req_gold_ally": {
+      "en": "A teammate needs {n} Gold",
+      "text": "Sojusznik potrzebuje {n} szt. Złota"
+    },
+    "mod_req_gold_or_foul_tip": {
+      "en": "Needs {n} Gold or a Foul Potion",
+      "text": "Wymaga {n} szt. Złota lub Paskudnej mikstury"
+    },
+    "mod_req_gold_tip": {
+      "en": "Needs {n} Gold",
+      "text": "Wymaga {n} szt. Złota"
+    },
+    "mod_req_hp": {
+      "en": "{n} HP",
+      "text": "{n} PŻ"
+    },
+    "mod_req_hp_ally": {
+      "en": "A teammate needs {n} HP",
+      "text": "Sojusznik potrzebuje {n} PŻ"
+    },
+    "mod_req_hp_max": {
+      "en": "≤{n}% HP",
+      "text": "≤{n}% PŻ"
+    },
+    "mod_req_hp_max_ally": {
+      "en": "A teammate needs HP at or below {n}% of Max HP",
+      "text": "PŻ sojusznika muszą wynosić najwyżej {n}% maks. PŻ"
+    },
+    "mod_req_hp_max_tip": {
+      "en": "Needs HP at or below {n}% of Max HP",
+      "text": "PŻ muszą wynosić najwyżej {n}% maks. PŻ"
+    },
+    "mod_req_hp_tip": {
+      "en": "Needs {n} HP",
+      "text": "Wymaga {n} PŻ"
+    },
+    "mod_req_lantern": {
+      "en": "Lantern Key",
+      "text": "Klucz"
+    },
+    "mod_req_lantern_tip": {
+      "en": "Appears in Act 3's first ? room with the Lantern Key",
+      "text": "Pojawia się w pierwszym nieznanym pomieszczeniu (?) w Akcie 3, jeśli masz Klucz"
+    },
+    "mod_req_locked": {
+      "en": "Locked",
+      "text": "Zablokowane"
+    },
+    "mod_req_locked_tip": {
+      "en": "Can't appear right now",
+      "text": "Nie może się teraz pojawić"
+    },
+    "mod_req_or_foul": {
+      "en": "or Foul Potion",
+      "text": "lub Paskudna mikstura"
+    },
+    "mod_req_perfect_fit": {
+      "en": "Perfect Fit card",
+      "text": "Karta na „Dopasowanie”"
+    },
+    "mod_req_perfect_fit_ally": {
+      "en": "A teammate needs a card that can take Perfect Fit",
+      "text": "Sojusznik potrzebuje karty, na którą można rzucić Dopasowanie"
+    },
+    "mod_req_perfect_fit_tip": {
+      "en": "Needs a card that can take Perfect Fit",
+      "text": "Wymaga karty, na którą można rzucić Dopasowanie"
+    },
+    "mod_req_pet": {
+      "en": "Has event pet",
+      "text": "Ma zwierzątko z wydarzenia"
+    },
+    "mod_req_pet_ally": {
+      "en": "Can't appear while a teammate has an event pet",
+      "text": "Nie może się pojawić, gdy sojusznik ma zwierzątko z wydarzenia"
+    },
+    "mod_req_pet_tip": {
+      "en": "Can't appear while you have an event pet",
+      "text": "Nie może się pojawić, gdy masz zwierzątko z wydarzenia"
+    },
+    "mod_req_potion": {
+      "en": "1 Potion",
+      "text": "1 Mikstura"
+    },
+    "mod_req_potion_ally": {
+      "en": "A teammate needs a potion",
+      "text": "Sojusznik potrzebuje mikstury"
+    },
+    "mod_req_potion_tip": {
+      "en": "Needs a potion",
+      "text": "Wymaga mikstury"
+    },
+    "mod_req_potions": {
+      "en": "{n} Potions",
+      "text": "{n} Mikstury"
+    },
+    "mod_req_potions_ally": {
+      "en": "A teammate needs {n} potions",
+      "text": "Sojusznik potrzebuje {n} mikstur"
+    },
+    "mod_req_potions_tip": {
+      "en": "Needs {n} potions",
+      "text": "Wymaga {n} mikstur"
+    },
+    "mod_req_relic": {
+      "en": "1 Relic",
+      "text": "1 Artefakt"
+    },
+    "mod_req_relic_ally": {
+      "en": "A teammate needs a tradable relic",
+      "text": "Sojusznik potrzebuje artefaktu, który można wymienić"
+    },
+    "mod_req_relic_tip": {
+      "en": "Needs a tradable relic",
+      "text": "Wymaga artefaktu, który można wymienić"
+    },
+    "mod_req_relics": {
+      "en": "{n} Relics",
+      "text": "{n} Artefaktów"
+    },
+    "mod_req_relics_ally": {
+      "en": "A teammate needs {n} tradable relics",
+      "text": "Sojusznik potrzebuje {n} artefaktów, które można wymienić"
+    },
+    "mod_req_relics_tip": {
+      "en": "Needs {n} tradable relics",
+      "text": "Wymaga {n} artefaktów, które można wymienić"
+    },
+    "mod_req_removable": {
+      "en": "Removable card",
+      "text": "Karta do usunięcia"
+    },
+    "mod_req_removable_ally": {
+      "en": "A teammate needs a removable card",
+      "text": "Sojusznik potrzebuje karty, którą można usunąć"
+    },
+    "mod_req_removable_tip": {
+      "en": "Needs a removable card",
+      "text": "Wymaga karty, którą można usunąć"
+    },
+    "mod_req_solo": {
+      "en": "Solo only",
+      "text": "Tylko solo"
+    },
+    "mod_req_solo_tip": {
+      "en": "Single-player only",
+      "text": "Tylko w trybie jednoosobowym"
+    },
+    "mod_req_spiral": {
+      "en": "Spiral card",
+      "text": "Karta na „Spiralę”"
+    },
+    "mod_req_spiral_ally": {
+      "en": "A teammate needs a card that can take Spiral",
+      "text": "Sojusznik potrzebuje karty, na którą można rzucić Spiralę"
+    },
+    "mod_req_spiral_tip": {
+      "en": "Needs a card that can take Spiral",
+      "text": "Wymaga karty, na którą można rzucić Spiralę"
+    },
+    "mod_req_strikes": {
+      "en": "{n} Strike",
+      "text": "{n} Uderzenia"
+    },
+    "mod_req_strikes_ally": {
+      "en": "A teammate needs {n} removable Basic Strikes",
+      "text": "Sojusznik potrzebuje {n} zwykłych Uderzeń, które można usunąć"
+    },
+    "mod_req_strikes_tip": {
+      "en": "Needs {n} removable Basic Strikes",
+      "text": "Wymaga {n} zwykłych Uderzeń, które można usunąć"
+    },
+    "mod_req_transform": {
+      "en": "{n} Transformable",
+      "text": "{n} karty do Zmiany"
+    },
+    "mod_req_transform_ally": {
+      "en": "A teammate needs {n} transformable cards",
+      "text": "Sojusznik potrzebuje {n} kart, które można Zmienić"
+    },
+    "mod_req_transform_tip": {
+      "en": "Needs {n} transformable cards",
+      "text": "Wymaga {n} kart, które można Zmienić"
+    },
     "mod_seen": {
       "en": "Already seen",
       "text": "Już napotkane"

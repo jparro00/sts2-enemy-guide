@@ -269,6 +269,246 @@
       "en": "Pop out",
       "text": "แยกหน้าต่าง"
     },
+    "mod_req_ancient": {
+      "en": "Not with {name}",
+      "text": "ยกเว้น {name}"
+    },
+    "mod_req_ancient_tip": {
+      "en": "Can't appear when this act's Ancient is {name}",
+      "text": "ไม่ปรากฏเมื่อเทพโบราณขององก์นี้คือ {name}"
+    },
+    "mod_req_basic": {
+      "en": "Basic card",
+      "text": "การ์ดพื้นฐาน"
+    },
+    "mod_req_basic_ally": {
+      "en": "A teammate needs a removable Basic card",
+      "text": "พันธมิตรต้องการการ์ดพื้นฐานที่สามารถกำจัดได้"
+    },
+    "mod_req_basic_tip": {
+      "en": "Needs a removable Basic card",
+      "text": "ต้องการการ์ดพื้นฐานที่สามารถกำจัดได้"
+    },
+    "mod_req_defends": {
+      "en": "{n} Defend",
+      "text": "ป้องกัน {n} ใบ"
+    },
+    "mod_req_defends_ally": {
+      "en": "A teammate needs {n} removable Basic Defends",
+      "text": "พันธมิตรต้องการการ์ดป้องกันพื้นฐานที่สามารถกำจัดได้ {n} ใบ"
+    },
+    "mod_req_defends_tip": {
+      "en": "Needs {n} removable Basic Defends",
+      "text": "ต้องการการ์ดป้องกันพื้นฐานที่สามารถกำจัดได้ {n} ใบ"
+    },
+    "mod_req_exhaust": {
+      "en": "Exhaust card",
+      "text": "การ์ดที่มีสลาย"
+    },
+    "mod_req_exhaust_ally": {
+      "en": "A teammate needs a card with Exhaust",
+      "text": "พันธมิตรต้องการการ์ดที่มีสลาย"
+    },
+    "mod_req_exhaust_tip": {
+      "en": "Needs a card with Exhaust",
+      "text": "ต้องการการ์ดที่มีสลาย"
+    },
+    "mod_req_floor": {
+      "en": "Floor {n}+",
+      "text": "ชั้น {n}+"
+    },
+    "mod_req_floor_tip": {
+      "en": "Appears from floor {n}",
+      "text": "ปรากฏตั้งแต่ชั้น {n}"
+    },
+    "mod_req_gold": {
+      "en": "{n} Gold",
+      "text": "{n} ทอง"
+    },
+    "mod_req_gold_ally": {
+      "en": "A teammate needs {n} Gold",
+      "text": "พันธมิตรต้องการ {n} ทอง"
+    },
+    "mod_req_gold_or_foul_tip": {
+      "en": "Needs {n} Gold or a Foul Potion",
+      "text": "ต้องการ {n} ทอง หรือน้ำยาเสีย"
+    },
+    "mod_req_gold_tip": {
+      "en": "Needs {n} Gold",
+      "text": "ต้องการ {n} ทอง"
+    },
+    "mod_req_hp": {
+      "en": "{n} HP",
+      "text": "{n} HP"
+    },
+    "mod_req_hp_ally": {
+      "en": "A teammate needs {n} HP",
+      "text": "พันธมิตรต้องการ {n} HP"
+    },
+    "mod_req_hp_max": {
+      "en": "≤{n}% HP",
+      "text": "≤{n}% HP"
+    },
+    "mod_req_hp_max_ally": {
+      "en": "A teammate needs HP at or below {n}% of Max HP",
+      "text": "พันธมิตรต้องมี HP ไม่เกิน {n}% ของ HP สูงสุด"
+    },
+    "mod_req_hp_max_tip": {
+      "en": "Needs HP at or below {n}% of Max HP",
+      "text": "ต้องมี HP ไม่เกิน {n}% ของ HP สูงสุด"
+    },
+    "mod_req_hp_tip": {
+      "en": "Needs {n} HP",
+      "text": "ต้องการ {n} HP"
+    },
+    "mod_req_lantern": {
+      "en": "Lantern Key",
+      "text": "กุญแจตะเกียง"
+    },
+    "mod_req_lantern_tip": {
+      "en": "Appears in Act 3's first ? room with the Lantern Key",
+      "text": "ปรากฏในห้องปริศนาห้องแรกขององก์ 3 เมื่อมีกุญแจตะเกียง"
+    },
+    "mod_req_locked": {
+      "en": "Locked",
+      "text": "ล็อก"
+    },
+    "mod_req_locked_tip": {
+      "en": "Can't appear right now",
+      "text": "ไม่สามารถปรากฏได้ในตอนนี้"
+    },
+    "mod_req_or_foul": {
+      "en": "or Foul Potion",
+      "text": "หรือน้ำยาเสีย"
+    },
+    "mod_req_perfect_fit": {
+      "en": "Perfect Fit card",
+      "text": "การ์ดสำหรับมนตร์เหมาะเหม็ง"
+    },
+    "mod_req_perfect_fit_ally": {
+      "en": "A teammate needs a card that can take Perfect Fit",
+      "text": "พันธมิตรต้องการการ์ดที่สามารถร่ายมนตร์ด้วยมนตร์เหมาะเหม็งได้"
+    },
+    "mod_req_perfect_fit_tip": {
+      "en": "Needs a card that can take Perfect Fit",
+      "text": "ต้องการการ์ดที่สามารถร่ายมนตร์ด้วยมนตร์เหมาะเหม็งได้"
+    },
+    "mod_req_pet": {
+      "en": "Has event pet",
+      "text": "มีสัตว์เลี้ยงจากเหตุการณ์"
+    },
+    "mod_req_pet_ally": {
+      "en": "Can't appear while a teammate has an event pet",
+      "text": "ไม่ปรากฏขณะที่พันธมิตรมีสัตว์เลี้ยงจากเหตุการณ์"
+    },
+    "mod_req_pet_tip": {
+      "en": "Can't appear while you have an event pet",
+      "text": "ไม่ปรากฏขณะที่คุณมีสัตว์เลี้ยงจากเหตุการณ์"
+    },
+    "mod_req_potion": {
+      "en": "1 Potion",
+      "text": "ขวดยา 1 ขวด"
+    },
+    "mod_req_potion_ally": {
+      "en": "A teammate needs a potion",
+      "text": "พันธมิตรต้องการขวดยา 1 ขวด"
+    },
+    "mod_req_potion_tip": {
+      "en": "Needs a potion",
+      "text": "ต้องการขวดยา 1 ขวด"
+    },
+    "mod_req_potions": {
+      "en": "{n} Potions",
+      "text": "ขวดยา {n} ขวด"
+    },
+    "mod_req_potions_ally": {
+      "en": "A teammate needs {n} potions",
+      "text": "พันธมิตรต้องการขวดยา {n} ขวด"
+    },
+    "mod_req_potions_tip": {
+      "en": "Needs {n} potions",
+      "text": "ต้องการขวดยา {n} ขวด"
+    },
+    "mod_req_relic": {
+      "en": "1 Relic",
+      "text": "เครื่องราง 1 ชิ้น"
+    },
+    "mod_req_relic_ally": {
+      "en": "A teammate needs a tradable relic",
+      "text": "พันธมิตรต้องการเครื่องรางที่สามารถมอบให้ได้ 1 ชิ้น"
+    },
+    "mod_req_relic_tip": {
+      "en": "Needs a tradable relic",
+      "text": "ต้องการเครื่องรางที่สามารถมอบให้ได้ 1 ชิ้น"
+    },
+    "mod_req_relics": {
+      "en": "{n} Relics",
+      "text": "เครื่องราง {n} ชิ้น"
+    },
+    "mod_req_relics_ally": {
+      "en": "A teammate needs {n} tradable relics",
+      "text": "พันธมิตรต้องการเครื่องรางที่สามารถมอบให้ได้ {n} ชิ้น"
+    },
+    "mod_req_relics_tip": {
+      "en": "Needs {n} tradable relics",
+      "text": "ต้องการเครื่องรางที่สามารถมอบให้ได้ {n} ชิ้น"
+    },
+    "mod_req_removable": {
+      "en": "Removable card",
+      "text": "การ์ดที่กำจัดได้"
+    },
+    "mod_req_removable_ally": {
+      "en": "A teammate needs a removable card",
+      "text": "พันธมิตรต้องการการ์ดที่สามารถกำจัดได้"
+    },
+    "mod_req_removable_tip": {
+      "en": "Needs a removable card",
+      "text": "ต้องการการ์ดที่สามารถกำจัดได้"
+    },
+    "mod_req_solo": {
+      "en": "Solo only",
+      "text": "เล่นคนเดียวเท่านั้น"
+    },
+    "mod_req_solo_tip": {
+      "en": "Single-player only",
+      "text": "เฉพาะโหมดคนเดียว"
+    },
+    "mod_req_spiral": {
+      "en": "Spiral card",
+      "text": "การ์ดสำหรับมนตร์หมุนวน"
+    },
+    "mod_req_spiral_ally": {
+      "en": "A teammate needs a card that can take Spiral",
+      "text": "พันธมิตรต้องการการ์ดที่สามารถร่ายมนตร์ด้วยมนตร์หมุนวนได้"
+    },
+    "mod_req_spiral_tip": {
+      "en": "Needs a card that can take Spiral",
+      "text": "ต้องการการ์ดที่สามารถร่ายมนตร์ด้วยมนตร์หมุนวนได้"
+    },
+    "mod_req_strikes": {
+      "en": "{n} Strike",
+      "text": "จู่โจม {n} ใบ"
+    },
+    "mod_req_strikes_ally": {
+      "en": "A teammate needs {n} removable Basic Strikes",
+      "text": "พันธมิตรต้องการการ์ดจู่โจมพื้นฐานที่สามารถกำจัดได้ {n} ใบ"
+    },
+    "mod_req_strikes_tip": {
+      "en": "Needs {n} removable Basic Strikes",
+      "text": "ต้องการการ์ดจู่โจมพื้นฐานที่สามารถกำจัดได้ {n} ใบ"
+    },
+    "mod_req_transform": {
+      "en": "{n} Transformable",
+      "text": "แปรสภาพได้ {n} ใบ"
+    },
+    "mod_req_transform_ally": {
+      "en": "A teammate needs {n} transformable cards",
+      "text": "พันธมิตรต้องการการ์ดที่สามารถแปรสภาพได้ {n} ใบ"
+    },
+    "mod_req_transform_tip": {
+      "en": "Needs {n} transformable cards",
+      "text": "ต้องการการ์ดที่สามารถแปรสภาพได้ {n} ใบ"
+    },
     "mod_seen": {
       "en": "Already seen",
       "text": "เคยพบแล้ว"
