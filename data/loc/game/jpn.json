@@ -673,7 +673,8 @@
       "CARD_RARITY.STATUS": "状態異常"
     },
     "main_menu_ui": {
-      "DREAD.title": "ドレッド"
+      "DREAD.title": "ドレッド",
+      "SETTINGS": "設定"
     },
     "map": {
       "LEGEND_BOSS.title": "ボス",

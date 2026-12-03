@@ -10554,6 +10554,29 @@
     "at": "2026-11-16"
    }
   },
+  "ui:mod_click_opens": {
+   "text": "Tıkladığın düşmanı aç",
+   "en": "Open an enemy when you click it",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-12-03",
+   "review": {
+    "text": "Tıkladığın düşmanı aç",
+    "back": "Open the enemy you click",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-12-03"
+   }
+  },
   "ui:mod_close_panel": {
    "text": "Paneli kapat",
    "en": "Close panel",
@@ -10621,6 +10644,29 @@
      "model": "claude-opus-5-5"
     },
     "at": "2026-11-16"
+   }
+  },
+  "ui:mod_hide_gone": {
+   "text": "Yenilen düşmanları gizle",
+   "en": "Hide defeated enemies",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-12-03",
+   "review": {
+    "text": "Yenilen düşmanları gizle",
+    "back": "Hide defeated enemies (literally \"hide the enemies that were beaten\"; imperative/toggle label. Second reading: \"yenilen\" is also the everyday passive of \"yemek\", so out of context it could be read as \"hide the eaten enemies\", but next to \"düşmanları\" the \"defeated\" reading wins.)",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-12-03"
    }
   },
   "ui:mod_lang_auto": {

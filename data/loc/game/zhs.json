@@ -673,7 +673,8 @@
       "CARD_RARITY.STATUS": "状态"
     },
     "main_menu_ui": {
-      "DREAD.title": "恐惧"
+      "DREAD.title": "恐惧",
+      "SETTINGS": "设置"
     },
     "map": {
       "LEGEND_BOSS.title": "Boss",

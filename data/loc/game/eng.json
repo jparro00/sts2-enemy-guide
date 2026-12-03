@@ -673,7 +673,8 @@
       "CARD_RARITY.STATUS": "Status"
     },
     "main_menu_ui": {
-      "DREAD.title": "Dread"
+      "DREAD.title": "Dread",
+      "SETTINGS": "Settings"
     },
     "map": {
       "LEGEND_BOSS.title": "Boss",
