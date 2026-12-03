@@ -221,6 +221,10 @@
       "en": "Close the panel on a click outside it",
       "text": "Dışına tıklanınca paneli kapat"
     },
+    "mod_click_opens": {
+      "en": "Open an enemy when you click it",
+      "text": "Tıkladığın düşmanı aç"
+    },
     "mod_close_panel": {
       "en": "Close panel",
       "text": "Paneli kapat"
@@ -232,6 +236,10 @@
     "mod_dock": {
       "en": "Dock",
       "text": "Sabitle"
+    },
+    "mod_hide_gone": {
+      "en": "Hide defeated enemies",
+      "text": "Yenilen düşmanları gizle"
     },
     "mod_lang_auto": {
       "en": "Auto ({lang})",

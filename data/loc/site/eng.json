@@ -84,9 +84,11 @@
     "minion_badge": "{name} — abandons combat without their leader",
     "mod_auto_close": "Auto-close",
     "mod_auto_close_tip": "Close the panel on a click outside it",
+    "mod_click_opens": "Open an enemy when you click it",
     "mod_close_panel": "Close panel",
     "mod_current": "Current",
     "mod_dock": "Dock",
+    "mod_hide_gone": "Hide defeated enemies",
     "mod_lang_auto": "Auto ({lang})",
     "mod_like_steam": "Like Us On Steam!",
     "mod_loading": "Loading data...",
@@ -157,6 +159,10 @@
     "mod_req_transform_ally": "A teammate needs {n} transformable cards",
     "mod_req_transform_tip": "Needs {n} transformable cards",
     "mod_seen": "Already seen",
+    "mod_settings": {
+      "text": "Settings",
+      "game": "main_menu_ui:SETTINGS"
+    },
     "mod_update": "Mod update available",
     "mod_versions": "Data v{data} · Game v{game}",
     "moves": "Moves",

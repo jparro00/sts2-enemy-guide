@@ -673,7 +673,8 @@
       "CARD_RARITY.STATUS": "Condição"
     },
     "main_menu_ui": {
-      "DREAD.title": "Pesadelo"
+      "DREAD.title": "Pesadelo",
+      "SETTINGS": "Configurações"
     },
     "map": {
       "LEGEND_BOSS.title": "Chefe",

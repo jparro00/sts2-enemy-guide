@@ -221,6 +221,10 @@
       "en": "Close the panel on a click outside it",
       "text": "Закрывать панель при щелчке за ее пределами"
     },
+    "mod_click_opens": {
+      "en": "Open an enemy when you click it",
+      "text": "Открывать врага по нажатию"
+    },
     "mod_close_panel": {
       "en": "Close panel",
       "text": "Закрыть панель"
@@ -232,6 +236,10 @@
     "mod_dock": {
       "en": "Dock",
       "text": "Закрепить"
+    },
+    "mod_hide_gone": {
+      "en": "Hide defeated enemies",
+      "text": "Скрывать побежденных врагов"
     },
     "mod_lang_auto": {
       "en": "Auto ({lang})",

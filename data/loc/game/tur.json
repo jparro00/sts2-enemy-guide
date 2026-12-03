@@ -672,7 +672,8 @@
       "CARD_RARITY.STATUS": "Durum"
     },
     "main_menu_ui": {
-      "DREAD.title": "Dehşet"
+      "DREAD.title": "Dehşet",
+      "SETTINGS": "Ayarlar"
     },
     "map": {
       "LEGEND_BOSS.title": "Boss",

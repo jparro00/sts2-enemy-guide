@@ -672,7 +672,8 @@
       "CARD_RARITY.STATUS": "Status"
     },
     "main_menu_ui": {
-      "DREAD.title": "Kelam"
+      "DREAD.title": "Kelam",
+      "SETTINGS": "Pengaturan"
     },
     "map": {
       "LEGEND_BOSS.title": "Bos",

@@ -221,6 +221,10 @@
       "en": "Close the panel on a click outside it",
       "text": "Chiude il pannello con un clic all'esterno"
     },
+    "mod_click_opens": {
+      "en": "Open an enemy when you click it",
+      "text": "Apri un nemico facendo clic su di esso"
+    },
     "mod_close_panel": {
       "en": "Close panel",
       "text": "Chiudi pannello"
@@ -232,6 +236,10 @@
     "mod_dock": {
       "en": "Dock",
       "text": "Aggancia"
+    },
+    "mod_hide_gone": {
+      "en": "Hide defeated enemies",
+      "text": "Nascondi nemici sconfitti"
     },
     "mod_lang_auto": {
       "en": "Auto ({lang})",

@@ -673,7 +673,8 @@
       "CARD_RARITY.STATUS": "Statut"
     },
     "main_menu_ui": {
-      "DREAD.title": "Effroi"
+      "DREAD.title": "Effroi",
+      "SETTINGS": "Paramètres"
     },
     "map": {
       "LEGEND_BOSS.title": "Boss",
