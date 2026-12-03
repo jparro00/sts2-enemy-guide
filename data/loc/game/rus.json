@@ -620,7 +620,8 @@
       "CARD_RARITY.STATUS": "Статус"
     },
     "main_menu_ui": {
-      "DREAD.title": "Кошмар"
+      "DREAD.title": "Кошмар",
+      "SETTINGS": "Настройки"
     },
     "map": {
       "LEGEND_BOSS.title": "Босс",

@@ -221,6 +221,10 @@
       "en": "Close the panel on a click outside it",
       "text": "Tutup panel saat mengeklik di luarnya"
     },
+    "mod_click_opens": {
+      "en": "Open an enemy when you click it",
+      "text": "Buka musuh saat diklik"
+    },
     "mod_close_panel": {
       "en": "Close panel",
       "text": "Tutup panel"
@@ -232,6 +236,10 @@
     "mod_dock": {
       "en": "Dock",
       "text": "Tambatkan"
+    },
+    "mod_hide_gone": {
+      "en": "Hide defeated enemies",
+      "text": "Sembunyikan musuh yang dikalahkan"
     },
     "mod_lang_auto": {
       "en": "Auto ({lang})",

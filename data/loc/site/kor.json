@@ -221,6 +221,10 @@
       "en": "Close the panel on a click outside it",
       "text": "패널 바깥을 클릭하면 패널 닫기"
     },
+    "mod_click_opens": {
+      "en": "Open an enemy when you click it",
+      "text": "클릭한 적 열기"
+    },
     "mod_close_panel": {
       "en": "Close panel",
       "text": "패널 닫기"
@@ -232,6 +236,10 @@
     "mod_dock": {
       "en": "Dock",
       "text": "도킹"
+    },
+    "mod_hide_gone": {
+      "en": "Hide defeated enemies",
+      "text": "처치한 적 숨기기"
     },
     "mod_lang_auto": {
       "en": "Auto ({lang})",

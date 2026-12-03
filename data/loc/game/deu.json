@@ -621,7 +621,8 @@
       "CARD_RARITY.STATUS": "Status"
     },
     "main_menu_ui": {
-      "DREAD.title": "Grauen"
+      "DREAD.title": "Grauen",
+      "SETTINGS": "Einstellungen"
     },
     "map": {
       "LEGEND_BOSS.title": "Boss",

@@ -221,6 +221,10 @@
       "en": "Close the panel on a click outside it",
       "text": "パネルの外をクリックすると閉じる"
     },
+    "mod_click_opens": {
+      "en": "Open an enemy when you click it",
+      "text": "クリックした敵を開く"
+    },
     "mod_close_panel": {
       "en": "Close panel",
       "text": "パネルを閉じる"
@@ -232,6 +236,10 @@
     "mod_dock": {
       "en": "Dock",
       "text": "ドッキング"
+    },
+    "mod_hide_gone": {
+      "en": "Hide defeated enemies",
+      "text": "倒した敵を非表示"
     },
     "mod_lang_auto": {
       "en": "Auto ({lang})",

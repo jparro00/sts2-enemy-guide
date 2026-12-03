@@ -221,6 +221,10 @@
       "en": "Close the panel on a click outside it",
       "text": "ปิดแผงเมื่อคลิกด้านนอก"
     },
+    "mod_click_opens": {
+      "en": "Open an enemy when you click it",
+      "text": "เปิดศัตรูเมื่อคลิก"
+    },
     "mod_close_panel": {
       "en": "Close panel",
       "text": "ปิดแผง"
@@ -232,6 +236,10 @@
     "mod_dock": {
       "en": "Dock",
       "text": "ยึดติด"
+    },
+    "mod_hide_gone": {
+      "en": "Hide defeated enemies",
+      "text": "ซ่อนศัตรูที่ถูกสังหาร"
     },
     "mod_lang_auto": {
       "en": "Auto ({lang})",

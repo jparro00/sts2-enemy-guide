@@ -9344,6 +9344,29 @@
     "at": "2026-11-16"
    }
   },
+  "ui:mod_click_opens": {
+   "text": "Ouvrir un ennemi en cliquant dessus",
+   "en": "Open an enemy when you click it",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-12-03",
+   "review": {
+    "text": "Ouvrir un ennemi en cliquant dessus",
+    "back": "Open an enemy by clicking on it",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-12-03"
+   }
+  },
   "ui:mod_close_panel": {
    "text": "Fermer le panneau",
    "en": "Close panel",
@@ -9411,6 +9434,29 @@
      "model": "claude-opus-5-5"
     },
     "at": "2026-11-16"
+   }
+  },
+  "ui:mod_hide_gone": {
+   "text": "Cacher les ennemis vaincus",
+   "en": "Hide defeated enemies",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-12-03",
+   "review": {
+    "text": "Cacher les ennemis vaincus",
+    "back": "Hide the defeated enemies",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-12-03"
    }
   },
   "ui:mod_lang_auto": {

@@ -619,7 +619,8 @@
       "CARD_RARITY.STATUS": "Stan"
     },
     "main_menu_ui": {
-      "DREAD.title": "Groza"
+      "DREAD.title": "Groza",
+      "SETTINGS": "Ustawienia"
     },
     "map": {
       "LEGEND_BOSS.title": "Boss",

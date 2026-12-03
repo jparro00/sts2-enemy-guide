@@ -221,6 +221,10 @@
       "en": "Close the panel on a click outside it",
       "text": "Cierra el panel al hacer clic fuera de él"
     },
+    "mod_click_opens": {
+      "en": "Open an enemy when you click it",
+      "text": "Abrir un enemigo al hacer clic en él"
+    },
     "mod_close_panel": {
       "en": "Close panel",
       "text": "Cerrar panel"
@@ -232,6 +236,10 @@
     "mod_dock": {
       "en": "Dock",
       "text": "Acoplar"
+    },
+    "mod_hide_gone": {
+      "en": "Hide defeated enemies",
+      "text": "Ocultar enemigos derrotados"
     },
     "mod_lang_auto": {
       "en": "Auto ({lang})",

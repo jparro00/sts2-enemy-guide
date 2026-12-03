@@ -621,7 +621,8 @@
       "CARD_RARITY.STATUS": "상태이상"
     },
     "main_menu_ui": {
-      "DREAD.title": "드레드"
+      "DREAD.title": "드레드",
+      "SETTINGS": "설정"
     },
     "map": {
       "LEGEND_BOSS.title": "보스",

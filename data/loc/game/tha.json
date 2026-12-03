@@ -543,6 +543,9 @@
       "CARD_RARITY.QUEST": "ภารกิจ",
       "CARD_RARITY.STATUS": "สถานะ"
     },
+    "main_menu_ui": {
+      "SETTINGS": "การตั้งค่า"
+    },
     "map": {
       "LEGEND_BOSS.title": "บอส",
       "LEGEND_ELITE.hoverTip.title": "ลูกพี่ทั้งหลาย",
