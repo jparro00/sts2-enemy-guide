@@ -74,7 +74,7 @@ leaf-slime-small,Goop,Add 1 Slimed to Discard,slimed,add_statuses,,GOOP_MOVE
 leaf-slime-medium,Sticky Shot,Add 2 Slimed to Discard,slimed,add_statuses,,STICKY_SHOT
 leaf-slime-medium,Clump Shot,Damage 8 (9),,attack,,CLUMP_SHOT
 living-fog,Advanced Gas,Damage 8 (9); Apply {smoggy},,"attack, affliction",,ADVANCED_GAS_MOVE
-living-fog,Bloat,Summon 1 Gas Bomb,,summon,,BLOAT_MOVE
+living-fog,Bloat,Damage 5 (6); Summon 1 Gas Bomb,,"attack, summon",,BLOAT_MOVE
 living-fog,Super Gas Blast,Damage 8 (9),,attack,,SUPER_GAS_BLAST_MOVE
 gas-bomb,Explode,Damage 8 (9); Dies,,deathblow,,EXPLODE_MOVE
 living-shield,Shield Slam,Damage 6,,attack,,SHIELD_SLAM_MOVE
