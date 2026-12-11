@@ -59,27 +59,33 @@ When branching from master, `master`'s config has an empty `betaVersion`, so the
 - (When branching from an active beta branch instead, master already carries the correct `betaVersion` — no master change needed.)
 
 ## Step 3: Decompile game files
-Run the GDRE tools extraction:
+**From v0.115.0 the PCK no longer ships the game's C# source** (`res://src/**/*.cs` matches nothing, and GDRE says
+"no files found that match includes"). Decompile the code from `sts2.dll` with ilspycmd, and take only the text from
+the PCK with GDRE.
+
+First keep the previous patch's copy to diff against: `cp -r raw/src raw/localization <scratch>/raw-old/`.
+
+The code (the whole assembly, into nested folders, the same layout the old PCK sources had):
+```bash
+ilspycmd --nested-directories -p -o "<scratch>/ilspy" \
+  -r "/d/Steam/steamapps/common/Slay the Spire 2/data_sts2_windows_x86_64" \
+  "/d/Steam/steamapps/common/Slay the Spire 2/data_sts2_windows_x86_64/sts2.dll"
+cp -r "<scratch>/ilspy/MegaCrit/Sts2/." raw/src/
+```
+The English text:
 ```bash
 "/c/Users/jparr/Downloads/GDRE_tools/gdre_tools.exe" --headless \
   "--recover=/d/Steam/steamapps/common/Slay the Spire 2/SlayTheSpire2.pck" \
   "--output=/c/Users/jparr/Documents/claude/sts2/raw" \
-  "--include=res://src/Core/Models/Monsters/*.cs" \
-  "--include=res://src/Core/Models/Events/*.cs" \
-  "--include=res://src/Core/Models/Encounters/*.cs" \
-  "--include=res://localization/eng/powers.json" \
-  "--include=res://localization/eng/monsters.json" \
-  "--include=res://localization/eng/events.json" \
-  "--include=res://localization/eng/relics.json" \
-  "--include=res://localization/eng/potions.json" \
-  "--include=res://localization/eng/cards.json" \
-  "--include=res://localization/eng/enchantments.json"
+  "--include=res://localization/eng/*.json"
 ```
 Files land at:
-- `raw/src/Core/Models/Monsters/*.cs`
-- `raw/src/Core/Models/Events/*.cs`
-- `raw/src/Core/Models/Encounters/*.cs`
+- `raw/src/Core/Models/{Monsters,Events,Encounters,Powers,Dread,...}/*.cs`
 - `raw/localization/eng/*.json`
+
+Then diff against the old copy: `diff -rq --strip-trailing-cr -x '*.uid' <old>/src/Core/Models/<dir> raw/src/Core/Models/<dir>`
+for Monsters, Events, Encounters, Dread and Powers, and compare the JSON key by key. Patch notes miss changes,
+and the diff catches them. ilspycmd's output matches the old PCK sources line for line, so only real changes show up.
 
 ## Step 4: Extract new asset images
 Only if the patch adds new powers/relics/potions/enchantments:

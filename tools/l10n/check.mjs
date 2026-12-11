@@ -24,7 +24,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { SITE, bootSite, gameLoc, opt, readSite, runOracle, setCsvColumn } from './lib.mjs';
-import { loadSite, loadMeta, siteText } from './translations.mjs';
+import { loadSite, loadMeta, siteText, renamedTerms } from './translations.mjs';
 
 const [mode, ...files] = process.argv.slice(2).filter(a => !a.startsWith('--'));
 const langFiles = lang => ({
@@ -252,11 +252,8 @@ if (mode === 'report') {
     const human = tracked.filter(([, m]) => m.by === 'human').length;
     const unreviewed = tracked.filter(([, m]) => m.by !== 'human' && (!m.review || m.review.text !== m.text));
     const drift = tracked.filter(([, m]) => m.by !== 'human' && m.review && m.review.text === m.text && m.review.verdict === 'drift');
-    const renamed = [];
-    if (game) for (const [id, m] of tracked) for (const [k, was] of Object.entries(m.terms || {})) {
-      const i = k.indexOf(':'), now = game.table(lang, k.slice(0, i))[k.slice(i + 1)];
-      if (typeof now === 'string' && now !== was) renamed.push(`${id}: the game's ${JSON.stringify(was)} is now ${JSON.stringify(now)}`);
-    }
+    const renamed = !game ? [] : tracked.flatMap(([id, m]) => renamedTerms(m, game, lang)
+      .map(r => `${id}: the game's ${JSON.stringify(r.was)} is now ${JSON.stringify(r.now)}`));
     const bad = missingUi.length + staleUi.length + missingText.length + untracked.length + unreviewed.length + drift.length + renamed.length;
     console.log(`${lang}: ui ${uiKeys.length - missingUi.length - staleUi.length}/${uiKeys.length} (${staleUi.length} stale), text ${needed.length - missingText.length}/${needed.length}`
       + `${unused.length ? ` (${unused.length} no longer used)` : ''}; ${human} human, ${unreviewed.length} not reviewed, ${drift.length} flagged`

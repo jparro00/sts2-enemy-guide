@@ -55,7 +55,7 @@ Convert the internal key to PascalCase class name:
 - **Powers only:** strip `_POWER` before converting, then re-add `Power` suffix: `FLUTTER_POWER` → `Flutter` → `FlutterPower`
 - All other types: straight PascalCase, no suffix
 
-## Step 4 — Extract the CS file from the PCK
+## Step 4 — Decompile the class from sts2.dll
 
 Use the class name and the type's known res:// path:
 
@@ -68,13 +68,15 @@ Use the class name and the type's known res:// path:
 | Potions | `res://src/Core/Models/Potions/{Class}.cs` | `Ashwater` |
 | Events | `res://src/Core/Models/Events/{Class}.cs` | `AbyssalBaths` |
 
-Extract with GDRE:
+**From v0.115.0 the PCK no longer ships the C# source**, so GDRE finds no `.cs`. Decompile the one class from `sts2.dll`
+with ilspycmd (namespace `MegaCrit.Sts2.Core.Models.{Type}`):
 ```bash
-"/c/Users/jparr/Downloads/GDRE_tools/gdre_tools.exe" --headless \
-  "--recover=D:/Steam/steamapps/common/Slay the Spire 2/SlayTheSpire2.pck" \
-  "--output=C:/Users/jparr/Documents/claude/sts2/raw" \
-  "--include=res://src/Core/Models/{Type}/{Class}.cs"
+ilspycmd -t "MegaCrit.Sts2.Core.Models.{Type}.{Class}" \
+  -r "D:/Steam/steamapps/common/Slay the Spire 2/data_sts2_windows_x86_64" \
+  "D:/Steam/steamapps/common/Slay the Spire 2/data_sts2_windows_x86_64/sts2.dll"
 ```
+It prints the class to stdout. `raw/src/Core/Models/{Type}/{Class}.cs` holds the copy from the last beta pipeline
+run. It is quicker to read, but it may be a patch old.
 
 ## Step 5 — Read and explain
 
