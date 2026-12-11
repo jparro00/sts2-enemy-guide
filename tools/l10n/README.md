@@ -25,7 +25,7 @@ Before any commit that touches data or `js/`: `node tools/l10n/check.mjs report 
 |---|---|
 | `extract.mjs` | the game's text the bindings use → `data/loc/game/<lang>.json`, stamped with the game version |
 | `bind.mjs` | fills the game-key columns where the site's English is the game's |
-| `pending.mjs <lang> <out> [--all] [--cross]` | the work file of what a language needs translated, with the game's terms, the game's own text for the same thing (`reference`), and `gameText` (the folder of the game's text in that language). `--cross` = the fix round (below) |
+| `pending.mjs <lang> <out> [--all] [--cross]` | the work file of what a language needs translated (missing, stale, flagged, or made with a game name the game has since renamed), with the game's terms, the game's own text for the same thing (`reference`), and `gameText` (the folder of the game's text in that language). `--cross` = the fix round (below) |
 | `fill.mjs <work> <answers>` | writes answers `{ "<n>": answer }` into a work file by item number |
 | `merge.mjs <lang> <work>` | translations → `data/loc/site/<lang>.json`, recorded in `data/loc/meta/<lang>.json`. `--check` first; `--prune` drops unused; `--human`; `--refresh-terms` after a change to how terms are found |
 | `review.mjs blind / pairs / record / accept` | the review: blind back-translation, judge, record, a person keeping a flagged one |
@@ -87,6 +87,10 @@ Lessons from the first full run (15 languages, 2026-11-16):
 - **Term hints come from `translations.mjs`.** If a hint is wrong (a monster move shadowing a card of the same
   English name), fix `termIndex` / `termsFor`, then `merge.mjs <lang> --refresh-terms` for every language.
 - Translations follow the game's text as written, even where its capitalization looks wrong (the user's call).
+- **A "renamed" item can be a wrong hint.** v0.115.0 fixed a typo in Polish God Byrd's *power* name, but the site's
+  sentence means the *card*, whose name hadn't changed. When the translation is right, answer it unchanged, then run
+  `merge.mjs <lang> --refresh-terms`. An unchanged answer keeps the old term record, so the report keeps flagging it
+  until the refresh.
 
 ## Gates
 

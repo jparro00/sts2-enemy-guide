@@ -23,7 +23,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { SITE, bootSite, gameLoc, readSite, isMain } from './lib.mjs';
-import { loadSite, loadMeta, siteText, termContext, termsFor } from './translations.mjs';
+import { loadSite, loadMeta, siteText, termContext, termsFor, renamedTerms } from './translations.mjs';
 
 export const BRIEF = [
   'Translate the English of a Slay the Spire 2 reference site (enemies, encounters, events) into the language named in "language". Players read it beside the game, in the game\'s language.',
@@ -77,6 +77,8 @@ export function pendingWork(lang, { all = false, cross = false } = {}) {
     if (!current) return { why: 'missing' };
     if (id.startsWith('ui:') && tr.ui[id.slice(3)].en !== ui[id.slice(3)]) return { why: 'stale', previous: { translation: current, why: `made from older English: ${JSON.stringify(tr.ui[id.slice(3)].en)}` } };
     const notes = flagged[id] ? { notes: flagged[id] } : {};
+    const renamed = renamedTerms(m, game, lang);
+    if (renamed.length) return { why: 'renamed', previous: { translation: current, why: `made with a game name the game has since changed: ${renamed.map(r => `${JSON.stringify(r.was)} is now ${JSON.stringify(r.now)}`).join('; ')}`, ...notes } };
     if (m && m.review && m.review.verdict === 'drift' && m.review.text === current) return { why: 'drift', previous: { translation: current, why: 'drift', note: m.review.note || '', ...notes } };
     if (flagged[id]) return { why: 'check', previous: { translation: current, why: 'flagged in other languages: check it here', ...notes } };
     return all ? { why: 'all', previous: { translation: current, why: 'current' } } : null;

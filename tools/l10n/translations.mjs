@@ -39,6 +39,17 @@ export function saveMeta(meta) {
 export const siteText = (tr, id) => id.startsWith('ui:') ? tr.ui[id.slice(3)]?.text : tr.text[id.slice(5)];
 export const today = () => new Date().toISOString().slice(0, 10);
 
+// The game names a translation was made with (meta item `terms`, "<table>:<key>" -> the game's text then) that the
+// game's text in this language now spells differently: [{ was, now }]. `game` is gameLoc() with this language.
+export function renamedTerms(item, game, lang) {
+  const renamed = [];
+  for (const [k, was] of Object.entries(item?.terms || {})) {
+    const i = k.indexOf(':'), now = game.table(lang, k.slice(0, i))[k.slice(i + 1)];
+    if (typeof now === 'string' && now !== was) renamed.push({ was, now });
+  }
+  return renamed;
+}
+
 // ── Markup a translation must keep ──
 const tokens = (s, re) => [...s.matchAll(re)].map(m => m[0]).sort().join('\u0001');
 const SLOT = /\{\w+\}/g;
