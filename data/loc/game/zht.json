@@ -1,5 +1,5 @@
 {
-  "game": "0.114.0",
+  "game": "0.115.0",
   "lang": "zht",
   "text": {
     "acts": {
@@ -1085,7 +1085,7 @@
       "ASLEEP_POWER.title": "沉睡",
       "BACK_ATTACK_LEFT_POWER.description": "從背後攻擊你時，造成的傷害增加 [blue]50%[/blue]。",
       "BACK_ATTACK_LEFT_POWER.title": "背襲",
-      "BURROWED_POWER.description": "此生物的回合開始時不會移除[gold]格擋[/gold]。若所有[gold]格擋[/gold]都被移除，則會被[gold]擊暈[/gold]。",
+      "BURROWED_POWER.description": "此生物的回合開始時不會移除[gold]格擋[/gold]。若所有[gold]格擋[/gold]都被移除，就會被[gold]擊暈[/gold]。",
       "BURROWED_POWER.title": "埋土",
       "CHAINS_OF_BINDING_POWER.description": "每回合抽到的前 [blue]{Amount}[/blue] 張牌都會帶有[gold]禁縛[/gold]異常。",
       "CHAINS_OF_BINDING_POWER.title": "禁縛鎖鏈",
@@ -1129,7 +1129,7 @@
       "HIGH_VOLTAGE_POWER.title": "高電壓",
       "ILLUSION_POWER.description": "死亡後，會在下回合以生命全滿的狀態復活。",
       "ILLUSION_POWER.title": "幻象",
-      "IMBALANCED_POWER.description": "若此生物的攻擊被任何玩家完全格擋，則會被[gold]擊暈[/gold]。",
+      "IMBALANCED_POWER.description": "若此生物的攻擊被任何玩家完全格擋，就會被[gold]擊暈[/gold]。",
       "IMBALANCED_POWER.title": "失衡",
       "IMPROVEMENT_POWER.description": "在戰鬥結束時，[gold]升級[/gold]一張隨機卡牌。",
       "IMPROVEMENT_POWER.title": "精進",
@@ -1189,7 +1189,7 @@
       "STRANGLE_POWER.title": "絞殺",
       "STRENGTH_POWER.description": "力量會使攻擊牌造成額外傷害。",
       "STRENGTH_POWER.title": "力量",
-      "SUCK_POWER.description": "每當此生物造成未被格擋的攻擊傷害時，其獲得 [blue]1[/blue] 層[gold]力量[/gold]。",
+      "SUCK_POWER.description": "每當此生物對一名玩家造成未被格擋的攻擊傷害時，其獲得 [blue]1[/blue] 層[gold]力量[/gold]。",
       "SUCK_POWER.title": "吸取",
       "SURPRISE_POWER.description": "此生物有些不對勁……",
       "SURPRISE_POWER.title": "驚奇",

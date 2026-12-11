@@ -4607,18 +4607,18 @@
    }
   },
   "text:Lose [red]{n1}%[/red] of your current HP. Obtain [gold]Wuppy[/gold] with [green]{n2}[/green] HP.": {
-   "text": "Mevcut CP'nin [red]%{n1}[/red] kadarını kaybet. [green]{n2}[/green] CP'ye sahip bir [gold]Wuppy[/gold] elde et.",
+   "text": "Mevcut CP'nin [red]%{n1}[/red] kadarını kaybet. [green]{n2}[/green] CP'ye sahip bir [gold]Vupi[/gold] elde et.",
    "by": "engine",
    "engine": "claude-code",
    "model": "claude-opus-5-5",
-   "at": "2026-11-16",
+   "at": "2026-12-11",
    "page": "event wuppy_in_trouble",
    "terms": {
-    "relics:WUPPY.title": "Wuppy"
+    "relics:WUPPY.title": "Vupi"
    },
    "review": {
-    "text": "Mevcut CP'nin [red]%{n1}[/red] kadarını kaybet. [green]{n2}[/green] CP'ye sahip bir [gold]Wuppy[/gold] elde et.",
-    "back": "Lose [red]{n1}%[/red] of your current HP. Gain a [gold]Wuppy[/gold] with [green]{n2}[/green] HP.",
+    "text": "Mevcut CP'nin [red]%{n1}[/red] kadarını kaybet. [green]{n2}[/green] CP'ye sahip bir [gold]Vupi[/gold] elde et.",
+    "back": "Lose [red]{n1}%[/red] of your current HP [CP]. Obtain a [gold]Wuppy [Vupi][/gold] with [green]{n2}[/green] HP [CP].",
     "verdict": "ok",
     "backBy": {
      "engine": "claude-code",
@@ -4629,7 +4629,7 @@
      "engine": "claude-code",
      "model": "claude-opus-5-5"
     },
-    "at": "2026-11-16"
+    "at": "2026-12-11"
    }
   },
   "text:Lose [red]{n1}[/red] HP (increases by {n2} each time). The Overcome card is re-randomized.": {
@@ -4922,6 +4922,34 @@
      "model": "claude-opus-5-5"
     },
     "at": "2026-11-16"
+   }
+  },
+  "text:Nerfed: only gains Strength when it damages a player, not Osty or Wuppy.": {
+   "text": "Zayıflatıldı: artık yalnızca bir oyuncuya hasar verdiğinde Kuvvet kazanır; Osti'ye veya Vupi'ye verdiğinde kazanmaz.",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-12-11",
+   "page": "encounter fossil-stalker",
+   "terms": {
+    "powers:STRENGTH_POWER.title": "Kuvvet",
+    "relics:WUPPY.title": "Vupi",
+    "monsters:OSTY.name": "Osti"
+   },
+   "review": {
+    "text": "Zayıflatıldı: artık yalnızca bir oyuncuya hasar verdiğinde Kuvvet kazanır; Osti'ye veya Vupi'ye verdiğinde kazanmaz.",
+    "back": "Weakened: now only gains Strength [Kuvvet] when it deals damage to a player; does not gain it when dealing it to Osty [Osti] or Wuppy [Vupi].",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-12-11"
    }
   },
   "text:New event.": {
@@ -7902,18 +7930,18 @@
    }
   },
   "text:Wuppy takes all attack damage aimed at you while alive. Its HP carries between combats, and rest sites gain a Restore option that heals it to full.": {
-   "text": "Wuppy hayattayken sana yönelik tüm saldırı hasarını üzerine alır. CP'si savaşlar arasında korunur ve Dinlenme Yerleri'ne onu tamamen iyileştiren bir İyileştir seçeneği eklenir.",
+   "text": "Vupi hayattayken sana yönelik tüm saldırı hasarını üzerine alır. CP'si savaşlar arasında korunur ve Dinlenme Yerleri'ne onu tamamen iyileştiren bir İyileştir seçeneği eklenir.",
    "by": "engine",
    "engine": "claude-code",
    "model": "claude-opus-5-5",
-   "at": "2026-11-16",
+   "at": "2026-12-11",
    "page": "event wuppy_in_trouble",
    "terms": {
-    "relics:WUPPY.title": "Wuppy"
+    "relics:WUPPY.title": "Vupi"
    },
    "review": {
-    "text": "Wuppy hayattayken sana yönelik tüm saldırı hasarını üzerine alır. CP'si savaşlar arasında korunur ve Dinlenme Yerleri'ne onu tamamen iyileştiren bir İyileştir seçeneği eklenir.",
-    "back": "While alive, Wuppy takes all attack damage aimed at you. Its HP persists between combats, and a Heal option that fully heals it is added to Rest Sites.",
+    "text": "Vupi hayattayken sana yönelik tüm saldırı hasarını üzerine alır. CP'si savaşlar arasında korunur ve Dinlenme Yerleri'ne onu tamamen iyileştiren bir İyileştir seçeneği eklenir.",
+    "back": "While Wuppy [Vupi] is alive, it takes all attack damage aimed at you onto itself. Its HP [CP] is kept between fights, and a Heal [İyileştir] option that fully heals it is added to Rest Sites [Dinlenme Yerleri].",
     "verdict": "ok",
     "backBy": {
      "engine": "claude-code",
@@ -7924,7 +7952,7 @@
      "engine": "claude-code",
      "model": "claude-opus-5-5"
     },
-    "at": "2026-11-16"
+    "at": "2026-12-11"
    }
   },
   "text:[Merchant] Guilty": {
@@ -8121,18 +8149,18 @@
    }
   },
   "text:[gold]Wuppy[/gold] accompanies you and absorbs ALL attack damage in combat. Its HP carries between combats.": {
-   "text": "[gold]Wuppy[/gold] sana eşlik eder ve savaşta TÜM saldırı hasarını üzerine alır. CP'si savaşlar arasında korunur.",
+   "text": "[gold]Vupi[/gold] sana eşlik eder ve savaşta TÜM saldırı hasarını üzerine alır. CP'si savaşlar arasında korunur.",
    "by": "engine",
    "engine": "claude-code",
    "model": "claude-opus-5-5",
-   "at": "2026-11-16",
+   "at": "2026-12-11",
    "page": "event wuppy_in_trouble",
    "terms": {
-    "relics:WUPPY.title": "Wuppy"
+    "relics:WUPPY.title": "Vupi"
    },
    "review": {
-    "text": "[gold]Wuppy[/gold] sana eşlik eder ve savaşta TÜM saldırı hasarını üzerine alır. CP'si savaşlar arasında korunur.",
-    "back": "[gold]Wuppy[/gold] accompanies you and takes ALL attack damage in combat. Its HP persists between combats.",
+    "text": "[gold]Vupi[/gold] sana eşlik eder ve savaşta TÜM saldırı hasarını üzerine alır. CP'si savaşlar arasında korunur.",
+    "back": "[gold]Wuppy [Vupi][/gold] accompanies you and takes ALL attack damage onto itself in combat. Its HP [CP] is kept between fights.",
     "verdict": "ok",
     "backBy": {
      "engine": "claude-code",
@@ -8143,7 +8171,7 @@
      "engine": "claude-code",
      "model": "claude-opus-5-5"
     },
-    "at": "2026-11-16"
+    "at": "2026-12-11"
    }
   },
   "text:a Torch Head Amalgam in play": {

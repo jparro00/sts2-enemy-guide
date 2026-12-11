@@ -832,6 +832,7 @@
     "Minions that join mid-fight gain none": "Les sbires qui rejoignent le combat en cours de route n'en gagnent pas",
     "N = # of times this move was used": "N = nombre d'utilisations de cette action",
     "Nerfed: Prickly Sponge costs {n1} Gold (was {n2}).": "Nerfé : l'Éponge rêche coûte {n1} Pièces d'or (avant : {n2}).",
+    "Nerfed: only gains Strength when it damages a player, not Osty or Wuppy.": "Nerfé : ne gagne de la Force que lorsqu'il inflige des dégâts à un joueur, pas à Titos ni à Woupi.",
     "New event.": "Nouvel événement.",
     "Normal enemies gain {n1} {p1}": "Les ennemis normaux gagnent {n1} {p1}",
     "Obtain Forgotten Soul.": "Obtenez Âme oubliée.",

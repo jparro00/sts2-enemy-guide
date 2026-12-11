@@ -49,7 +49,7 @@ smoggy,Smoggy,smoggy_power.webp,You can only play [blue]1[/blue] Skill per turn.
 soar,Soar,soar_power.webp,Receives [gold]50%[/gold] less attack damage until it lands.,,SOAR_POWER,
 steam_eruption,Steam Eruption,steam_eruption_power.webp,"When killed, deals damage at the end of your next turn.",,STEAM_ERUPTION_POWER,
 stock,Stock,stock_power.webp,"When killed, a new Axebot is summoned in its place.",,STOCK_POWER,
-suck,Suck,suck_power.webp,"Whenever this creature deals unblocked attack damage, it gains [blue]1[/blue] [gold]Strength[/gold].",,SUCK_POWER,
+suck,Suck,suck_power.webp,"Whenever this creature deals unblocked attack damage to a player, it gains [blue]1[/blue] [gold]Strength[/gold].",,SUCK_POWER,
 surprise,Surprise,surprise_power.webp,"When killed, summons 1 Sneaky Gremlin and 1 Fat Gremlin (they start stunned).",,SURPRISE_POWER,
 swipe,Swipe,swipe_power.webp,"Upon killing this enemy, the stolen card is returned.",,SWIPE_POWER,
 tangled,Tangled,tangled_power.webp,Attacks cost [blue]1[/blue] additional [gold]Energy[/gold] this turn.,,TANGLED_POWER,

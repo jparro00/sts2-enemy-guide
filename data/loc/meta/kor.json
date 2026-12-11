@@ -4924,6 +4924,34 @@
     "at": "2026-11-16"
    }
   },
+  "text:Nerfed: only gains Strength when it damages a player, not Osty or Wuppy.": {
+   "text": "하향: 이제 플레이어에게 피해를 줄 때만 힘을 얻으며, 골골이나 워피에게 피해를 줄 때는 얻지 않습니다.",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-12-11",
+   "page": "encounter fossil-stalker",
+   "terms": {
+    "powers:STRENGTH_POWER.title": "힘",
+    "relics:WUPPY.title": "워피",
+    "monsters:OSTY.name": "골골이"
+   },
+   "review": {
+    "text": "하향: 이제 플레이어에게 피해를 줄 때만 힘을 얻으며, 골골이나 워피에게 피해를 줄 때는 얻지 않습니다.",
+    "back": "Nerf: now only gains Strength [힘] when it deals damage to a player, and does not gain it when dealing damage to Golgol [골골이] or Wuppy [워피].",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-12-11"
+   }
+  },
   "text:New event.": {
    "text": "새 이벤트.",
    "by": "engine",

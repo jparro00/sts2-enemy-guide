@@ -1,5 +1,5 @@
 {
-  "game": "0.114.0",
+  "game": "0.115.0",
   "lang": "spa",
   "text": {
     "acts": {
@@ -1189,7 +1189,6 @@
       "STRANGLE_POWER.title": "Estrangular",
       "STRENGTH_POWER.description": "La Fuerza añade daño adicional a los Ataques.",
       "STRENGTH_POWER.title": "Fuerza",
-      "SUCK_POWER.description": "Cuando esta criatura inflija daño de ataque no bloqueado, gana [blue]1[/blue] de [gold]fuerza[/gold].",
       "SUCK_POWER.title": "Succión",
       "SURPRISE_POWER.description": "Esta criatura tiene algo que no me cuadra...",
       "SURPRISE_POWER.title": "Sorpresa",

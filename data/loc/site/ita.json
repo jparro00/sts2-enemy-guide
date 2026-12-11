@@ -832,6 +832,7 @@
     "Minions that join mid-fight gain none": "I seguaci che si uniscono a combattimento iniziato non ottengono nulla",
     "N = # of times this move was used": "N = n. di volte in cui è stata usata questa mossa",
     "Nerfed: Prickly Sponge costs {n1} Gold (was {n2}).": "Indebolito: Spugna spinosa costa {n1} unità d'oro (prima {n2}).",
+    "Nerfed: only gains Strength when it damages a player, not Osty or Wuppy.": "Indebolito: ottiene Forza solo quando infligge danni a un giocatore, non a Osty o Wuppy.",
     "New event.": "Nuovo evento.",
     "Normal enemies gain {n1} {p1}": "I nemici normali ottengono {n1} di {p1}",
     "Obtain Forgotten Soul.": "Ottieni Anima Dimenticata.",

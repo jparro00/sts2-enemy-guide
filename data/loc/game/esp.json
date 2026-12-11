@@ -1,5 +1,5 @@
 {
-  "game": "0.114.0",
+  "game": "0.115.0",
   "lang": "esp",
   "text": {
     "acts": {
@@ -184,7 +184,7 @@
       "EXOSKELETONS_NORMAL.title": "Muchos exoesquebichos",
       "EXOSKELETONS_WEAK.title": "exoesquebichos",
       "FABRICATOR_NORMAL.title": "mecafabricante",
-      "FAKE_MERCHANT_EVENT_ENCOUNTER.title": "¡¿el Comerciante?!",
+      "FAKE_MERCHANT_EVENT_ENCOUNTER.title": "¡¿El Comerciante?!",
       "FLYCONID_NORMAL.title": "Hongo y baba",
       "FOGMOG_NORMAL.title": "micobruma",
       "FOSSIL_STALKER_NORMAL.title": "acechafósil",
@@ -772,7 +772,7 @@
       "FAKE_MERCHANT_MONSTER.moves.SPEW_COINS.title": "Lanzar monedas",
       "FAKE_MERCHANT_MONSTER.moves.SWIPE.title": "Robo",
       "FAKE_MERCHANT_MONSTER.moves.THROW_RELIC.title": "Arrojar reliquia",
-      "FAKE_MERCHANT_MONSTER.name": "¡¿el Comerciante?!",
+      "FAKE_MERCHANT_MONSTER.name": "¡¿El Comerciante?!",
       "FAT_GREMLIN.moves.FLEE.title": "Fuga",
       "FAT_GREMLIN.moves.SPAWNED.title": "Despertar",
       "FAT_GREMLIN.name": "Gremlin ávaro",
@@ -1187,7 +1187,6 @@
       "STRANGLE_POWER.title": "Estrangulación",
       "STRENGTH_POWER.description": "Fuerza brinda daño adicional a los ataques.",
       "STRENGTH_POWER.title": "Fuerza",
-      "SUCK_POWER.description": "Cuando esta criatura inflige daño de ataque sin bloquear, obtiene [blue]1[/blue] de [gold]fuerza[/gold].",
       "SUCK_POWER.title": "Absorción",
       "SURPRISE_POWER.description": "Esta criatura tiene algo raro...",
       "SURPRISE_POWER.title": "Sorpresa",

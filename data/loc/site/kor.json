@@ -832,6 +832,7 @@
     "Minions that join mid-fight gain none": "전투 도중 합류한 하수인은 얻지 않습니다",
     "N = # of times this move was used": "N = 이 행동의 사용 횟수",
     "Nerfed: Prickly Sponge costs {n1} Gold (was {n2}).": "하향: 꺼끌꺼끌한 스펀지의 비용이 골드 {n1}(이전 {n2})입니다.",
+    "Nerfed: only gains Strength when it damages a player, not Osty or Wuppy.": "하향: 이제 플레이어에게 피해를 줄 때만 힘을 얻으며, 골골이나 워피에게 피해를 줄 때는 얻지 않습니다.",
     "New event.": "새 이벤트.",
     "Normal enemies gain {n1} {p1}": "일반 적이 {p1}을(를) {n1} 얻습니다",
     "Obtain Forgotten Soul.": "잊힌 영혼을 얻습니다.",

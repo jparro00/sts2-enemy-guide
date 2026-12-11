@@ -832,6 +832,7 @@
     "Minions that join mid-fight gain none": "Прислужники, присоединившиеся во время боя, не получают ничего",
     "N = # of times this move was used": "N = сколько раз использовано это действие",
     "Nerfed: Prickly Sponge costs {n1} Gold (was {n2}).": "Ослаблено: «Колючая губка» стоит {n1} золота (было {n2}).",
+    "Nerfed: only gains Strength when it damages a player, not Osty or Wuppy.": "Ослаблено: получает Силу, только когда наносит урон игроку, а не Косте или Вопсу.",
     "New event.": "Новое событие.",
     "Normal enemies gain {n1} {p1}": "Обычные враги получают {p1}: {n1}",
     "Obtain Forgotten Soul.": "Получить реликвию «Позабытая душа».",

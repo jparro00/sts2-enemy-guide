@@ -4924,6 +4924,34 @@
     "at": "2026-11-16"
    }
   },
+  "text:Nerfed: only gains Strength when it damages a player, not Osty or Wuppy.": {
+   "text": "Empeorado: solo gana Fuerza cuando daña a un jugador, no a Puro Hueso ni a Camakrilito.",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-12-11",
+   "page": "encounter fossil-stalker",
+   "terms": {
+    "powers:STRENGTH_POWER.title": "Fuerza",
+    "relics:WUPPY.title": "Camakrilito",
+    "monsters:OSTY.name": "Puro Hueso"
+   },
+   "review": {
+    "text": "Empeorado: solo gana Fuerza cuando daña a un jugador, no a Puro Hueso ni a Camakrilito.",
+    "back": "Made worse: only gains Strength [Fuerza] when it damages a player, not Pure Bone [Puro Hueso] nor Little Krill-Bed [Camakrilito].",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-12-11"
+   }
+  },
   "text:New event.": {
    "text": "Evento nuevo.",
    "by": "engine",

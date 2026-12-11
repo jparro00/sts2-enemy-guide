@@ -1,4 +1,5 @@
 Type,Name,Change,Patch
+monster,fossil-stalker,"Nerfed: only gains Strength when it damages a player, not Osty or Wuppy.",0.115.0
 monster,exoskeleton,"Changed: Hard to Kill now caps HP lost, not damage taken, so damage to Block isn't capped.",0.114.0
 monster,magi-knight,"Changed: Dampen now removes all of a card's upgrades, not just one.",0.114.0
 monster,axebot,"Changed: HP is now a fixed value, 70-78 (76-86) → 70 (80).",0.113.0

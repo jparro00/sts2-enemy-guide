@@ -533,6 +533,9 @@
      "model": "claude-opus-5-5"
     },
     "at": "2026-11-16"
+   },
+   "terms": {
+    "events:COLORFUL_PHILOSOPHERS.pages.INITIAL.options.FOOL.title": "Żółty"
    }
   },
   "text:After Amalgam dies: Cycles {m1} → {m2} → {m3}.": {
@@ -567,7 +570,7 @@
    "page": "event byrdonis_nest",
    "terms": {
     "cards:BYRD_SWOOP.title": "Pikowanie",
-    "powers:GOD_BYRD_POWER.title": "Śmierć z niebia",
+    "powers:GOD_BYRD_POWER.title": "Śmierć z nieba",
     "relics:BYRDINE.title": "Ptaszonys",
     "relics:BYRDPIP.title": "Ptoszek"
    },
@@ -2855,6 +2858,7 @@
    "at": "2026-11-16",
    "page": "event thermae_nonupeipe",
    "terms": {
+    "events:THERMAE_NONUPEIPE.pages.INITIAL.options.DRINK_WATERS.title": "Napij się wody",
     "relics:LOOMING_FRUIT.title": "Róg obfitości"
    },
    "review": {
@@ -4556,6 +4560,7 @@
    "at": "2026-11-16",
    "page": "event waterfall_of_obvious_secrets",
    "terms": {
+    "events:WATERFALL_OF_OBVIOUS_SECRETS.pages.ENTER.options.NEGOTIATE_LOCKED.title": "Zablokowane",
     "static_hover_tips:MONEY_POUCH.title": "Złoto"
    },
    "review": {
@@ -4582,6 +4587,7 @@
    "at": "2026-11-16",
    "page": "event thermae_nonupeipe",
    "terms": {
+    "relics:BATH_ROBES.title": "Szlafrok",
     "static_hover_tips:MONEY_POUCH.title": "Złoto"
    },
    "review": {
@@ -4621,6 +4627,9 @@
      "model": "claude-opus-5-5"
     },
     "at": "2026-11-16"
+   },
+   "terms": {
+    "relics:WUPPY.title": "Glutek"
    }
   },
   "text:Lose [red]{n1}[/red] HP (increases by {n2} each time). The Overcome card is re-randomized.": {
@@ -4913,6 +4922,34 @@
      "model": "claude-opus-5-5"
     },
     "at": "2026-11-16"
+   }
+  },
+  "text:Nerfed: only gains Strength when it damages a player, not Osty or Wuppy.": {
+   "text": "Osłabienie: zyskuje Siłę tylko wtedy, gdy zadaje obrażenia graczowi, a nie Kostkowi ani Glutkowi.",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-12-11",
+   "page": "encounter fossil-stalker",
+   "terms": {
+    "powers:STRENGTH_POWER.title": "Siła",
+    "relics:WUPPY.title": "Glutek",
+    "monsters:OSTY.name": "Kostek"
+   },
+   "review": {
+    "text": "Osłabienie: zyskuje Siłę tylko wtedy, gdy zadaje obrażenia graczowi, a nie Kostkowi ani Glutkowi.",
+    "back": "Weakening: gains Strength [Siła] only when it deals damage to a player, and not to Little Bone [Kostek] or Little Blob [Glutek].",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-12-11"
    }
   },
   "text:New event.": {
@@ -5516,6 +5553,7 @@
    "at": "2026-11-16",
    "page": "event thermae_nonupeipe",
    "terms": {
+    "relics:BATH_TOWEL.title": "Ręcznik kąpielowy",
     "static_hover_tips:MONEY_POUCH.title": "Złoto"
    },
    "review": {
@@ -7168,6 +7206,11 @@
      "model": "claude-opus-5-5"
     },
     "at": "2026-11-16"
+   },
+   "terms": {
+    "relics:TORMENTOUS_COLLAR.title": "Obroża sadysty",
+    "relics:OBSIDIAN_VICE.title": "Obsydianowe imadło",
+    "relics:THUMBSCREW.title": "Zgniatacz kciuków"
    }
   },
   "text:The following items are guaranteed to be in the minigame:": {
@@ -7907,6 +7950,9 @@
      "model": "claude-opus-5-5"
     },
     "at": "2026-11-16"
+   },
+   "terms": {
+    "relics:WUPPY.title": "Glutek"
    }
   },
   "text:[Merchant] Guilty": {
@@ -8123,6 +8169,9 @@
      "model": "claude-opus-5-5"
     },
     "at": "2026-11-16"
+   },
+   "terms": {
+    "relics:WUPPY.title": "Glutek"
    }
   },
   "text:a Torch Head Amalgam in play": {

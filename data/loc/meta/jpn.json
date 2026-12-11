@@ -513,15 +513,18 @@
    }
   },
   "text:Added: Yellow option ({n1} Fool cards).": {
-   "text": "追加：黄の選択肢（フールのカード{n1}枚）。",
+   "text": "追加：イエローの選択肢（フールのカード{n1}枚）。",
    "by": "engine",
    "engine": "claude-code",
    "model": "claude-opus-5-5",
-   "at": "2026-11-16",
+   "at": "2026-12-11",
    "page": "event colorful_philosophers",
+   "terms": {
+    "events:COLORFUL_PHILOSOPHERS.pages.INITIAL.options.FOOL.title": "イエロー"
+   },
    "review": {
-    "text": "追加：黄の選択肢（フールのカード{n1}枚）。",
-    "back": "Added: Yellow option ({n1} Fool cards).",
+    "text": "追加：イエローの選択肢（フールのカード{n1}枚）。",
+    "back": "Added: Yellow option ({n1} Fool [フール] cards).",
     "verdict": "ok",
     "backBy": {
      "engine": "claude-code",
@@ -532,10 +535,7 @@
      "engine": "claude-code",
      "model": "claude-opus-5-5"
     },
-    "at": "2026-11-16"
-   },
-   "terms": {
-    "events:COLORFUL_PHILOSOPHERS.pages.INITIAL.options.FOOL.title": "黄"
+    "at": "2026-12-11"
    }
   },
   "text:After Amalgam dies: Cycles {m1} → {m2} → {m3}.": {
@@ -4922,6 +4922,34 @@
      "model": "claude-opus-5-5"
     },
     "at": "2026-11-16"
+   }
+  },
+  "text:Nerfed: only gains Strength when it damages a player, not Osty or Wuppy.": {
+   "text": "下方修正：プレイヤーにダメージを与えたときだけ筋力を得るようになった（オスティやワッピーへのダメージでは得ない）。",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-12-11",
+   "page": "encounter fossil-stalker",
+   "terms": {
+    "powers:STRENGTH_POWER.title": "筋力",
+    "relics:WUPPY.title": "ワッピー",
+    "monsters:OSTY.name": "オスティ"
+   },
+   "review": {
+    "text": "下方修正：プレイヤーにダメージを与えたときだけ筋力を得るようになった（オスティやワッピーへのダメージでは得ない）。",
+    "back": "Nerf (downward adjustment): now gains Strength [筋力] only when it deals damage to a player (does not gain it from damage to Osty [オスティ] or Wuppy [ワッピー]).",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-12-11"
    }
   },
   "text:New event.": {

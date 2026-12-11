@@ -832,6 +832,7 @@
     "Minions that join mid-fight gain none": "ลูกน้องที่เข้าร่วมระหว่างการต่อสู้จะไม่ได้รับ",
     "N = # of times this move was used": "N = จำนวนครั้งที่ใช้ท่านี้ไปแล้ว",
     "Nerfed: Prickly Sponge costs {n1} Gold (was {n2}).": "เนิร์ฟ: ฟองน้ำหนามราคา {n1} ทอง (เดิม {n2})",
+    "Nerfed: only gains Strength when it damages a player, not Osty or Wuppy.": "เนิร์ฟ: จะได้รับความแข็งแรงเฉพาะเมื่อสร้างความเสียหายให้ผู้เล่นเท่านั้น ไม่ใช่น้าผีหรือ Wuppy",
     "New event.": "เหตุการณ์ใหม่",
     "Normal enemies gain {n1} {p1}": "ศัตรูทั่วไปได้รับ {n1} {p1}",
     "Obtain Forgotten Soul.": "ได้รับ Forgotten Soul",

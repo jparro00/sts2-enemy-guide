@@ -4924,6 +4924,34 @@
     "at": "2026-11-16"
    }
   },
+  "text:Nerfed: only gains Strength when it damages a player, not Osty or Wuppy.": {
+   "text": "削弱：只有对玩家造成伤害时才会获得力量，对奥斯提或瓦皮造成伤害时不会。",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-12-11",
+   "page": "encounter fossil-stalker",
+   "terms": {
+    "powers:STRENGTH_POWER.title": "力量",
+    "relics:WUPPY.title": "瓦皮",
+    "monsters:OSTY.name": "奥斯提"
+   },
+   "review": {
+    "text": "削弱：只有对玩家造成伤害时才会获得力量，对奥斯提或瓦皮造成伤害时不会。",
+    "back": "Nerfed: only gains Strength [力量] when dealing damage to a player; does not when dealing damage to Osty [奥斯提] or Wappy [瓦皮].",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-12-11"
+   }
+  },
   "text:New event.": {
    "text": "新事件。",
    "by": "engine",

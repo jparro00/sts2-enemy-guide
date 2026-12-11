@@ -1,5 +1,5 @@
 {
-  "game": "0.114.0",
+  "game": "0.115.0",
   "lang": "ind",
   "text": {
     "acts": {
@@ -1188,7 +1188,7 @@
       "STRANGLE_POWER.title": "Cekik",
       "STRENGTH_POWER.description": "Kekuatan menambah kerusakan tambahan ke Serangan.",
       "STRENGTH_POWER.title": "Kekuatan",
-      "SUCK_POWER.description": "Setiap kali makhluk ini melakukan kerusakan tidak terblok, dia mendapatkan [blue]1[/blue] [gold]Kekuatan[/gold].",
+      "SUCK_POWER.description": "Setiap kali makhluk ini melakukan kerusakan tidak terblok ke pemain, makhluk ini mendapatkan [blue]1[/blue] [gold]Kekuatan[/gold].",
       "SUCK_POWER.title": "Seruput",
       "SURPRISE_POWER.description": "Ada sesuatu yang aneh tentang makhluk ini...",
       "SURPRISE_POWER.title": "Kejutan",

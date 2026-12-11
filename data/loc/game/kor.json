@@ -1,5 +1,5 @@
 {
-  "game": "0.114.0",
+  "game": "0.115.0",
   "lang": "kor",
   "text": {
     "acts": {
@@ -1189,7 +1189,7 @@
       "STRANGLE_POWER.title": "목 조르기",
       "STRENGTH_POWER.description": "힘은 공격 카드의 피해량을 증가시킵니다.",
       "STRENGTH_POWER.title": "힘",
-      "SUCK_POWER.description": "이 생물이 막히지 않은 공격 피해를 줄 때마다, 대상이 [gold]힘[/gold]을 [blue]1[/blue] 얻습니다.",
+      "SUCK_POWER.description": "이 생물이 플레이어에게 막히지 않은 공격 피해를 줄 때마다, 대상이 [gold]힘[/gold]을 [blue]1[/blue] 얻습니다.",
       "SUCK_POWER.title": "흡입",
       "SURPRISE_POWER.description": "이 생물은 뭔가 이상해 보입니다...",
       "SURPRISE_POWER.title": "서프라이즈",

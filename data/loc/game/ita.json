@@ -1,5 +1,5 @@
 {
-  "game": "0.114.0",
+  "game": "0.115.0",
   "lang": "ita",
   "text": {
     "acts": {
@@ -1189,7 +1189,7 @@
       "STRANGLE_POWER.title": "Strangolamento",
       "STRENGTH_POWER.description": "La Forza aggiunge danno extra alle carte Attacco.",
       "STRENGTH_POWER.title": "Forza",
-      "SUCK_POWER.description": "Ogni volta che questa creatura infligge danno non bloccato, ottiene [blue]1[/blue] di [gold]Forza[/gold].",
+      "SUCK_POWER.description": "Ogni volta che questa creatura infligge danno non bloccato a un giocatore, ottiene [blue]1[/blue] di [gold]Forza[/gold].",
       "SUCK_POWER.title": "Risucchio",
       "SURPRISE_POWER.description": "C'è qualcosa che non va in questa creatura...",
       "SURPRISE_POWER.title": "Sorpresa",

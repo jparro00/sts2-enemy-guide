@@ -1,5 +1,5 @@
 {
-  "game": "0.114.0",
+  "game": "0.115.0",
   "lang": "fra",
   "text": {
     "acts": {
@@ -1189,7 +1189,7 @@
       "STRANGLE_POWER.title": "Strangulation",
       "STRENGTH_POWER.description": "La Force augmente les dégâts infligés par les Attaques.",
       "STRENGTH_POWER.title": "Force",
-      "SUCK_POWER.description": "Lorsque cette créature inflige des dégâts non-bloqués par l'Armure, elle gagne [blue]1[/blue] de [gold]Force[/gold].",
+      "SUCK_POWER.description": "Lorsque cette créature inflige des dégâts non-bloqués par l'Armure à un joueur, elle gagne [blue]1[/blue] de [gold]Force[/gold].",
       "SUCK_POWER.title": "Succion",
       "SURPRISE_POWER.description": "Quelque chose ne va pas chez cette créature...",
       "SURPRISE_POWER.title": "Surprise",

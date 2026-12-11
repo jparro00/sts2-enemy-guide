@@ -4868,6 +4868,33 @@
     "at": "2026-11-16"
    }
   },
+  "text:Nerfed: only gains Strength when it damages a player, not Osty or Wuppy.": {
+   "text": "เนิร์ฟ: จะได้รับความแข็งแรงเฉพาะเมื่อสร้างความเสียหายให้ผู้เล่นเท่านั้น ไม่ใช่น้าผีหรือ Wuppy",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-12-11",
+   "page": "encounter fossil-stalker",
+   "terms": {
+    "powers:STRENGTH_POWER.title": "ความแข็งแรง",
+    "monsters:OSTY.name": "น้าผี"
+   },
+   "review": {
+    "text": "เนิร์ฟ: จะได้รับความแข็งแรงเฉพาะเมื่อสร้างความเสียหายให้ผู้เล่นเท่านั้น ไม่ใช่น้าผีหรือ Wuppy",
+    "back": "Nerf: will gain Strength [ความแข็งแรง] only when dealing damage to a player, not to Uncle Ghost [น้าผี] or Wuppy [Wuppy].",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-12-11"
+   }
+  },
   "text:New event.": {
    "text": "เหตุการณ์ใหม่",
    "by": "engine",

@@ -832,6 +832,7 @@
     "Minions that join mid-fight gain none": "Untertanen, die mitten im Kampf dazukommen, erhalten nichts",
     "N = # of times this move was used": "N = Anzahl bisheriger Einsätze dieser Aktion",
     "Nerfed: Prickly Sponge costs {n1} Gold (was {n2}).": "Abgeschwächt: Dorniger Schwamm kostet {n1} Gold (vorher {n2}).",
+    "Nerfed: only gains Strength when it damages a player, not Osty or Wuppy.": "Abgeschwächt: erhält nur noch Stärke, wenn es einem Spieler Schaden zufügt, nicht Osty oder Wuppi.",
     "New event.": "Neues Ereignis.",
     "Normal enemies gain {n1} {p1}": "Normale Gegner erhalten {n1} {p1}",
     "Obtain Forgotten Soul.": "Erhalte Vergessene Seele.",

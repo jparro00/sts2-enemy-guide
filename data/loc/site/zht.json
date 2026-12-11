@@ -832,6 +832,7 @@
     "Minions that join mid-fight gain none": "戰鬥中途加入的手下不會獲得",
     "N = # of times this move was used": "N = 此招式已使用的次數",
     "Nerfed: Prickly Sponge costs {n1} Gold (was {n2}).": "削弱：刺棘海綿花費 {n1} 枚金幣（原為 {n2}）。",
+    "Nerfed: only gains Strength when it damages a player, not Osty or Wuppy.": "削弱：只有對玩家造成傷害時才會獲得力量，對奧斯提或瓦皮造成傷害時不會。",
     "New event.": "新事件。",
     "Normal enemies gain {n1} {p1}": "普通敵人獲得 {n1} 層{p1}",
     "Obtain Forgotten Soul.": "獲得被遺忘之魂。",

@@ -1,5 +1,5 @@
 {
-  "game": "0.114.0",
+  "game": "0.115.0",
   "lang": "tha",
   "text": {
     "acts": {
@@ -656,7 +656,6 @@
       "STRANGLE_POWER.description": "ทุกครั้งที่คุณเล่นการ์ดในเทิร์นนี้ ศัตรูนี้เสีย [blue]2[/blue] HP",
       "STRENGTH_POWER.description": "ความแข็งแรงเพิ่มความเสียหายจากการโจมตี",
       "STRENGTH_POWER.title": "ความแข็งแรง",
-      "SUCK_POWER.description": "ทุกครั้งที่สิ่งมีชีวิตนี้สร้างความเสียหายจากการโจมตีที่บล็อกไม่ได้ มันจะได้รับ [blue]1[/blue] [gold]ความแข็งแรง[/gold]",
       "SURPRISE_POWER.description": "สิ่งมีชีวิตนี้มีบางอย่างที่ไม่ปกติ...",
       "SURPRISE_POWER.title": "เซอร์ไพรส์",
       "SWIPE_POWER.description": "เมื่อฆ่าศัตรูนี้ จะได้รับการ์ดที่ถูกขโมยคืน",

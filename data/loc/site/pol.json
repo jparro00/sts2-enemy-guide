@@ -832,6 +832,7 @@
     "Minions that join mid-fight gain none": "Pomagierzy, którzy dołączą w trakcie walki, nic nie zyskują",
     "N = # of times this move was used": "N = liczba dotychczasowych użyć tego ruchu",
     "Nerfed: Prickly Sponge costs {n1} Gold (was {n2}).": "Osłabienie: Kolczasta gąbka kosztuje {n1} szt. Złota (wcześniej {n2}).",
+    "Nerfed: only gains Strength when it damages a player, not Osty or Wuppy.": "Osłabienie: zyskuje Siłę tylko wtedy, gdy zadaje obrażenia graczowi, a nie Kostkowi ani Glutkowi.",
     "New event.": "Nowe wydarzenie.",
     "Normal enemies gain {n1} {p1}": "Zwykli przeciwnicy zyskują {n1} pkt. {p1}",
     "Obtain Forgotten Soul.": "Otrzymaj Artefakt: Zapomniana dusza.",

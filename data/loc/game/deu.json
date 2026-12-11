@@ -1,5 +1,5 @@
 {
-  "game": "0.114.0",
+  "game": "0.115.0",
   "lang": "deu",
   "text": {
     "acts": {
@@ -1189,7 +1189,7 @@
       "STRANGLE_POWER.title": "Erwürgen",
       "STRENGTH_POWER.description": "Stärke fügt deinen Angriffen mehr Schaden hinzu.",
       "STRENGTH_POWER.title": "Stärke",
-      "SUCK_POWER.description": "Wenn diese Kreatur ungeblockten Angriffsschaden zufügt, erhält sie [blue]1[/blue] [gold]Stärke[/gold].",
+      "SUCK_POWER.description": "Wenn diese Kreatur einem Spieler ungeblockten Angriffsschaden zufügt, erhält sie [blue]1[/blue] [gold]Stärke[/gold].",
       "SUCK_POWER.title": "Saugen",
       "SURPRISE_POWER.description": "Irgendwas stimmt an dieser Kreatur nicht...",
       "SURPRISE_POWER.title": "Überraschung",

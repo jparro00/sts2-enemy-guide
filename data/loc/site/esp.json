@@ -832,6 +832,7 @@
     "Minions that join mid-fight gain none": "Los esbirros que se unen a mitad del combate no obtienen nada",
     "N = # of times this move was used": "N = cantidad de veces que se usó este movimiento",
     "Nerfed: Prickly Sponge costs {n1} Gold (was {n2}).": "Empeorado: Esponja espinosa cuesta {n1} de oro (antes {n2}).",
+    "Nerfed: only gains Strength when it damages a player, not Osty or Wuppy.": "Empeorado: solo gana Fuerza cuando daña a un jugador, no a Puro Hueso ni a Camakrilito.",
     "New event.": "Evento nuevo.",
     "Normal enemies gain {n1} {p1}": "Los enemigos normales obtienen {n1} de {p1}",
     "Obtain Forgotten Soul.": "Obtienes Alma olvidada.",

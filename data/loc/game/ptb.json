@@ -1,5 +1,5 @@
 {
-  "game": "0.114.0",
+  "game": "0.115.0",
   "lang": "ptb",
   "text": {
     "acts": {
@@ -1189,7 +1189,7 @@
       "STRANGLE_POWER.title": "Estrangular",
       "STRENGTH_POWER.description": "Força concede dano adicional a Ataques.",
       "STRENGTH_POWER.title": "Força",
-      "SUCK_POWER.description": "Sempre que esta criatura causa dano de ataque não bloqueado, ela recebe [blue]1[/blue] de [gold]Força[/gold].",
+      "SUCK_POWER.description": "Sempre que esta criatura causa dano de ataque não bloqueado a um jogador, ela recebe [blue]1[/blue] de [gold]Força[/gold].",
       "SUCK_POWER.title": "Sucção",
       "SURPRISE_POWER.description": "Há algo de estranho com esta criatura...",
       "SURPRISE_POWER.title": "Surpresa",

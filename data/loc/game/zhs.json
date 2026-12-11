@@ -1,5 +1,5 @@
 {
-  "game": "0.114.0",
+  "game": "0.115.0",
   "lang": "zhs",
   "text": {
     "acts": {
@@ -1189,7 +1189,7 @@
       "STRANGLE_POWER.title": "紧勒",
       "STRENGTH_POWER.description": "力量会增加攻击牌造成的伤害。",
       "STRENGTH_POWER.title": "力量",
-      "SUCK_POWER.description": "这个生物每次造成未被格挡的伤害时，都会获得[blue]1[/blue]点[gold]力量[/gold]。",
+      "SUCK_POWER.description": "这个生物每次对一名玩家造成未被格挡的伤害时，都会获得[blue]1[/blue]点[gold]力量[/gold]。",
       "SUCK_POWER.title": "吮吸",
       "SURPRISE_POWER.description": "这个生物有点不太对劲……",
       "SURPRISE_POWER.title": "意外",

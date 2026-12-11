@@ -1,5 +1,5 @@
 {
-  "game": "0.114.0",
+  "game": "0.115.0",
   "lang": "rus",
   "text": {
     "acts": {
@@ -659,7 +659,7 @@
       "ZEN_WEAVER.pages.INITIAL.description": "Вы попадаетесь в липкую паутину, вас охватывает [jitter][red]ПАНИКА[/red][/jitter]!\nВнезапно ваш разум застилает [sine][blue]волна спокойствия[/blue][/sine].\n\n[sine]«Не надо нервничать. И паутину мою рвать тоже не надо!»[/sine]\n\nКак вам удалось так быстро успокоиться?\nОткуда-то сверху опускается [orange]паук[/orange]. Он готов поделиться с вами знаниями в обмен на [gold]золото[/gold].",
       "ZEN_WEAVER.pages.INITIAL.options.ARACHNID_ACUPUNCTURE.description": "Заплатить [red]{ArachnidAcupunctureCost}[/red] [gold]золота[/gold] и удалить [blue]2[/blue] карты из [gold]колоды[/gold].",
       "ZEN_WEAVER.pages.INITIAL.options.ARACHNID_ACUPUNCTURE.title": "Паучье иглоукалывание",
-      "ZEN_WEAVER.pages.INITIAL.options.BREATHING_TECHNIQUES.description": "Заплатить [red]{BreathingTechniquesCost}[/red] [gold]золота[/gold] и добавить карту [gold]«Просветление»[/gold] в [gold]колоду[/gold].",
+      "ZEN_WEAVER.pages.INITIAL.options.BREATHING_TECHNIQUES.description": "Заплатить [red]{BreathingTechniquesCost}[/red] [gold]золота[/gold] и добавить [gold]«Просветление»[/gold] в [gold]колоду[/gold].",
       "ZEN_WEAVER.pages.INITIAL.options.BREATHING_TECHNIQUES.title": "Техника дыхания",
       "ZEN_WEAVER.pages.INITIAL.options.EMOTIONAL_AWARENESS.description": "Заплатить [red]{EmotionalAwarenessCost}[/red] [gold]золота[/gold] и удалить [blue]1[/blue] карту из [gold]колоды[/gold].",
       "ZEN_WEAVER.pages.INITIAL.options.EMOTIONAL_AWARENESS.title": "Самопознание",
@@ -1189,7 +1189,7 @@
       "STRANGLE_POWER.title": "Асфиксия",
       "STRENGTH_POWER.description": "Сила повышает наносимый Атаками урон.",
       "STRENGTH_POWER.title": "Сила",
-      "SUCK_POWER.description": "Получает [blue]1[/blue] [gold]силы[/gold], когда наносит атаками урон по ОЗ.",
+      "SUCK_POWER.description": "Получает [blue]1[/blue] [gold]силы[/gold], когда наносит атаками урон по ОЗ игрока.",
       "SUCK_POWER.title": "Кровосос",
       "SURPRISE_POWER.description": "С этим врагом что-то не так…",
       "SURPRISE_POWER.title": "Сюрприз",

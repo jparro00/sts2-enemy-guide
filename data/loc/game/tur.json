@@ -1,5 +1,5 @@
 {
-  "game": "0.114.0",
+  "game": "0.115.0",
   "lang": "tur",
   "text": {
     "acts": {
@@ -446,7 +446,7 @@
       "REFLECTIONS.pages.INITIAL.description": "Bu da ne? Burada bir şey yanlış gibi...\n[sine]...ibig şılnay yeş rib adaruB ?en ad uB[/sine]",
       "REFLECTIONS.pages.INITIAL.options.SHATTER.description": "[gold]Deste[/gold]'ni birebir kopyala. [purple]Kötü Şans[/purple] elde et.",
       "REFLECTIONS.pages.INITIAL.options.SHATTER.title": "Parçala",
-      "REFLECTIONS.pages.INITIAL.options.TOUCH_A_MIRROR.description": "Rastgele [blue]2[/blue] kartın [red]geliştirmesini kaldır[/red]. Rastgele [blue]4[/blue] kartı [green]Geliştir[/green].",
+      "REFLECTIONS.pages.INITIAL.options.TOUCH_A_MIRROR.description": "Rastgele [blue]2[/blue] kartın [red]Geliştirmesini Kaldır[/red]. Rastgele [blue]4[/blue] kartı [green]Geliştir[/green].",
       "REFLECTIONS.pages.INITIAL.options.TOUCH_A_MIRROR.title": "Bir Aynaya Dokun",
       "REFLECTIONS.title": "Yansımalar ralamısnaY",
       "RELIC_TRADER.pages.INITIAL.description": "Bir köşeyi dönersin ve bir anda, gölgeler içinden bir figür karşında öylece durmaktadır. Sana dönerek yüzünü sana çevirir:\n\n“Hoş geldin! Ne alıp satıyorsun?”\nFigür, soruyu sorarken pelerinini bir anda savurarak [sine][purple]şüpheli mallardan[/purple][/sine] oluşan bir koleksiyon sergiler.",
@@ -623,7 +623,7 @@
       "WELCOME_TO_WONGOS.pages.INITIAL.options.BARGAIN_BIN.title": "Wongo'nun Ucuzluk Sepeti",
       "WELCOME_TO_WONGOS.pages.INITIAL.options.FEATURED_ITEM.description": "[red]{FeaturedItemCost}[/red] [gold]Altın[/gold] öde. Kalıntı'yı elde et: [gold]{RandomRelic}[/gold]",
       "WELCOME_TO_WONGOS.pages.INITIAL.options.FEATURED_ITEM.title": "Wongo'nun Öne Çıkan Ürünü",
-      "WELCOME_TO_WONGOS.pages.INITIAL.options.LEAVE.description": "Rastgele bir kartın [red]geliştirmesini kaldır[/red].",
+      "WELCOME_TO_WONGOS.pages.INITIAL.options.LEAVE.description": "Rastgele bir kartın [red]Geliştirmesini Kaldır[/red].",
       "WELCOME_TO_WONGOS.pages.INITIAL.options.LEAVE.title": "Ayrıl",
       "WELCOME_TO_WONGOS.pages.INITIAL.options.MYSTERY_BOX.description": "[red]{MysteryBoxCost}[/red] [gold]Altın[/gold] öde. [blue]{MysteryBoxCombatCount}[/blue] savaştan sonra rastgele [blue]{MysteryBoxRelicCount}[/blue] [gold]Kalıntı[/gold] elde et.",
       "WELCOME_TO_WONGOS.pages.INITIAL.options.MYSTERY_BOX.title": "Wongo'nun Gizemli Kutusu",
@@ -648,13 +648,14 @@
       "WOOD_CARVINGS.pages.INITIAL.options.TORUS.description": "[gold]{ToricCard}[/gold] kartına [gold]Dönüştürmek[/gold] için [blue]1[/blue] başlangıç kartı seç.",
       "WOOD_CARVINGS.pages.INITIAL.options.TORUS.title": "Simit",
       "WOOD_CARVINGS.title": "Ağaç Oymalar",
-      "WUPPY_IN_TROUBLE.pages.INITIAL.options.BE_CAUTIOUS.description": "[red]{HpLoss}[/red] CP kaybet. [green]{CautiousWuppyHp}[/green] CP'ye sahip bir [gold]Wuppy[/gold] elde et.",
+      "WUPPY_IN_TROUBLE.pages.INITIAL.description": "\"[green][sine]Mıyuuu... Mıyuyuyuu![/sine][/green]\"\n\n[aqua]Elektrikli mercanlarla[/aqua] dolu sık bir çalılıktan tiz bir çığlık yükselir.\n\nGörünüşe göre {IsMultiplayer:birkaç vupi|bir vupi} mercanlara dolanmış ve çarpılıyor!",
+      "WUPPY_IN_TROUBLE.pages.INITIAL.options.BE_CAUTIOUS.description": "[red]{HpLoss}[/red] CP kaybet. [green]{CautiousWuppyHp}[/green] CP'ye sahip bir [gold]Vupi[/gold] elde et.",
       "WUPPY_IN_TROUBLE.pages.INITIAL.options.BE_CAUTIOUS.title": "Dikkatli Ol",
-      "WUPPY_IN_TROUBLE.pages.INITIAL.options.HELP_IMMEDIATELY.description": "[gold]Deste[/gold]'ne bir [red]Yaralanma[/red] ekle. [green]{ImmediateWuppyHp}[/green] CP'ye sahip bir [gold]Wuppy[/gold] elde et.",
+      "WUPPY_IN_TROUBLE.pages.INITIAL.options.HELP_IMMEDIATELY.description": "[gold]Deste[/gold]'ne bir [red]Yaralanma[/red] ekle. [green]{ImmediateWuppyHp}[/green] CP'ye sahip bir [gold]Vupi[/gold] elde et.",
       "WUPPY_IN_TROUBLE.pages.INITIAL.options.HELP_IMMEDIATELY.title": "Hemen Yardım Et",
       "WUPPY_IN_TROUBLE.pages.INITIAL.options.IGNORE.description": "Rastgele bir iksir elde et.",
       "WUPPY_IN_TROUBLE.pages.INITIAL.options.IGNORE.title": "Görmezden Gel",
-      "WUPPY_IN_TROUBLE.title": "Wuppy'nin Başı Dertte",
+      "WUPPY_IN_TROUBLE.title": "Vupi'nin Başı Dertte",
       "ZEN_WEAVER.pages.INITIAL.description": "Bir örümcek ağından geçerken [jitter][red]PANİKLERSİN[/red][/jitter]!\nSonrasında, [sine][blue]bir sakinlik hissi[/blue][/sine] üzerine yayılır...\n\n[sine]“Sakin ol. Ağımı böyle telaşla bozmayı bırakman lazım.”[/sine]\n\nBu kadar çabuk nasıl sakinleştiğini merak edersin.\n[orange]Ufacık tefecik[/orange] bir örümcek ipini salarak yanına iner. Görünüşe göre [gold]altın[/gold] karşılığında sana bazı teknikler öğretmeye niyetlidir.",
       "ZEN_WEAVER.pages.INITIAL.options.ARACHNID_ACUPUNCTURE.description": "[red]{ArachnidAcupunctureCost}[/red] [gold]Altın[/gold] öde. [gold]Deste[/gold]'nden [blue]2[/blue] kart çıkar.",
       "ZEN_WEAVER.pages.INITIAL.options.ARACHNID_ACUPUNCTURE.title": "Örümcek Akupunkturu",
@@ -1096,6 +1097,7 @@
       "CURIOUS_POWER.title": "Meraklı",
       "CURL_UP_POWER.description": "Hasar aldığında içe kapanıp blok elde eder. (Her savaşta bir kereliğine)",
       "CURL_UP_POWER.title": "İçe Kapan",
+      "DAMPEN_POWER.description": "Büyücü Şövalye hayattayken TÜM kartlarının [gold]Geliştirmeleri Kaldırılır[/gold].",
       "DAMPEN_POWER.title": "Güçsüz Kıl",
       "DEXTERITY_POWER.description": "Beceriklilik, kartlardan elde edilen [gold]Blok[/gold]'u artırır.",
       "DEXTERITY_POWER.title": "Beceriklilik",
@@ -1115,6 +1117,7 @@
       "GALVANIC_POWER.title": "Uyarıcı",
       "HARDENED_SHELL_POWER.description": "Bu yaratık, her turda en fazla [blue]20[/blue] CP kaybedebilir.",
       "HARDENED_SHELL_POWER.title": "Sert Kabuk",
+      "HARD_TO_KILL_POWER.description": "[gold]Zırhkabuk[/gold] tarafından kaybedilen CP'yi [blue]9[/blue]’a düşürür.",
       "HARD_TO_KILL_POWER.title": "Öldürmesi Zor",
       "HATCH_POWER.description": "X tur sonra yumurtadan çıkar.",
       "HATCH_POWER.title": "Yumurtadan Çık",
@@ -1186,7 +1189,6 @@
       "STRANGLE_POWER.title": "Boğ",
       "STRENGTH_POWER.description": "Kuvvet, Ataklara fazladan hasar ekler.",
       "STRENGTH_POWER.title": "Kuvvet",
-      "SUCK_POWER.description": "Bu yaratık her engellenmeyen bir saldırı hasarı verdiğinde [blue]1[/blue] [gold]Kuvvet[/gold] elde eder.",
       "SUCK_POWER.title": "Sömür",
       "SURPRISE_POWER.description": "Bu yaratıkta bir gariplik var...",
       "SURPRISE_POWER.title": "Sürpriz",
@@ -1297,8 +1299,8 @@
       "THUMBSCREW.title": "Başparmak Vidası",
       "TORMENTOUS_COLLAR.description": "Elit savaşlarının başında TÜM düşmanlara [blue]{WeakPower}[/blue] [gold]Zayıf[/gold] uygula.",
       "TORMENTOUS_COLLAR.title": "İşkence Tasması",
-      "WUPPY.description": "[gold]Wuppy[/gold] [blue]{CurrentHp}[/blue]/[blue]{MaxHp}[/blue] CP'ye sahip. [gold]Wuppy[/gold] savaşta TÜM saldırı hasarını üzerine alır.",
-      "WUPPY.title": "Wuppy"
+      "WUPPY.description": "[gold]Vupi[/gold] [blue]{CurrentHp}[/blue]/[blue]{MaxHp}[/blue] CP'ye sahip. [gold]Vupi[/gold] savaşta TÜM saldırı hasarını üzerine alır.",
+      "WUPPY.title": "Vupi"
     },
     "settings_ui": {
       "LANGUAGE": "Dil"

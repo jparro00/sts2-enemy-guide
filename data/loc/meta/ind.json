@@ -4924,6 +4924,34 @@
     "at": "2026-11-16"
    }
   },
+  "text:Nerfed: only gains Strength when it damages a player, not Osty or Wuppy.": {
+   "text": "Dilemahkan: hanya mendapatkan Kekuatan saat memberikan kerusakan kepada pemain, bukan kepada Osty atau Wuppy.",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-12-11",
+   "page": "encounter fossil-stalker",
+   "terms": {
+    "powers:STRENGTH_POWER.title": "Kekuatan",
+    "relics:WUPPY.title": "Wuppy",
+    "monsters:OSTY.name": "Osty"
+   },
+   "review": {
+    "text": "Dilemahkan: hanya mendapatkan Kekuatan saat memberikan kerusakan kepada pemain, bukan kepada Osty atau Wuppy.",
+    "back": "Weakened: only gains Strength [Kekuatan] when dealing damage to a player, not to Osty [Osty] or Wuppy [Wuppy].",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-12-11"
+   }
+  },
   "text:New event.": {
    "text": "Event baru.",
    "by": "engine",

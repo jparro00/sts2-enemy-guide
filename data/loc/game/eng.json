@@ -1,5 +1,5 @@
 {
-  "game": "0.114.0",
+  "game": "0.115.0",
   "lang": "eng",
   "text": {
     "acts": {
@@ -1189,7 +1189,7 @@
       "STRANGLE_POWER.title": "Strangle",
       "STRENGTH_POWER.description": "Strength adds additional damage to Attacks.",
       "STRENGTH_POWER.title": "Strength",
-      "SUCK_POWER.description": "Whenever this creature deals unblocked attack damage, it gains [blue]1[/blue] [gold]Strength[/gold].",
+      "SUCK_POWER.description": "Whenever this creature deals unblocked attack damage to a player, it gains [blue]1[/blue] [gold]Strength[/gold].",
       "SUCK_POWER.title": "Suck",
       "SURPRISE_POWER.description": "Something is off about this creature...",
       "SURPRISE_POWER.title": "Surprise",
