@@ -4930,22 +4930,22 @@
    }
   },
   "text:Relics are from STS{n1}: Darkstone Periapt, Dream Catcher, Hand Drill, Maw Bank, The Boot.": {
-   "text": "เครื่องรางจาก STS{n1}: สร้อยศิลาแห่งความมืด, ตาข่ายดักฝันร้าย, สว่านมือ, กระปุกออมสินรูปมอว์, รองเท้าบูท",
+   "text": "เครื่องรางจาก STS{n1}: สร้อยศิลาแห่งความมืด, ตาข่ายดักฝันร้าย, สว่านมือ, กระปุกออมสินรูปมอว์, รองเท้าบูต",
    "by": "engine",
    "engine": "claude-code",
    "model": "claude-opus-5-5",
-   "at": "2026-11-16",
+   "at": "2026-12-11",
    "page": "event trash_heap",
    "terms": {
     "relics:DARKSTONE_PERIAPT.title": "สร้อยศิลาแห่งความมืด",
     "relics:DREAM_CATCHER.title": "ตาข่ายดักฝันร้าย",
     "relics:HAND_DRILL.title": "สว่านมือ",
     "relics:MAW_BANK.title": "กระปุกออมสินรูปมอว์",
-    "relics:THE_BOOT.title": "รองเท้าบูท"
+    "relics:THE_BOOT.title": "รองเท้าบูต"
    },
    "review": {
-    "text": "เครื่องรางจาก STS{n1}: สร้อยศิลาแห่งความมืด, ตาข่ายดักฝันร้าย, สว่านมือ, กระปุกออมสินรูปมอว์, รองเท้าบูท",
-    "back": "Relics from STS{n1}: Darkstone necklace (lit. 'necklace of the stone of darkness'), Nightmare catcher net (lit. 'net that catches nightmares'), Hand Drill, Maw-shaped piggy bank (lit. 'piggy bank in the shape of a Maw'), Boots",
+    "text": "เครื่องรางจาก STS{n1}: สร้อยศิลาแห่งความมืด, ตาข่ายดักฝันร้าย, สว่านมือ, กระปุกออมสินรูปมอว์, รองเท้าบูต",
+    "back": "Relics (charms) from STS{n1}: Necklace of the Stone of Darkness [สร้อยศิลาแห่งความมืด], Nightmare Dream-Catcher Net [ตาข่ายดักฝันร้าย], Hand Drill [สว่านมือ], Maw-shaped Piggy Bank [กระปุกออมสินรูปมอว์], Boots [รองเท้าบูต]",
     "verdict": "ok",
     "backBy": {
      "engine": "claude-code",
@@ -4956,7 +4956,7 @@
      "engine": "claude-code",
      "model": "claude-opus-5-5"
     },
-    "at": "2026-11-16"
+    "at": "2026-12-11"
    }
   },
   "text:Repeatable up to {n1} times. Costs escalate: {n2}/{n3}/{n4}/{n5}/all-but-{n6} Max HP. The {n7}th decipher upgrades ALL upgradable cards.": {
