@@ -221,6 +221,10 @@
       "en": "Close the panel on a click outside it",
       "text": "ปิดแผงเมื่อคลิกด้านนอก"
     },
+    "mod_calc_damage": {
+      "en": "Calculate damage",
+      "text": "คำนวณความเสียหาย"
+    },
     "mod_click_opens": {
       "en": "Open an enemy when you click it",
       "text": "เปิดศัตรูเมื่อคลิก"

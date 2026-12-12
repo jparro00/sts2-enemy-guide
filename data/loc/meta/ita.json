@@ -10582,6 +10582,29 @@
     "at": "2026-11-16"
    }
   },
+  "ui:mod_calc_damage": {
+   "text": "Calcola danno",
+   "en": "Calculate damage",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-12-12",
+   "review": {
+    "text": "Calcola danno",
+    "back": "Calculate damage",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-12-12"
+   }
+  },
   "ui:mod_click_opens": {
    "text": "Apri un nemico facendo clic su di esso",
    "en": "Open an enemy when you click it",

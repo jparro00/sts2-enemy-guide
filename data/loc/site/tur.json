@@ -221,6 +221,10 @@
       "en": "Close the panel on a click outside it",
       "text": "Dışına tıklanınca paneli kapat"
     },
+    "mod_calc_damage": {
+      "en": "Calculate damage",
+      "text": "Hasarı hesapla"
+    },
     "mod_click_opens": {
       "en": "Open an enemy when you click it",
       "text": "Tıkladığın düşmanı aç"
