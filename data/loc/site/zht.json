@@ -521,6 +521,10 @@
       "en": "Already seen",
       "text": "已遭遇"
     },
+    "mod_simple": {
+      "en": "Simplified view",
+      "text": "簡化檢視"
+    },
     "mod_update": {
       "en": "Mod update available",
       "text": "模組有可用更新"

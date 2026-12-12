@@ -11130,6 +11130,29 @@
     "at": "2026-11-26"
    }
   },
+  "ui:mod_simple": {
+   "text": "簡化檢視",
+   "en": "Simplified view",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-12-12",
+   "review": {
+    "text": "簡化檢視",
+    "back": "Simplified view",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-12-12"
+   }
+  },
   "ui:mod_update": {
    "text": "模組有可用更新",
    "en": "Mod update available",

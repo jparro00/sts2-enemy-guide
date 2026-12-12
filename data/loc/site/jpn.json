@@ -521,6 +521,10 @@
       "en": "Already seen",
       "text": "遭遇済み"
     },
+    "mod_simple": {
+      "en": "Simplified view",
+      "text": "簡易表示"
+    },
     "mod_update": {
       "en": "Mod update available",
       "text": "Modのアップデートがあります"

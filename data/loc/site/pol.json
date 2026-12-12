@@ -521,6 +521,10 @@
       "en": "Already seen",
       "text": "Już napotkane"
     },
+    "mod_simple": {
+      "en": "Simplified view",
+      "text": "Widok uproszczony"
+    },
     "mod_update": {
       "en": "Mod update available",
       "text": "Dostępna aktualizacja moda"

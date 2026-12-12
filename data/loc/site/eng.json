@@ -159,6 +159,7 @@
     "mod_req_transform_ally": "A teammate needs {n} transformable cards",
     "mod_req_transform_tip": "Needs {n} transformable cards",
     "mod_seen": "Already seen",
+    "mod_simple": "Simplified view",
     "mod_settings": {
       "text": "Settings",
       "game": "main_menu_ui:SETTINGS"

@@ -11130,6 +11130,29 @@
     "at": "2026-11-26"
    }
   },
+  "ui:mod_simple": {
+   "text": "간단히 보기",
+   "en": "Simplified view",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-12-12",
+   "review": {
+    "text": "간단히 보기",
+    "back": "View simply (simple view)",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-12-12"
+   }
+  },
   "ui:mod_update": {
    "text": "모드 업데이트 가능",
    "en": "Mod update available",

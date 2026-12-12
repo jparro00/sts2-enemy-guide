@@ -11130,6 +11130,29 @@
     "at": "2026-11-26"
    }
   },
+  "ui:mod_simple": {
+   "text": "Tampilan sederhana",
+   "en": "Simplified view",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-12-12",
+   "review": {
+    "text": "Tampilan sederhana",
+    "back": "Simple view",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-12-12"
+   }
+  },
   "ui:mod_update": {
    "text": "Pembaruan mod tersedia",
    "en": "Mod update available",
