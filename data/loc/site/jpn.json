@@ -221,6 +221,10 @@
       "en": "Close the panel on a click outside it",
       "text": "パネルの外をクリックすると閉じる"
     },
+    "mod_calc_damage": {
+      "en": "Calculate damage",
+      "text": "ダメージを計算"
+    },
     "mod_click_opens": {
       "en": "Open an enemy when you click it",
       "text": "クリックした敵を開く"

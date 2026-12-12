@@ -221,6 +221,10 @@
       "en": "Close the panel on a click outside it",
       "text": "패널 바깥을 클릭하면 패널 닫기"
     },
+    "mod_calc_damage": {
+      "en": "Calculate damage",
+      "text": "피해량 계산"
+    },
     "mod_click_opens": {
       "en": "Open an enemy when you click it",
       "text": "클릭한 적 열기"

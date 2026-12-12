@@ -221,6 +221,10 @@
       "en": "Close the panel on a click outside it",
       "text": "Закрывать панель при щелчке за ее пределами"
     },
+    "mod_calc_damage": {
+      "en": "Calculate damage",
+      "text": "Рассчитывать урон"
+    },
     "mod_click_opens": {
       "en": "Open an enemy when you click it",
       "text": "Открывать врага по нажатию"
