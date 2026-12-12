@@ -5187,19 +5187,23 @@
     "at": "2026-11-16"
    }
   },
-  "text:Share Knowledge cards come from your character's card pool using regular encounter rarity odds (without the rare pity timer). Cards will never be offered upgraded.": {
-   "text": "Karty z opcji „Chcę wiedzę” pochodzą z puli kart twojej postaci według zwykłych szans na rzadkość jak w starciach (bez licznika gwarantującego rzadką kartę). Karty nigdy nie są oferowane jako ulepszone.",
+  "text:Share Knowledge cards come from your character's card pool using regular encounter rarity odds (without the rare pity timer). They're only offered upgraded by relics that upgrade cards you gain (Silver Crucible, Molten Egg, Toxic Egg, Frozen Egg).": {
+   "text": "Karty z opcji „Chcę wiedzę” pochodzą z puli kart twojej postaci według zwykłych szans na rzadkość jak w starciach (bez licznika gwarantującego rzadką kartę). Jako ulepszone są oferowane tylko dzięki artefaktom ulepszającym zdobywane karty (Srebrny tygiel, Ogniste jajo, Toksyczne jajo, Zamrożone jajo).",
    "by": "engine",
    "engine": "claude-code",
    "model": "claude-opus-5-5",
-   "at": "2026-11-22",
+   "at": "2026-12-12",
    "page": "event brain_leech",
    "terms": {
-    "events:BRAIN_LEECH.pages.INITIAL.options.SHARE_KNOWLEDGE.title": "Chcę wiedzę"
+    "events:BRAIN_LEECH.pages.INITIAL.options.SHARE_KNOWLEDGE.title": "Chcę wiedzę",
+    "relics:SILVER_CRUCIBLE.title": "Srebrny tygiel",
+    "relics:FROZEN_EGG.title": "Zamrożone jajo",
+    "relics:MOLTEN_EGG.title": "Ogniste jajo",
+    "relics:TOXIC_EGG.title": "Toksyczne jajo"
    },
    "review": {
-    "text": "Karty z opcji „Chcę wiedzę” pochodzą z puli kart twojej postaci według zwykłych szans na rzadkość jak w starciach (bez licznika gwarantującego rzadką kartę). Karty nigdy nie są oferowane jako ulepszone.",
-    "back": "The cards from the option 'I want knowledge' come from your character's card pool according to the usual rarity chances, as in encounters (without the counter that guarantees a rare card). The cards are never offered as upgraded.",
+    "text": "Karty z opcji „Chcę wiedzę” pochodzą z puli kart twojej postaci według zwykłych szans na rzadkość jak w starciach (bez licznika gwarantującego rzadką kartę). Jako ulepszone są oferowane tylko dzięki artefaktom ulepszającym zdobywane karty (Srebrny tygiel, Ogniste jajo, Toksyczne jajo, Zamrożone jajo).",
+    "back": "The cards from the option \"I want knowledge\" come from your character's card pool according to the usual rarity chances as in encounters (without the counter that guarantees a rare card). They are offered as upgraded only thanks to relics that upgrade obtained cards (Silver Crucible, Fiery Egg, Toxic Egg, Frozen Egg).",
     "verdict": "ok",
     "backBy": {
      "engine": "claude-code",
@@ -5210,7 +5214,7 @@
      "engine": "claude-code",
      "model": "claude-opus-5-5"
     },
-    "at": "2026-11-22"
+    "at": "2026-12-12"
    }
   },
   "text:Shuffle {n1} Beckon into discard": {

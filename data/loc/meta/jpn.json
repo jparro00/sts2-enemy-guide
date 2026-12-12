@@ -5187,19 +5187,23 @@
     "at": "2026-11-16"
    }
   },
-  "text:Share Knowledge cards come from your character's card pool using regular encounter rarity odds (without the rare pity timer). Cards will never be offered upgraded.": {
-   "text": "「知識を共有する」のカードは、通常の戦闘と同じレアリティ確率で自分のキャラクターのカードプールから出る（レアの救済補正は適用されない）。アップグレード済みのカードが提示されることはない。",
+  "text:Share Knowledge cards come from your character's card pool using regular encounter rarity odds (without the rare pity timer). They're only offered upgraded by relics that upgrade cards you gain (Silver Crucible, Molten Egg, Toxic Egg, Frozen Egg).": {
+   "text": "「知識を共有する」のカードは、通常の戦闘と同じレアリティ確率で自分のキャラクターのカードプールから出る（レアの救済補正は適用されない）。アップグレード済みで提示されるのは、獲得したカードをアップグレードするレリック（銀のるつぼ、溶融した卵、毒の卵、凍った卵）がある場合のみ。",
    "by": "engine",
    "engine": "claude-code",
    "model": "claude-opus-5-5",
-   "at": "2026-11-22",
+   "at": "2026-12-12",
    "page": "event brain_leech",
    "terms": {
-    "events:BRAIN_LEECH.pages.INITIAL.options.SHARE_KNOWLEDGE.title": "知識を共有する"
+    "events:BRAIN_LEECH.pages.INITIAL.options.SHARE_KNOWLEDGE.title": "知識を共有する",
+    "relics:SILVER_CRUCIBLE.title": "銀のるつぼ",
+    "relics:FROZEN_EGG.title": "凍った卵",
+    "relics:MOLTEN_EGG.title": "溶融した卵",
+    "relics:TOXIC_EGG.title": "毒の卵"
    },
    "review": {
-    "text": "「知識を共有する」のカードは、通常の戦闘と同じレアリティ確率で自分のキャラクターのカードプールから出る（レアの救済補正は適用されない）。アップグレード済みのカードが提示されることはない。",
-    "back": "The cards from 'Share Knowledge' come out of your own character's card pool with the same rarity probabilities as a normal combat (the rare pity/relief correction is not applied). Already-upgraded cards are never presented.",
+    "text": "「知識を共有する」のカードは、通常の戦闘と同じレアリティ確率で自分のキャラクターのカードプールから出る（レアの救済補正は適用されない）。アップグレード済みで提示されるのは、獲得したカードをアップグレードするレリック（銀のるつぼ、溶融した卵、毒の卵、凍った卵）がある場合のみ。",
+    "back": "The cards of \"Share Knowledge\" come out of your character's card pool with the same rarity odds as a normal combat (the rare pity correction is not applied). They are presented already upgraded only when there is a relic that upgrades cards you obtain (Silver Crucible, Molten Egg, Poison Egg, Frozen Egg).",
     "verdict": "ok",
     "backBy": {
      "engine": "claude-code",
@@ -5210,7 +5214,7 @@
      "engine": "claude-code",
      "model": "claude-opus-5-5"
     },
-    "at": "2026-11-22"
+    "at": "2026-12-12"
    }
   },
   "text:Shuffle {n1} Beckon into discard": {

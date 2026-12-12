@@ -853,7 +853,7 @@
     "Reward includes three card rewards, each containing {n1} common/uncommon/rare cards.": "La recompensa incluye tres recompensas de cartas, cada una con {n1} cartas comunes/poco comunes/raras.",
     "Sapping: Apply {n1} Weak and {n2} Vulnerable": "Desgaste: aplica {n1} de Debilidad y {n2} de Vulnerabilidad",
     "Segments start evenly distributed between {m1}, {m2}, and {m3}.": "Los segmentos empiezan repartidos a partes iguales entre {m1}, {m2} y {m3}.",
-    "Share Knowledge cards come from your character's card pool using regular encounter rarity odds (without the rare pity timer). Cards will never be offered upgraded.": "Las cartas de Compartir conocimiento proceden del conjunto de cartas de tu personaje con las probabilidades de rareza de un combate normal (sin el aumento progresivo de probabilidad de cartas raras). Las cartas nunca se ofrecen mejoradas.",
+    "Share Knowledge cards come from your character's card pool using regular encounter rarity odds (without the rare pity timer). They're only offered upgraded by relics that upgrade cards you gain (Silver Crucible, Molten Egg, Toxic Egg, Frozen Egg).": "Las cartas de Compartir conocimiento proceden del conjunto de cartas de tu personaje con las probabilidades de rareza de un combate normal (sin el aumento progresivo de probabilidad de cartas raras). Solo se ofrecen mejoradas gracias a reliquias que mejoran las cartas que consigues (Crisol de plata, Huevo fundido, Huevo tóxico, Huevo congelado).",
     "Shuffle {n1} Beckon into discard": "Baraja {n1} Llamada en tu Pila de descarte",
     "Shuffle {n1} Beckon into draw": "Baraja {n1} Llamada en tu Pila de robo",
     "Shuffle {n1} Burns into discard": "Baraja {n1} Quemaduras en tu Pila de descarte",

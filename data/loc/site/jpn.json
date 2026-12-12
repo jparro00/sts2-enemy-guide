@@ -853,7 +853,7 @@
     "Reward includes three card rewards, each containing {n1} common/uncommon/rare cards.": "報酬にはカード報酬が3回含まれ、それぞれコモン／アンコモン／レアのカード{n1}枚で構成される。",
     "Sapping: Apply {n1} Weak and {n2} Vulnerable": "虚弱：脱力{n1}と弱体{n2}を付与",
     "Segments start evenly distributed between {m1}, {m2}, and {m3}.": "各節の最初の行動は、{m1}、{m2}、{m3}に均等に割り振られる。",
-    "Share Knowledge cards come from your character's card pool using regular encounter rarity odds (without the rare pity timer). Cards will never be offered upgraded.": "「知識を共有する」のカードは、通常の戦闘と同じレアリティ確率で自分のキャラクターのカードプールから出る（レアの救済補正は適用されない）。アップグレード済みのカードが提示されることはない。",
+    "Share Knowledge cards come from your character's card pool using regular encounter rarity odds (without the rare pity timer). They're only offered upgraded by relics that upgrade cards you gain (Silver Crucible, Molten Egg, Toxic Egg, Frozen Egg).": "「知識を共有する」のカードは、通常の戦闘と同じレアリティ確率で自分のキャラクターのカードプールから出る（レアの救済補正は適用されない）。アップグレード済みで提示されるのは、獲得したカードをアップグレードするレリック（銀のるつぼ、溶融した卵、毒の卵、凍った卵）がある場合のみ。",
     "Shuffle {n1} Beckon into discard": "誘いを{n1}枚捨て札に混ぜる",
     "Shuffle {n1} Beckon into draw": "誘いを{n1}枚山札に混ぜる",
     "Shuffle {n1} Burns into discard": "火傷を{n1}枚捨て札に混ぜる",

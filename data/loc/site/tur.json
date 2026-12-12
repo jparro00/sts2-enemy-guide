@@ -853,7 +853,7 @@
     "Reward includes three card rewards, each containing {n1} common/uncommon/rare cards.": "Ödül, her biri {n1} yaygın/az yaygın/nadir kart içeren üç kart ödülünden oluşur.",
     "Sapping: Apply {n1} Weak and {n2} Vulnerable": "Zayıflatma: {n1} Zayıf ve {n2} Savunmasız uygula",
     "Segments start evenly distributed between {m1}, {m2}, and {m3}.": "Parçalar {m1}, {m2} ve {m3} arasında eşit dağılımla başlar.",
-    "Share Knowledge cards come from your character's card pool using regular encounter rarity odds (without the rare pity timer). Cards will never be offered upgraded.": "Bilgiyi Paylaş kartları, normal karşılaşma nadirlik olasılıklarıyla karakterinin kart havuzundan gelir (nadir kart telafi sayacını kullanmaz). Kartlar asla geliştirilmiş olarak sunulmaz.",
+    "Share Knowledge cards come from your character's card pool using regular encounter rarity odds (without the rare pity timer). They're only offered upgraded by relics that upgrade cards you gain (Silver Crucible, Molten Egg, Toxic Egg, Frozen Egg).": "Bilgiyi Paylaş kartları, normal karşılaşma nadirlik olasılıklarıyla karakterinin kart havuzundan gelir (nadir kart telafi sayacını kullanmaz). Kartlar yalnızca kazandığın kartları geliştiren kalıntılar sayesinde geliştirilmiş olarak sunulur (Gümüş Eritme Potası, Erimiş Yumurta, Zehirli Yumurta, Donmuş Yumurta).",
     "Shuffle {n1} Beckon into discard": "Atık Deste'ne {n1} Çağrı karıştırır",
     "Shuffle {n1} Beckon into draw": "Çekme Deste'ne {n1} Çağrı karıştırır",
     "Shuffle {n1} Burns into discard": "Atık Deste'ne {n1} Yanık karıştırır",

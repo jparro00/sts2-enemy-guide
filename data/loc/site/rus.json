@@ -853,7 +853,7 @@
     "Reward includes three card rewards, each containing {n1} common/uncommon/rare cards.": "Награда — три наградных набора, в каждом обычные/необычные/редкие карты (карт в наборе: {n1}).",
     "Sapping: Apply {n1} Weak and {n2} Vulnerable": "Истощение: накладывает {n1} слабости и {n2} уязвимости",
     "Segments start evenly distributed between {m1}, {m2}, and {m3}.": "Первые действия сегментов равномерно распределяются между действиями {m1}, {m2} и {m3}.",
-    "Share Knowledge cards come from your character's card pool using regular encounter rarity odds (without the rare pity timer). Cards will never be offered upgraded.": "Карты варианта «Поделиться знаниями» берутся из набора карт вашего персонажа с обычными шансами редкости, как после боя (без учета счетчика гарантии редкой карты). Улучшенные карты не предлагаются никогда.",
+    "Share Knowledge cards come from your character's card pool using regular encounter rarity odds (without the rare pity timer). They're only offered upgraded by relics that upgrade cards you gain (Silver Crucible, Molten Egg, Toxic Egg, Frozen Egg).": "Карты варианта «Поделиться знаниями» берутся из набора карт вашего персонажа с обычными шансами редкости, как после боя (без учета счетчика гарантии редкой карты). Улучшенными они предлагаются только благодаря реликвиям, улучшающим получаемые карты («Серебрянное горнило», «Раскаленное яйцо», «Ядовитое яйцо», «Замерзшее яйцо»).",
     "Shuffle {n1} Beckon into discard": "Замешивает в стопку сброса «Приворот» ×{n1}",
     "Shuffle {n1} Beckon into draw": "Замешивает в стопку добора «Приворот» ×{n1}",
     "Shuffle {n1} Burns into discard": "Замешивает в стопку сброса «Ожог» ×{n1}",

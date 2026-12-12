@@ -853,7 +853,7 @@
     "Reward includes three card rewards, each containing {n1} common/uncommon/rare cards.": "Nagroda obejmuje trzy nagrody w postaci kart, w każdej {n1} do wyboru (pospolite/niepospolite/rzadkie).",
     "Sapping: Apply {n1} Weak and {n2} Vulnerable": "Osłabienie: nałóż {n1} pkt. Słabości i {n2} pkt. Wrażliwości",
     "Segments start evenly distributed between {m1}, {m2}, and {m3}.": "Segmenty zaczynają od ruchów {m1}, {m2} i {m3}, rozłożonych po równo.",
-    "Share Knowledge cards come from your character's card pool using regular encounter rarity odds (without the rare pity timer). Cards will never be offered upgraded.": "Karty z opcji „Chcę wiedzę” pochodzą z puli kart twojej postaci według zwykłych szans na rzadkość jak w starciach (bez licznika gwarantującego rzadką kartę). Karty nigdy nie są oferowane jako ulepszone.",
+    "Share Knowledge cards come from your character's card pool using regular encounter rarity odds (without the rare pity timer). They're only offered upgraded by relics that upgrade cards you gain (Silver Crucible, Molten Egg, Toxic Egg, Frozen Egg).": "Karty z opcji „Chcę wiedzę” pochodzą z puli kart twojej postaci według zwykłych szans na rzadkość jak w starciach (bez licznika gwarantującego rzadką kartę). Jako ulepszone są oferowane tylko dzięki artefaktom ulepszającym zdobywane karty (Srebrny tygiel, Ogniste jajo, Toksyczne jajo, Zamrożone jajo).",
     "Shuffle {n1} Beckon into discard": "Wtasowuje do stosu kart odrzuconych: Zguba ×{n1}",
     "Shuffle {n1} Beckon into draw": "Wtasowuje do stosu rozgrywającego: Zguba ×{n1}",
     "Shuffle {n1} Burns into discard": "Wtasowuje do stosu kart odrzuconych: Poparzenie ×{n1}",

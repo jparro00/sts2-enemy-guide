@@ -853,7 +853,7 @@
     "Reward includes three card rewards, each containing {n1} common/uncommon/rare cards.": "รางวัลประกอบด้วยรางวัลการ์ด 3 ชุด แต่ละชุดมีการ์ดธรรมดา/ไม่ธรรมดา/หายาก {n1} ใบ",
     "Sapping: Apply {n1} Weak and {n2} Vulnerable": "ทอนกำลัง: สร้าง {n1} ความอ่อนแอ และ {n2} จุดอ่อน",
     "Segments start evenly distributed between {m1}, {m2}, and {m3}.": "แต่ละส่วนเริ่มด้วย {m1}, {m2} และ {m3} กระจายเท่าๆ กัน",
-    "Share Knowledge cards come from your character's card pool using regular encounter rarity odds (without the rare pity timer). Cards will never be offered upgraded.": "การ์ดจากแบ่งปันความรู้มาจากกลุ่มการ์ดของตัวละครคุณ โดยใช้โอกาสความหายากเดียวกับรางวัลการต่อสู้ปกติ (ไม่ใช้ระบบการันตีการ์ดหายาก) จะไม่มีการเสนอการ์ดที่พัฒนาแล้ว",
+    "Share Knowledge cards come from your character's card pool using regular encounter rarity odds (without the rare pity timer). They're only offered upgraded by relics that upgrade cards you gain (Silver Crucible, Molten Egg, Toxic Egg, Frozen Egg).": "การ์ดจากแบ่งปันความรู้มาจากกลุ่มการ์ดของตัวละครคุณ โดยใช้โอกาสความหายากเดียวกับรางวัลการต่อสู้ปกติ (ไม่ใช้ระบบการันตีการ์ดหายาก) การ์ดจะถูกเสนอแบบพัฒนาแล้วก็ต่อเมื่อมีเครื่องรางที่พัฒนาการ์ดที่คุณได้รับเท่านั้น (Silver Crucible, ไข่ร้อนระอุ, ไข่พิษ, ไข่แช่แข็ง)",
     "Shuffle {n1} Beckon into discard": "สับเรียกหา {n1} ใบเข้ากองทิ้ง",
     "Shuffle {n1} Beckon into draw": "สับเรียกหา {n1} ใบเข้ากองจั่ว",
     "Shuffle {n1} Burns into discard": "สับเผาไหม้ {n1} ใบเข้ากองทิ้ง",

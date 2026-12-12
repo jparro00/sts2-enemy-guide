@@ -853,7 +853,7 @@
     "Reward includes three card rewards, each containing {n1} common/uncommon/rare cards.": "Die Belohnung umfasst drei Kartenbelohnungen mit je {n1} gewöhnlichen/ungewöhnlichen/seltenen Karten.",
     "Sapping: Apply {n1} Weak and {n2} Vulnerable": "Schwächend: Wende {n1} Schwach und {n2} Verwundbar an",
     "Segments start evenly distributed between {m1}, {m2}, and {m3}.": "Segmente beginnen gleichmäßig verteilt auf {m1}, {m2} und {m3}.",
-    "Share Knowledge cards come from your character's card pool using regular encounter rarity odds (without the rare pity timer). Cards will never be offered upgraded.": "Die Karten von „Wissen teilen“ stammen aus dem Kartenpool deines Charakters, mit den normalen Seltenheitschancen von Begegnungen (ohne den Pity-Timer für seltene Karten). Die Karten werden nie verbessert angeboten.",
+    "Share Knowledge cards come from your character's card pool using regular encounter rarity odds (without the rare pity timer). They're only offered upgraded by relics that upgrade cards you gain (Silver Crucible, Molten Egg, Toxic Egg, Frozen Egg).": "Die Karten von „Wissen teilen“ stammen aus dem Kartenpool deines Charakters, mit den normalen Seltenheitschancen von Begegnungen (ohne den Pity-Timer für seltene Karten). Verbessert angeboten werden sie nur durch Relikte, die erhaltene Karten verbessern (Silbertiegel, Geschmolzenes Ei, Toxisches Ei, Gefrorenes Ei).",
     "Shuffle {n1} Beckon into discard": "Mischt {n1} Locken in deinen Abwurfstapel",
     "Shuffle {n1} Beckon into draw": "Mischt {n1} Locken in deinen Nachziehstapel",
     "Shuffle {n1} Burns into discard": "Mischt {n1} Verbrennungen in deinen Abwurfstapel",

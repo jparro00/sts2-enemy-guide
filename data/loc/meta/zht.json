@@ -5187,19 +5187,23 @@
     "at": "2026-11-16"
    }
   },
-  "text:Share Knowledge cards come from your character's card pool using regular encounter rarity odds (without the rare pity timer). Cards will never be offered upgraded.": {
-   "text": "「分享知識」提供的牌來自你角色的卡池，並採用一般遭遇戰的稀有度機率（不採用稀有牌保底機制）。提供的牌絕不會是已升級的。",
+  "text:Share Knowledge cards come from your character's card pool using regular encounter rarity odds (without the rare pity timer). They're only offered upgraded by relics that upgrade cards you gain (Silver Crucible, Molten Egg, Toxic Egg, Frozen Egg).": {
+   "text": "「分享知識」提供的牌來自你角色的卡池，並採用一般遭遇戰的稀有度機率（不採用稀有牌保底機制）。只有會升級你所獲得卡牌的遺物（白銀坩堝、熔火之蛋、毒素之蛋、冰凍之蛋）才會讓提供的牌是已升級的。",
    "by": "engine",
    "engine": "claude-code",
    "model": "claude-opus-5-5",
-   "at": "2026-11-22",
+   "at": "2026-12-12",
    "page": "event brain_leech",
    "terms": {
-    "events:BRAIN_LEECH.pages.INITIAL.options.SHARE_KNOWLEDGE.title": "分享知識"
+    "events:BRAIN_LEECH.pages.INITIAL.options.SHARE_KNOWLEDGE.title": "分享知識",
+    "relics:SILVER_CRUCIBLE.title": "白銀坩堝",
+    "relics:FROZEN_EGG.title": "冰凍之蛋",
+    "relics:MOLTEN_EGG.title": "熔火之蛋",
+    "relics:TOXIC_EGG.title": "毒素之蛋"
    },
    "review": {
-    "text": "「分享知識」提供的牌來自你角色的卡池，並採用一般遭遇戰的稀有度機率（不採用稀有牌保底機制）。提供的牌絕不會是已升級的。",
-    "back": "The cards offered by 'Share Knowledge' come from your character's card pool, and use the rarity probabilities of a normal encounter/combat (the rare-card pity mechanism is not used). The offered cards are never already upgraded.",
+    "text": "「分享知識」提供的牌來自你角色的卡池，並採用一般遭遇戰的稀有度機率（不採用稀有牌保底機制）。只有會升級你所獲得卡牌的遺物（白銀坩堝、熔火之蛋、毒素之蛋、冰凍之蛋）才會讓提供的牌是已升級的。",
+    "back": "The cards offered by \"Share Knowledge\" come from your character's card pool and use the rarity probabilities of a general encounter combat (does not use the rare-card pity mechanism). Only relics that upgrade the cards you obtain (Silver Crucible, Molten Fire Egg, Toxin Egg, Ice-Frozen Egg) make the offered cards already upgraded.",
     "verdict": "ok",
     "backBy": {
      "engine": "claude-code",
@@ -5210,7 +5214,7 @@
      "engine": "claude-code",
      "model": "claude-opus-5-5"
     },
-    "at": "2026-11-22"
+    "at": "2026-12-12"
    }
   },
   "text:Shuffle {n1} Beckon into discard": {

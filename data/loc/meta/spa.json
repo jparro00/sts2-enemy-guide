@@ -5187,19 +5187,23 @@
     "at": "2026-11-16"
    }
   },
-  "text:Share Knowledge cards come from your character's card pool using regular encounter rarity odds (without the rare pity timer). Cards will never be offered upgraded.": {
-   "text": "Las cartas de Compartir conocimiento proceden del conjunto de cartas de tu personaje con las probabilidades de rareza de un combate normal (sin el aumento progresivo de probabilidad de cartas raras). Las cartas nunca se ofrecen mejoradas.",
+  "text:Share Knowledge cards come from your character's card pool using regular encounter rarity odds (without the rare pity timer). They're only offered upgraded by relics that upgrade cards you gain (Silver Crucible, Molten Egg, Toxic Egg, Frozen Egg).": {
+   "text": "Las cartas de Compartir conocimiento proceden del conjunto de cartas de tu personaje con las probabilidades de rareza de un combate normal (sin el aumento progresivo de probabilidad de cartas raras). Solo se ofrecen mejoradas gracias a reliquias que mejoran las cartas que consigues (Crisol de plata, Huevo fundido, Huevo tóxico, Huevo congelado).",
    "by": "engine",
    "engine": "claude-code",
    "model": "claude-opus-5-5",
-   "at": "2026-11-22",
+   "at": "2026-12-12",
    "page": "event brain_leech",
    "terms": {
-    "events:BRAIN_LEECH.pages.INITIAL.options.SHARE_KNOWLEDGE.title": "Compartir conocimiento"
+    "events:BRAIN_LEECH.pages.INITIAL.options.SHARE_KNOWLEDGE.title": "Compartir conocimiento",
+    "relics:SILVER_CRUCIBLE.title": "Crisol de plata",
+    "relics:FROZEN_EGG.title": "Huevo congelado",
+    "relics:MOLTEN_EGG.title": "Huevo fundido",
+    "relics:TOXIC_EGG.title": "Huevo tóxico"
    },
    "review": {
-    "text": "Las cartas de Compartir conocimiento proceden del conjunto de cartas de tu personaje con las probabilidades de rareza de un combate normal (sin el aumento progresivo de probabilidad de cartas raras). Las cartas nunca se ofrecen mejoradas.",
-    "back": "The Share Knowledge cards come from your character's card set with the rarity probabilities of a normal combat (without the progressive increase in the probability of rare cards). The cards are never offered upgraded.",
+    "text": "Las cartas de Compartir conocimiento proceden del conjunto de cartas de tu personaje con las probabilidades de rareza de un combate normal (sin el aumento progresivo de probabilidad de cartas raras). Solo se ofrecen mejoradas gracias a reliquias que mejoran las cartas que consigues (Crisol de plata, Huevo fundido, Huevo tóxico, Huevo congelado).",
+    "back": "The cards of Share Knowledge come from your character's card pool with the rarity odds of a normal combat (without the progressive increase in probability of rare cards). They are only offered upgraded thanks to relics that upgrade the cards you get (Silver Crucible, Molten Egg, Toxic Egg, Frozen Egg).",
     "verdict": "ok",
     "backBy": {
      "engine": "claude-code",
@@ -5210,7 +5214,7 @@
      "engine": "claude-code",
      "model": "claude-opus-5-5"
     },
-    "at": "2026-11-22"
+    "at": "2026-12-12"
    }
   },
   "text:Shuffle {n1} Beckon into discard": {

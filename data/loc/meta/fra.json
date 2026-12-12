@@ -5187,19 +5187,23 @@
     "at": "2026-11-16"
    }
   },
-  "text:Share Knowledge cards come from your character's card pool using regular encounter rarity odds (without the rare pity timer). Cards will never be offered upgraded.": {
-   "text": "Les cartes de Partager la connaissance proviennent de la réserve de cartes de votre personnage, avec les chances de rareté d'une rencontre normale (sans le compteur de pitié des cartes rares). Les cartes ne sont jamais proposées améliorées.",
+  "text:Share Knowledge cards come from your character's card pool using regular encounter rarity odds (without the rare pity timer). They're only offered upgraded by relics that upgrade cards you gain (Silver Crucible, Molten Egg, Toxic Egg, Frozen Egg).": {
+   "text": "Les cartes de Partager la connaissance proviennent de la réserve de cartes de votre personnage, avec les chances de rareté d'une rencontre normale (sans le compteur de pitié des cartes rares). Elles ne sont proposées améliorées que grâce aux reliques qui améliorent les cartes que vous obtenez (Creuset en argent, Œuf en fusion, Œuf toxique, Œuf gelé).",
    "by": "engine",
    "engine": "claude-code",
    "model": "claude-opus-5-5",
-   "at": "2026-11-22",
+   "at": "2026-12-12",
    "page": "event brain_leech",
    "terms": {
-    "events:BRAIN_LEECH.pages.INITIAL.options.SHARE_KNOWLEDGE.title": "Partager la connaissance"
+    "events:BRAIN_LEECH.pages.INITIAL.options.SHARE_KNOWLEDGE.title": "Partager la connaissance",
+    "relics:SILVER_CRUCIBLE.title": "Creuset en argent",
+    "relics:FROZEN_EGG.title": "Œuf gelé",
+    "relics:MOLTEN_EGG.title": "Œuf en fusion",
+    "relics:TOXIC_EGG.title": "Œuf toxique"
    },
    "review": {
-    "text": "Les cartes de Partager la connaissance proviennent de la réserve de cartes de votre personnage, avec les chances de rareté d'une rencontre normale (sans le compteur de pitié des cartes rares). Les cartes ne sont jamais proposées améliorées.",
-    "back": "The cards from Share Knowledge come from your character's card reserve (pool), with the rarity chances of a normal encounter (without the rare-card pity counter). The cards are never offered upgraded.",
+    "text": "Les cartes de Partager la connaissance proviennent de la réserve de cartes de votre personnage, avec les chances de rareté d'une rencontre normale (sans le compteur de pitié des cartes rares). Elles ne sont proposées améliorées que grâce aux reliques qui améliorent les cartes que vous obtenez (Creuset en argent, Œuf en fusion, Œuf toxique, Œuf gelé).",
+    "back": "The cards of Share Knowledge come from your character's card pool, with the rarity chances of a normal encounter (without the pity counter for rare cards). They are only offered upgraded thanks to relics that upgrade the cards you obtain (Silver Crucible, Molten Egg, Toxic Egg, Frozen Egg).",
     "verdict": "ok",
     "backBy": {
      "engine": "claude-code",
@@ -5210,7 +5214,7 @@
      "engine": "claude-code",
      "model": "claude-opus-5-5"
     },
-    "at": "2026-11-22"
+    "at": "2026-12-12"
    }
   },
   "text:Shuffle {n1} Beckon into discard": {
