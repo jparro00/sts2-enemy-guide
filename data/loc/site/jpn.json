@@ -222,8 +222,8 @@
       "text": "パネルの外をクリックすると閉じる"
     },
     "mod_calc_damage": {
-      "en": "Calculate damage",
-      "text": "ダメージを計算"
+      "en": "Calculate damage (experimental)",
+      "text": "ダメージを計算（実験的）"
     },
     "mod_click_opens": {
       "en": "Open an enemy when you click it",
