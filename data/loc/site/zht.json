@@ -222,8 +222,8 @@
       "text": "點擊面板外部時關閉面板"
     },
     "mod_calc_damage": {
-      "en": "Calculate damage",
-      "text": "計算傷害"
+      "en": "Calculate damage (experimental)",
+      "text": "計算傷害（實驗性）"
     },
     "mod_click_opens": {
       "en": "Open an enemy when you click it",
