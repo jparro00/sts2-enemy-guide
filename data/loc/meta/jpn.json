@@ -10587,15 +10587,15 @@
    }
   },
   "ui:mod_calc_damage": {
-   "text": "ダメージを計算",
-   "en": "Calculate damage",
+   "text": "ダメージを計算（実験的）",
+   "en": "Calculate damage (experimental)",
    "by": "engine",
    "engine": "claude-code",
    "model": "claude-opus-5-5",
    "at": "2026-12-12",
    "review": {
-    "text": "ダメージを計算",
-    "back": "Calculate damage",
+    "text": "ダメージを計算（実験的）",
+    "back": "Calculate damage (experimental)",
     "verdict": "ok",
     "backBy": {
      "engine": "claude-code",

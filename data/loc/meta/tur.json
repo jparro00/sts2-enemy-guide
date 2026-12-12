@@ -10587,15 +10587,15 @@
    }
   },
   "ui:mod_calc_damage": {
-   "text": "Hasarı hesapla",
-   "en": "Calculate damage",
+   "text": "Hasarı hesapla (deneysel)",
+   "en": "Calculate damage (experimental)",
    "by": "engine",
    "engine": "claude-code",
    "model": "claude-opus-5-5",
    "at": "2026-12-12",
    "review": {
-    "text": "Hasarı hesapla",
-    "back": "Calculate the damage",
+    "text": "Hasarı hesapla (deneysel)",
+    "back": "Calculate the damage (experimental)",
     "verdict": "ok",
     "backBy": {
      "engine": "claude-code",

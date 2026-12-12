@@ -10587,15 +10587,15 @@
    }
   },
   "ui:mod_calc_damage": {
-   "text": "Calculer les dégâts",
-   "en": "Calculate damage",
+   "text": "Calculer les dégâts (expérimental)",
+   "en": "Calculate damage (experimental)",
    "by": "engine",
    "engine": "claude-code",
    "model": "claude-opus-5-5",
    "at": "2026-12-12",
    "review": {
-    "text": "Calculer les dégâts",
-    "back": "Calculate the damage",
+    "text": "Calculer les dégâts (expérimental)",
+    "back": "Calculate the damage (experimental)",
     "verdict": "ok",
     "backBy": {
      "engine": "claude-code",

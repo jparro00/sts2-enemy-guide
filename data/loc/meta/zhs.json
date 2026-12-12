@@ -10587,15 +10587,15 @@
    }
   },
   "ui:mod_calc_damage": {
-   "text": "计算伤害",
-   "en": "Calculate damage",
+   "text": "计算伤害（实验性）",
+   "en": "Calculate damage (experimental)",
    "by": "engine",
    "engine": "claude-code",
    "model": "claude-opus-5-5",
    "at": "2026-12-12",
    "review": {
-    "text": "计算伤害",
-    "back": "Calculate damage",
+    "text": "计算伤害（实验性）",
+    "back": "Calculate damage (experimental)",
     "verdict": "ok",
     "backBy": {
      "engine": "claude-code",

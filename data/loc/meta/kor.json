@@ -10587,15 +10587,15 @@
    }
   },
   "ui:mod_calc_damage": {
-   "text": "피해량 계산",
-   "en": "Calculate damage",
+   "text": "피해량 계산 (실험적)",
+   "en": "Calculate damage (experimental)",
    "by": "engine",
    "engine": "claude-code",
    "model": "claude-opus-5-5",
    "at": "2026-12-12",
    "review": {
-    "text": "피해량 계산",
-    "back": "Damage amount calculation",
+    "text": "피해량 계산 (실험적)",
+    "back": "Damage amount calculation (experimental)",
     "verdict": "ok",
     "backBy": {
      "engine": "claude-code",
