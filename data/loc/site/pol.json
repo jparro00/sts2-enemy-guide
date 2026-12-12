@@ -222,8 +222,8 @@
       "text": "Zamykaj panel po kliknięciu poza nim"
     },
     "mod_calc_damage": {
-      "en": "Calculate damage",
-      "text": "Obliczaj obrażenia"
+      "en": "Calculate damage (experimental)",
+      "text": "Obliczaj obrażenia (eksperymentalne)"
     },
     "mod_click_opens": {
       "en": "Open an enemy when you click it",

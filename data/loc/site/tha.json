@@ -222,8 +222,8 @@
       "text": "ปิดแผงเมื่อคลิกด้านนอก"
     },
     "mod_calc_damage": {
-      "en": "Calculate damage",
-      "text": "คำนวณความเสียหาย"
+      "en": "Calculate damage (experimental)",
+      "text": "คำนวณความเสียหาย (ทดลอง)"
     },
     "mod_click_opens": {
       "en": "Open an enemy when you click it",

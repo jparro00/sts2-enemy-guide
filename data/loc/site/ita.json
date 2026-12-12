@@ -222,8 +222,8 @@
       "text": "Chiude il pannello con un clic all'esterno"
     },
     "mod_calc_damage": {
-      "en": "Calculate damage",
-      "text": "Calcola danno"
+      "en": "Calculate damage (experimental)",
+      "text": "Calcola danno (sperimentale)"
     },
     "mod_click_opens": {
       "en": "Open an enemy when you click it",

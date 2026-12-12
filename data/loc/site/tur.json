@@ -222,8 +222,8 @@
       "text": "Dışına tıklanınca paneli kapat"
     },
     "mod_calc_damage": {
-      "en": "Calculate damage",
-      "text": "Hasarı hesapla"
+      "en": "Calculate damage (experimental)",
+      "text": "Hasarı hesapla (deneysel)"
     },
     "mod_click_opens": {
       "en": "Open an enemy when you click it",

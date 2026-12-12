@@ -222,8 +222,8 @@
       "text": "Fecha o painel ao clicar fora dele"
     },
     "mod_calc_damage": {
-      "en": "Calculate damage",
-      "text": "Calcular dano"
+      "en": "Calculate damage (experimental)",
+      "text": "Calcular dano (experimental)"
     },
     "mod_click_opens": {
       "en": "Open an enemy when you click it",
