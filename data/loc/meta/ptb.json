@@ -9349,15 +9349,15 @@
    }
   },
   "ui:mod_calc_damage": {
-   "text": "Calcular dano",
-   "en": "Calculate damage",
+   "text": "Calcular dano (experimental)",
+   "en": "Calculate damage (experimental)",
    "by": "engine",
    "engine": "claude-code",
    "model": "claude-opus-5-5",
    "at": "2026-12-12",
    "review": {
-    "text": "Calcular dano",
-    "back": "Calculate damage",
+    "text": "Calcular dano (experimental)",
+    "back": "Calculate damage (experimental)",
     "verdict": "ok",
     "backBy": {
      "engine": "claude-code",

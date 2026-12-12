@@ -9349,15 +9349,15 @@
    }
   },
   "ui:mod_calc_damage": {
-   "text": "Hitung kerusakan",
-   "en": "Calculate damage",
+   "text": "Hitung kerusakan (eksperimental)",
+   "en": "Calculate damage (experimental)",
    "by": "engine",
    "engine": "claude-code",
    "model": "claude-opus-5-5",
    "at": "2026-12-12",
    "review": {
-    "text": "Hitung kerusakan",
-    "back": "Calculate damage",
+    "text": "Hitung kerusakan (eksperimental)",
+    "back": "Calculate damage (experimental) [\"kerusakan\" = damage in the sense of breakage/harm]",
     "verdict": "ok",
     "backBy": {
      "engine": "claude-code",

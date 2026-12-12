@@ -9349,15 +9349,15 @@
    }
   },
   "ui:mod_calc_damage": {
-   "text": "Рассчитывать урон",
-   "en": "Calculate damage",
+   "text": "Рассчитывать урон (экспериментально)",
+   "en": "Calculate damage (experimental)",
    "by": "engine",
    "engine": "claude-code",
    "model": "claude-opus-5-5",
    "at": "2026-12-12",
    "review": {
-    "text": "Рассчитывать урон",
-    "back": "Calculate damage (imperfective infinitive: to be calculating damage)",
+    "text": "Рассчитывать урон (экспериментально)",
+    "back": "Calculate damage (experimentally) [imperfective verb, adverb form]",
     "verdict": "ok",
     "backBy": {
      "engine": "claude-code",

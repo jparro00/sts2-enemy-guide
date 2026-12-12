@@ -9349,15 +9349,15 @@
    }
   },
   "ui:mod_calc_damage": {
-   "text": "Obliczaj obrażenia",
-   "en": "Calculate damage",
+   "text": "Obliczaj obrażenia (funkcja eksperymentalna)",
+   "en": "Calculate damage (experimental)",
    "by": "engine",
    "engine": "claude-code",
    "model": "claude-opus-5-5",
    "at": "2026-12-12",
    "review": {
-    "text": "Obliczaj obrażenia",
-    "back": "Calculate damage (imperfective imperative: keep calculating / calculate damage as a setting)",
+    "text": "Obliczaj obrażenia (funkcja eksperymentalna)",
+    "back": "Calculate damage (experimental feature)",
     "verdict": "ok",
     "backBy": {
      "engine": "claude-code",
