@@ -6202,19 +6202,23 @@
     "at": "2026-11-16"
    }
   },
-  "text:Share Knowledge cards come from your character's card pool using regular encounter rarity odds (without the rare pity timer). Cards will never be offered upgraded.": {
-   "text": "As cartas de Compartilhar Conhecimento vêm do conjunto de cartas do seu personagem, com as chances de raridade de um encontro normal (sem o aumento progressivo de chance de cartas raras). As cartas nunca são oferecidas aprimoradas.",
+  "text:Share Knowledge cards come from your character's card pool using regular encounter rarity odds (without the rare pity timer). They're only offered upgraded by relics that upgrade cards you gain (Silver Crucible, Molten Egg, Toxic Egg, Frozen Egg).": {
+   "text": "As cartas de Compartilhar Conhecimento vêm do conjunto de cartas do seu personagem, com as chances de raridade de um encontro normal (sem o aumento progressivo de chance de cartas raras). Elas só são oferecidas aprimoradas por relíquias que aprimoram as cartas que você obtém (Crisol de Prata, Ovo Fundido, Ovo Tóxico, Ovo Congelado).",
    "by": "engine",
    "engine": "claude-code",
    "model": "claude-opus-5-5",
-   "at": "2026-11-22",
+   "at": "2026-12-12",
    "page": "event brain_leech",
    "terms": {
-    "events:BRAIN_LEECH.pages.INITIAL.options.SHARE_KNOWLEDGE.title": "Compartilhar Conhecimento"
+    "events:BRAIN_LEECH.pages.INITIAL.options.SHARE_KNOWLEDGE.title": "Compartilhar Conhecimento",
+    "relics:SILVER_CRUCIBLE.title": "Crisol de Prata",
+    "relics:FROZEN_EGG.title": "Ovo Congelado",
+    "relics:MOLTEN_EGG.title": "Ovo Fundido",
+    "relics:TOXIC_EGG.title": "Ovo Tóxico"
    },
    "review": {
-    "text": "As cartas de Compartilhar Conhecimento vêm do conjunto de cartas do seu personagem, com as chances de raridade de um encontro normal (sem o aumento progressivo de chance de cartas raras). As cartas nunca são oferecidas aprimoradas.",
-    "back": "The Share Knowledge cards come from your character's card set, with the rarity chances of a normal encounter (without the progressive increase in the chance of rare cards). The cards are never offered upgraded.",
+    "text": "As cartas de Compartilhar Conhecimento vêm do conjunto de cartas do seu personagem, com as chances de raridade de um encontro normal (sem o aumento progressivo de chance de cartas raras). Elas só são oferecidas aprimoradas por relíquias que aprimoram as cartas que você obtém (Crisol de Prata, Ovo Fundido, Ovo Tóxico, Ovo Congelado).",
+    "back": "The cards of Share Knowledge come from your character's card pool, with the rarity chances of a normal encounter (without the progressive increase in chance for rare cards). They are only offered upgraded by relics that upgrade the cards you obtain (Silver Crucible, Molten Egg, Toxic Egg, Frozen Egg).",
     "verdict": "ok",
     "backBy": {
      "engine": "claude-code",
@@ -6225,7 +6229,7 @@
      "engine": "claude-code",
      "model": "claude-opus-5-5"
     },
-    "at": "2026-11-22"
+    "at": "2026-12-12"
    }
   },
   "text:Shuffle {n1} Beckon into discard": {

@@ -6144,19 +6144,22 @@
     "at": "2026-11-16"
    }
   },
-  "text:Share Knowledge cards come from your character's card pool using regular encounter rarity odds (without the rare pity timer). Cards will never be offered upgraded.": {
-   "text": "การ์ดจากแบ่งปันความรู้มาจากกลุ่มการ์ดของตัวละครคุณ โดยใช้โอกาสความหายากเดียวกับรางวัลการต่อสู้ปกติ (ไม่ใช้ระบบการันตีการ์ดหายาก) จะไม่มีการเสนอการ์ดที่พัฒนาแล้ว",
+  "text:Share Knowledge cards come from your character's card pool using regular encounter rarity odds (without the rare pity timer). They're only offered upgraded by relics that upgrade cards you gain (Silver Crucible, Molten Egg, Toxic Egg, Frozen Egg).": {
+   "text": "การ์ดจากแบ่งปันความรู้มาจากกลุ่มการ์ดของตัวละครคุณ โดยใช้โอกาสความหายากเดียวกับรางวัลการต่อสู้ปกติ (ไม่ใช้ระบบการันตีการ์ดหายาก) การ์ดจะถูกเสนอแบบพัฒนาแล้วก็ต่อเมื่อมีเครื่องรางที่พัฒนาการ์ดที่คุณได้รับเท่านั้น (Silver Crucible, ไข่ร้อนระอุ, ไข่พิษ, ไข่แช่แข็ง)",
    "by": "engine",
    "engine": "claude-code",
    "model": "claude-opus-5-5",
-   "at": "2026-11-22",
+   "at": "2026-12-12",
    "page": "event brain_leech",
    "terms": {
-    "events:BRAIN_LEECH.pages.INITIAL.options.SHARE_KNOWLEDGE.title": "แบ่งปันความรู้"
+    "events:BRAIN_LEECH.pages.INITIAL.options.SHARE_KNOWLEDGE.title": "แบ่งปันความรู้",
+    "relics:FROZEN_EGG.title": "ไข่แช่แข็ง",
+    "relics:MOLTEN_EGG.title": "ไข่ร้อนระอุ",
+    "relics:TOXIC_EGG.title": "ไข่พิษ"
    },
    "review": {
-    "text": "การ์ดจากแบ่งปันความรู้มาจากกลุ่มการ์ดของตัวละครคุณ โดยใช้โอกาสความหายากเดียวกับรางวัลการต่อสู้ปกติ (ไม่ใช้ระบบการันตีการ์ดหายาก) จะไม่มีการเสนอการ์ดที่พัฒนาแล้ว",
-    "back": "Cards from Share Knowledge come from your character's card group (pool), using the same rarity chances as normal combat rewards (not using the rare-card guarantee system). There will be no offering of already-upgraded cards.",
+    "text": "การ์ดจากแบ่งปันความรู้มาจากกลุ่มการ์ดของตัวละครคุณ โดยใช้โอกาสความหายากเดียวกับรางวัลการต่อสู้ปกติ (ไม่ใช้ระบบการันตีการ์ดหายาก) การ์ดจะถูกเสนอแบบพัฒนาแล้วก็ต่อเมื่อมีเครื่องรางที่พัฒนาการ์ดที่คุณได้รับเท่านั้น (Silver Crucible, ไข่ร้อนระอุ, ไข่พิษ, ไข่แช่แข็ง)",
+    "back": "The cards from Share Knowledge come from your character's card pool, using the same rarity chances as a normal combat reward (does not use the rare-card guarantee system). The cards are offered upgraded only when there is a relic that upgrades the cards you receive (Silver Crucible, Scorching Egg, Poison Egg, Frozen Egg).",
     "verdict": "ok",
     "backBy": {
      "engine": "claude-code",
@@ -6167,7 +6170,7 @@
      "engine": "claude-code",
      "model": "claude-opus-5-5"
     },
-    "at": "2026-11-22"
+    "at": "2026-12-12"
    }
   },
   "text:Shuffle {n1} Beckon into discard": {

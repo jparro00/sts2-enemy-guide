@@ -6202,19 +6202,23 @@
     "at": "2026-11-16"
    }
   },
-  "text:Share Knowledge cards come from your character's card pool using regular encounter rarity odds (without the rare pity timer). Cards will never be offered upgraded.": {
-   "text": "Die Karten von „Wissen teilen“ stammen aus dem Kartenpool deines Charakters, mit den normalen Seltenheitschancen von Begegnungen (ohne den Pity-Timer für seltene Karten). Die Karten werden nie verbessert angeboten.",
+  "text:Share Knowledge cards come from your character's card pool using regular encounter rarity odds (without the rare pity timer). They're only offered upgraded by relics that upgrade cards you gain (Silver Crucible, Molten Egg, Toxic Egg, Frozen Egg).": {
+   "text": "Die Karten von „Wissen teilen“ stammen aus dem Kartenpool deines Charakters, mit den normalen Seltenheitschancen von Begegnungen (ohne den Pity-Timer für seltene Karten). Verbessert angeboten werden sie nur durch Relikte, die erhaltene Karten verbessern (Silbertiegel, Geschmolzenes Ei, Toxisches Ei, Gefrorenes Ei).",
    "by": "engine",
    "engine": "claude-code",
    "model": "claude-opus-5-5",
-   "at": "2026-11-22",
+   "at": "2026-12-12",
    "page": "event brain_leech",
    "terms": {
-    "events:BRAIN_LEECH.pages.INITIAL.options.SHARE_KNOWLEDGE.title": "Wissen teilen"
+    "events:BRAIN_LEECH.pages.INITIAL.options.SHARE_KNOWLEDGE.title": "Wissen teilen",
+    "relics:SILVER_CRUCIBLE.title": "Silbertiegel",
+    "relics:FROZEN_EGG.title": "Gefrorenes Ei",
+    "relics:MOLTEN_EGG.title": "Geschmolzenes Ei",
+    "relics:TOXIC_EGG.title": "Toxisches Ei"
    },
    "review": {
-    "text": "Die Karten von „Wissen teilen“ stammen aus dem Kartenpool deines Charakters, mit den normalen Seltenheitschancen von Begegnungen (ohne den Pity-Timer für seltene Karten). Die Karten werden nie verbessert angeboten.",
-    "back": "The cards from 'Share Knowledge' come from your character's card pool, with the normal rarity chances of encounters (without the pity timer for rare cards). The cards are never offered upgraded.",
+    "text": "Die Karten von „Wissen teilen“ stammen aus dem Kartenpool deines Charakters, mit den normalen Seltenheitschancen von Begegnungen (ohne den Pity-Timer für seltene Karten). Verbessert angeboten werden sie nur durch Relikte, die erhaltene Karten verbessern (Silbertiegel, Geschmolzenes Ei, Toxisches Ei, Gefrorenes Ei).",
+    "back": "The cards from \"Share Knowledge\" come from your character's card pool, with the normal rarity chances of encounters (without the pity timer for rare cards). They are offered upgraded only through relics that upgrade obtained cards (Silver Crucible, Molten Egg, Toxic Egg, Frozen Egg).",
     "verdict": "ok",
     "backBy": {
      "engine": "claude-code",
@@ -6225,7 +6229,7 @@
      "engine": "claude-code",
      "model": "claude-opus-5-5"
     },
-    "at": "2026-11-22"
+    "at": "2026-12-12"
    }
   },
   "text:Shuffle {n1} Beckon into discard": {
