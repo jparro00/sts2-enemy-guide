@@ -893,7 +893,7 @@
     "Reward includes three card rewards, each containing {n1} common/uncommon/rare cards.": "보상으로 카드 보상 3번이 주어지며, 각각 일반/고급/희귀 카드 {n1}장으로 구성됩니다.",
     "Sapping: Apply {n1} Weak and {n2} Vulnerable": "탈력: 약화를 {n1}, 취약을 {n2} 부여합니다",
     "Segments start evenly distributed between {m1}, {m2}, and {m3}.": "마디들은 {m1}, {m2}, {m3}에 고르게 나뉘어 시작합니다.",
-    "Share Knowledge cards come from your character's card pool using regular encounter rarity odds (without the rare pity timer). Cards will never be offered upgraded.": "'지식을 공유한다'의 카드는 일반 전투의 희귀도 확률에 따라 캐릭터의 카드 풀에서 나옵니다(희귀 카드 확률 보정 미적용). 카드는 강화된 상태로 제시되지 않습니다.",
+    "Share Knowledge cards come from your character's card pool using regular encounter rarity odds (without the rare pity timer). They're only offered upgraded by relics that upgrade cards you gain (Silver Crucible, Molten Egg, Toxic Egg, Frozen Egg).": "'지식을 공유한다'의 카드는 일반 전투의 희귀도 확률에 따라 캐릭터의 카드 풀에서 나옵니다(희귀 카드 확률 보정 미적용). 획득하는 카드를 강화하는 유물(은 도가니, 녹아내린 알, 유독성 알, 얼어붙은 알)이 있을 때만 강화된 상태로 제시됩니다.",
     "Shuffle {n1} Beckon into discard": "버린 카드 더미에 유인 {n1}장 섞어 넣기",
     "Shuffle {n1} Beckon into draw": "뽑을 카드 더미에 유인 {n1}장 섞어 넣기",
     "Shuffle {n1} Burns into discard": "버린 카드 더미에 화상 {n1}장 섞어 넣기",

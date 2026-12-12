@@ -893,7 +893,7 @@
     "Reward includes three card rewards, each containing {n1} common/uncommon/rare cards.": "奖励包含三次卡牌奖励，每次包含{n1}张普通/罕见/稀有牌。",
     "Sapping: Apply {n1} Weak and {n2} Vulnerable": "削弱：给予{n1}层虚弱和{n2}层易伤",
     "Segments start evenly distributed between {m1}, {m2}, and {m3}.": "各体节的首个行动在{m1}、{m2}和{m3}之间平均分配。",
-    "Share Knowledge cards come from your character's card pool using regular encounter rarity odds (without the rare pity timer). Cards will never be offered upgraded.": "分享知识提供的牌来自你角色的卡池，按普通战斗的稀有度概率生成（不使用稀有牌保底机制）。提供的牌永远不会是升级过的。",
+    "Share Knowledge cards come from your character's card pool using regular encounter rarity odds (without the rare pity timer). They're only offered upgraded by relics that upgrade cards you gain (Silver Crucible, Molten Egg, Toxic Egg, Frozen Egg).": "分享知识提供的牌来自你角色的卡池，按普通战斗的稀有度概率生成（不使用稀有牌保底机制）。只有会升级你获得的牌的遗物（白银熔炉、熔火之蛋、毒素之蛋、冻结之蛋）才会让提供的牌是升级过的。",
     "Shuffle {n1} Beckon into discard": "将{n1}张呼唤洗入弃牌堆",
     "Shuffle {n1} Beckon into draw": "将{n1}张呼唤洗入抽牌堆",
     "Shuffle {n1} Burns into discard": "将{n1}张灼伤洗入弃牌堆",

@@ -6202,19 +6202,23 @@
     "at": "2026-11-16"
    }
   },
-  "text:Share Knowledge cards come from your character's card pool using regular encounter rarity odds (without the rare pity timer). Cards will never be offered upgraded.": {
-   "text": "Карты варианта «Поделиться знаниями» берутся из набора карт вашего персонажа с обычными шансами редкости, как после боя (без учета счетчика гарантии редкой карты). Улучшенные карты не предлагаются никогда.",
+  "text:Share Knowledge cards come from your character's card pool using regular encounter rarity odds (without the rare pity timer). They're only offered upgraded by relics that upgrade cards you gain (Silver Crucible, Molten Egg, Toxic Egg, Frozen Egg).": {
+   "text": "Карты варианта «Поделиться знаниями» берутся из набора карт вашего персонажа с обычными шансами редкости, как после боя (без учета счетчика гарантии редкой карты). Улучшенными они предлагаются только благодаря реликвиям, улучшающим получаемые карты («Серебрянное горнило», «Раскаленное яйцо», «Ядовитое яйцо», «Замерзшее яйцо»).",
    "by": "engine",
    "engine": "claude-code",
    "model": "claude-opus-5-5",
-   "at": "2026-11-22",
+   "at": "2026-12-12",
    "page": "event brain_leech",
    "terms": {
-    "events:BRAIN_LEECH.pages.INITIAL.options.SHARE_KNOWLEDGE.title": "Поделиться знаниями"
+    "events:BRAIN_LEECH.pages.INITIAL.options.SHARE_KNOWLEDGE.title": "Поделиться знаниями",
+    "relics:SILVER_CRUCIBLE.title": "Серебрянное горнило",
+    "relics:FROZEN_EGG.title": "Замерзшее яйцо",
+    "relics:MOLTEN_EGG.title": "Раскаленное яйцо",
+    "relics:TOXIC_EGG.title": "Ядовитое яйцо"
    },
    "review": {
-    "text": "Карты варианта «Поделиться знаниями» берутся из набора карт вашего персонажа с обычными шансами редкости, как после боя (без учета счетчика гарантии редкой карты). Улучшенные карты не предлагаются никогда.",
-    "back": "The cards of the 'Share Knowledge' option are taken from your character's card set with the usual rarity chances, as after a combat (without counting the rare-card guarantee counter). Upgraded cards are never offered.",
+    "text": "Карты варианта «Поделиться знаниями» берутся из набора карт вашего персонажа с обычными шансами редкости, как после боя (без учета счетчика гарантии редкой карты). Улучшенными они предлагаются только благодаря реликвиям, улучшающим получаемые карты («Серебрянное горнило», «Раскаленное яйцо», «Ядовитое яйцо», «Замерзшее яйцо»).",
+    "back": "The cards of the option \"Share knowledge\" are taken from your character's card set with the usual rarity chances, as after a combat (without counting the rare-card guarantee counter). They are offered upgraded only thanks to relics that upgrade the cards you receive (\"Silver Crucible\", \"Red-Hot Egg\", \"Poisonous Egg\", \"Frozen Egg\").",
     "verdict": "ok",
     "backBy": {
      "engine": "claude-code",
@@ -6225,7 +6229,7 @@
      "engine": "claude-code",
      "model": "claude-opus-5-5"
     },
-    "at": "2026-11-22"
+    "at": "2026-12-12"
    }
   },
   "text:Shuffle {n1} Beckon into discard": {
