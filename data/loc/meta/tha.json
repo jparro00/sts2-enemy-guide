@@ -10489,15 +10489,15 @@
    }
   },
   "ui:mod_calc_damage": {
-   "text": "คำนวณความเสียหาย",
-   "en": "Calculate damage",
+   "text": "คำนวณความเสียหาย (ทดลอง)",
+   "en": "Calculate damage (experimental)",
    "by": "engine",
    "engine": "claude-code",
    "model": "claude-opus-5-5",
    "at": "2026-12-12",
    "review": {
-    "text": "คำนวณความเสียหาย",
-    "back": "Calculate damage",
+    "text": "คำนวณความเสียหาย (ทดลอง)",
+    "back": "Calculate damage (trial/experimental)",
     "verdict": "ok",
     "backBy": {
      "engine": "claude-code",
