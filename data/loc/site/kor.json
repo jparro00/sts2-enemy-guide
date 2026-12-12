@@ -521,6 +521,10 @@
       "en": "Already seen",
       "text": "이미 조우함"
     },
+    "mod_simple": {
+      "en": "Simplified view",
+      "text": "간단히 보기"
+    },
     "mod_update": {
       "en": "Mod update available",
       "text": "모드 업데이트 가능"

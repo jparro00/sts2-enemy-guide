@@ -521,6 +521,10 @@
       "en": "Already seen",
       "text": "Sudah ditemui"
     },
+    "mod_simple": {
+      "en": "Simplified view",
+      "text": "Tampilan sederhana"
+    },
     "mod_update": {
       "en": "Mod update available",
       "text": "Pembaruan mod tersedia"

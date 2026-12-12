@@ -12368,6 +12368,29 @@
     "at": "2026-11-26"
    }
   },
+  "ui:mod_simple": {
+   "text": "Vereinfachte Ansicht",
+   "en": "Simplified view",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-12-12",
+   "review": {
+    "text": "Vereinfachte Ansicht",
+    "back": "Simplified view",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-12-12"
+   }
+  },
   "ui:mod_update": {
    "text": "Mod-Update verfügbar",
    "en": "Mod update available",
