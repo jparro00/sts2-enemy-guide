@@ -4696,29 +4696,6 @@
     "at": "2026-11-16"
    }
   },
-  "text:Player must choose one of two debuffs:": {
-   "text": "ผู้เล่นต้องเลือกผลผิดปกติ 1 จาก 2 อย่าง:",
-   "by": "engine",
-   "engine": "claude-code",
-   "model": "claude-opus-5-5",
-   "at": "2026-11-16",
-   "page": "encounter knowledge-demon",
-   "review": {
-    "text": "ผู้เล่นต้องเลือกผลผิดปกติ 1 จาก 2 อย่าง:",
-    "back": "The player must choose 1 of 2 debuffs (lit. 'abnormal effects'):",
-    "verdict": "ok",
-    "backBy": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5",
-     "translator": ""
-    },
-    "judge": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5"
-    },
-    "at": "2026-11-16"
-   }
-  },
   "text:Positions {n1} & {n2} start {m1}, positions {n3} & {n4} start {m2}.": {
    "text": "ตำแหน่งที่ {n1} และ {n2} เริ่มด้วย {m1} ตำแหน่งที่ {n3} และ {n4} เริ่มด้วย {m2}",
    "by": "engine",
@@ -7601,75 +7578,6 @@
     "at": "2026-11-16"
    }
   },
-  "text:{n1}nd choice: {p1} {n2} or {p2}": {
-   "text": "ตัวเลือกที่ {n1}: {p1} {n2} หรือ {p2}",
-   "by": "engine",
-   "engine": "claude-code",
-   "model": "claude-opus-5-5",
-   "at": "2026-11-16",
-   "page": "encounter knowledge-demon",
-   "review": {
-    "text": "ตัวเลือกที่ {n1}: {p1} {n2} หรือ {p2}",
-    "back": "Option {n1}: {p1} {n2} or {p2}",
-    "verdict": "ok",
-    "backBy": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5",
-     "translator": ""
-    },
-    "judge": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5"
-    },
-    "at": "2026-11-16"
-   }
-  },
-  "text:{n1}rd Choice: {p1} {n2} or {p2}": {
-   "text": "ตัวเลือกที่ {n1}: {p1} {n2} หรือ {p2}",
-   "by": "engine",
-   "engine": "claude-code",
-   "model": "claude-opus-5-5",
-   "at": "2026-11-16",
-   "page": "encounter knowledge-demon",
-   "review": {
-    "text": "ตัวเลือกที่ {n1}: {p1} {n2} หรือ {p2}",
-    "back": "Option {n1}: {p1} {n2} or {p2}",
-    "verdict": "ok",
-    "backBy": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5",
-     "translator": ""
-    },
-    "judge": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5"
-    },
-    "at": "2026-11-16"
-   }
-  },
-  "text:{n1}st choice: {p1} {n2} or {p2}": {
-   "text": "ตัวเลือกที่ {n1}: {p1} {n2} หรือ {p2}",
-   "by": "engine",
-   "engine": "claude-code",
-   "model": "claude-opus-5-5",
-   "at": "2026-11-16",
-   "page": "encounter knowledge-demon",
-   "review": {
-    "text": "ตัวเลือกที่ {n1}: {p1} {n2} หรือ {p2}",
-    "back": "Option {n1}: {p1} {n2} or {p2}",
-    "verdict": "ok",
-    "backBy": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5",
-     "translator": ""
-    },
-    "judge": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5"
-    },
-    "at": "2026-11-16"
-   }
-  },
   "text:{n1}st starts randomly, each subsequent starts at the next point in the cycle.": {
    "text": "ตัวที่ {n1} เริ่มแบบสุ่ม ตัวถัดๆ ไปจะเริ่มที่ท่าถัดไปในรอบ",
    "by": "engine",
@@ -7901,6 +7809,29 @@
      "model": "claude-opus-5-5"
     },
     "at": "2026-11-16"
+   }
+  },
+  "text:{p1} {n1} or {p2}": {
+   "text": "{p1} {n1} หรือ {p2}",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-12-15",
+   "page": "encounter knowledge-demon",
+   "review": {
+    "text": "{p1} {n1} หรือ {p2}",
+    "back": "{p1} {n1} or {p2}",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-12-15"
    }
   },
   "text:~{n1}% chance.": {

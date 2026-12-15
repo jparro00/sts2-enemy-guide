@@ -237,7 +237,7 @@ rocket,Precision Beam,Damage 18 (20),,attack,,PRECISION_BEAM_MOVE
 rocket,Charge Up,{strength} 2 (3),,buff,,CHARGE_UP_MOVE
 rocket,Laser,Damage 31 (35),,attack,,LASER_MOVE
 rocket,Recharge,Pass turn,,sleeping,,RECHARGE_MOVE
-knowledge-demon,Curse of Knowledge,Player must choose one of two debuffs:; 1st choice: {disintegration} 6 or {mind_rot}; 2nd choice: {disintegration} 7 or {sloth}; 3rd Choice: {disintegration} 8 or {waste_away},,debuff,,CURSE_OF_KNOWLEDGE_MOVE
+knowledge-demon,Curse of Knowledge,{disintegration|icon} 6 or {mind_rot}; {disintegration|icon} 7 or {sloth}; {disintegration|icon} 8 or {waste_away},,debuff,,CURSE_OF_KNOWLEDGE_MOVE
 knowledge-demon,Slap,Damage 17 (18),,attack,,SLAP_MOVE
 knowledge-demon,Knowledge Overwhelming,Damage 8x3 (9x3),,multi_attack,,KNOWLEDGE_OVERWHELMING_MOVE
 knowledge-demon,Ponder,Damage 11 (13); Heal 30*; Gain 2 (3) {strength},,"attack, heal, buff",,PONDER_MOVE

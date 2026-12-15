@@ -36,6 +36,7 @@ Parsing is a hand-rolled CSV parser (`js/csv-parser.js`): first row is the heade
 ## Inline micro-syntax (inside cell text)
 
 - `{power_key}` — power reference → icon + name + tooltip from `powers.csv`. Unknown keys render as literal text.
+  - `{power_key|icon}` — the icon and tooltip without the name, where the name would crowd a narrow cell (Curse of Knowledge: `{disintegration|icon} 6 or {mind_rot}`). A one-digit amount right after it gets a figure space so such lines line up. It translates as the same `{p1}` template as `{power_key}`.
 - `<Move Name>` — move reference with tooltip. **Must start with a capital letter** (that's how the regex avoids HTML tags). Only resolves for moves of the same enemy.
   - `<Move Name|plain>` — the move's name (translated) as plain text: a mention rather than a reference, no highlight or tooltip (a pattern's condition line: "After 3 stacks of Personal Hive: `<Pheromone Spit|plain>` gains 2 Strength instead."). It translates as the same `{m1}` template as `<Move Name>`.
 - `N (M)` — base value with Ascension value in parens, e.g. `Deal 8 (10) damage`. Multiplayer scaling rewrites both numbers; scalable `{power} N (M)` values scale only when the power's `ScalesInMultiplayer` is true.

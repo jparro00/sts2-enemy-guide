@@ -4726,29 +4726,6 @@
     "at": "2026-11-16"
    }
   },
-  "text:Player must choose one of two debuffs:": {
-   "text": "플레이어는 두 해로운 효과 중 하나를 선택해야 합니다:",
-   "by": "engine",
-   "engine": "claude-code",
-   "model": "claude-opus-5-5",
-   "at": "2026-11-16",
-   "page": "encounter knowledge-demon",
-   "review": {
-    "text": "플레이어는 두 해로운 효과 중 하나를 선택해야 합니다:",
-    "back": "The player must choose one of two harmful effects:",
-    "verdict": "ok",
-    "backBy": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5",
-     "translator": ""
-    },
-    "judge": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5"
-    },
-    "at": "2026-11-16"
-   }
-  },
   "text:Positions {n1} & {n2} start {m1}, positions {n3} & {n4} start {m2}.": {
    "text": "{n1}번과 {n2}번 위치는 {m1}(으)로, {n3}번과 {n4}번 위치는 {m2}(으)로 시작합니다.",
    "by": "engine",
@@ -7657,75 +7634,6 @@
     "at": "2026-11-16"
    }
   },
-  "text:{n1}nd choice: {p1} {n2} or {p2}": {
-   "text": "{n1}번째 선택: {p1} {n2} 또는 {p2}",
-   "by": "engine",
-   "engine": "claude-code",
-   "model": "claude-opus-5-5",
-   "at": "2026-11-16",
-   "page": "encounter knowledge-demon",
-   "review": {
-    "text": "{n1}번째 선택: {p1} {n2} 또는 {p2}",
-    "back": "{n1}th choice: {n2} {p1} or {p2}",
-    "verdict": "ok",
-    "backBy": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5",
-     "translator": ""
-    },
-    "judge": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5"
-    },
-    "at": "2026-11-16"
-   }
-  },
-  "text:{n1}rd Choice: {p1} {n2} or {p2}": {
-   "text": "{n1}번째 선택: {p1} {n2} 또는 {p2}",
-   "by": "engine",
-   "engine": "claude-code",
-   "model": "claude-opus-5-5",
-   "at": "2026-11-16",
-   "page": "encounter knowledge-demon",
-   "review": {
-    "text": "{n1}번째 선택: {p1} {n2} 또는 {p2}",
-    "back": "{n1}th choice: {n2} {p1} or {p2}",
-    "verdict": "ok",
-    "backBy": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5",
-     "translator": ""
-    },
-    "judge": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5"
-    },
-    "at": "2026-11-16"
-   }
-  },
-  "text:{n1}st choice: {p1} {n2} or {p2}": {
-   "text": "{n1}번째 선택: {p1} {n2} 또는 {p2}",
-   "by": "engine",
-   "engine": "claude-code",
-   "model": "claude-opus-5-5",
-   "at": "2026-11-16",
-   "page": "encounter knowledge-demon",
-   "review": {
-    "text": "{n1}번째 선택: {p1} {n2} 또는 {p2}",
-    "back": "{n1}th choice: {n2} {p1} or {p2}",
-    "verdict": "ok",
-    "backBy": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5",
-     "translator": ""
-    },
-    "judge": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5"
-    },
-    "at": "2026-11-16"
-   }
-  },
   "text:{n1}st starts randomly, each subsequent starts at the next point in the cycle.": {
    "text": "{n1}번째는 무작위로 시작하며, 이후 각각은 순환의 다음 지점에서 시작합니다.",
    "by": "engine",
@@ -7960,6 +7868,29 @@
      "model": "claude-opus-5-5"
     },
     "at": "2026-11-16"
+   }
+  },
+  "text:{p1} {n1} or {p2}": {
+   "text": "{p1} {n1} 또는 {p2}",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-12-15",
+   "page": "encounter knowledge-demon",
+   "review": {
+    "text": "{p1} {n1} 또는 {p2}",
+    "back": "{p1} {n1} or {p2}",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-12-15"
    }
   },
   "text:~{n1}% chance.": {

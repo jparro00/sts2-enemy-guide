@@ -4726,29 +4726,6 @@
     "at": "2026-11-16"
    }
   },
-  "text:Player must choose one of two debuffs:": {
-   "text": "O jogador deve escolher um de dois efeitos negativos:",
-   "by": "engine",
-   "engine": "claude-code",
-   "model": "claude-opus-5-5",
-   "at": "2026-11-16",
-   "page": "encounter knowledge-demon",
-   "review": {
-    "text": "O jogador deve escolher um de dois efeitos negativos:",
-    "back": "The player must choose one of two negative effects:",
-    "verdict": "ok",
-    "backBy": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5",
-     "translator": ""
-    },
-    "judge": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5"
-    },
-    "at": "2026-11-16"
-   }
-  },
   "text:Positions {n1} & {n2} start {m1}, positions {n3} & {n4} start {m2}.": {
    "text": "As posições {n1} e {n2} começam com {m1}; as posições {n3} e {n4}, com {m2}.",
    "by": "engine",
@@ -7657,75 +7634,6 @@
     "at": "2026-11-16"
    }
   },
-  "text:{n1}nd choice: {p1} {n2} or {p2}": {
-   "text": "{n1}ª escolha: {p1} {n2} ou {p2}",
-   "by": "engine",
-   "engine": "claude-code",
-   "model": "claude-opus-5-5",
-   "at": "2026-11-16",
-   "page": "encounter knowledge-demon",
-   "review": {
-    "text": "{n1}ª escolha: {p1} {n2} ou {p2}",
-    "back": "{n1}th choice: {p1} {n2} or {p2}",
-    "verdict": "ok",
-    "backBy": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5",
-     "translator": ""
-    },
-    "judge": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5"
-    },
-    "at": "2026-11-16"
-   }
-  },
-  "text:{n1}rd Choice: {p1} {n2} or {p2}": {
-   "text": "{n1}ª Escolha: {p1} {n2} ou {p2}",
-   "by": "engine",
-   "engine": "claude-code",
-   "model": "claude-opus-5-5",
-   "at": "2026-11-16",
-   "page": "encounter knowledge-demon",
-   "review": {
-    "text": "{n1}ª Escolha: {p1} {n2} ou {p2}",
-    "back": "{n1}th Choice: {p1} {n2} or {p2}",
-    "verdict": "ok",
-    "backBy": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5",
-     "translator": ""
-    },
-    "judge": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5"
-    },
-    "at": "2026-11-16"
-   }
-  },
-  "text:{n1}st choice: {p1} {n2} or {p2}": {
-   "text": "{n1}ª escolha: {p1} {n2} ou {p2}",
-   "by": "engine",
-   "engine": "claude-code",
-   "model": "claude-opus-5-5",
-   "at": "2026-11-16",
-   "page": "encounter knowledge-demon",
-   "review": {
-    "text": "{n1}ª escolha: {p1} {n2} ou {p2}",
-    "back": "{n1}th choice: {p1} {n2} or {p2}",
-    "verdict": "ok",
-    "backBy": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5",
-     "translator": ""
-    },
-    "judge": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5"
-    },
-    "at": "2026-11-16"
-   }
-  },
   "text:{n1}st starts randomly, each subsequent starts at the next point in the cycle.": {
    "text": "O {n1}º começa aleatoriamente, e cada um dos seguintes começa no próximo ponto do ciclo.",
    "by": "engine",
@@ -7960,6 +7868,29 @@
      "model": "claude-opus-5-5"
     },
     "at": "2026-11-16"
+   }
+  },
+  "text:{p1} {n1} or {p2}": {
+   "text": "{p1} {n1} ou {p2}",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-12-15",
+   "page": "encounter knowledge-demon",
+   "review": {
+    "text": "{p1} {n1} ou {p2}",
+    "back": "{p1} {n1} or {p2}",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-12-15"
    }
   },
   "text:~{n1}% chance.": {

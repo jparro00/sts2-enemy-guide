@@ -268,8 +268,9 @@ const allEvents = inCtx(`(() => {
   // Soft checks: unresolved {power} and <Move> references render as plain text
   const checkRefs = (owner, enemyKey, text) => {
     if (!text) return;
-    for (const [, k] of text.matchAll(/\{(\w+)\}/g)) {
+    for (const [, k, option] of text.matchAll(/\{(\w+)(?:\|(\w+))?\}/g)) {
       if (!powerKeySet.has(k)) warnings.push(`${owner}: unresolved power ref {${k}}`);
+      if (option !== undefined && option !== 'icon') warnings.push(`${owner}: {${k}|${option}}: unknown option (only |icon)`);
     }
     if (enemyKey) {
       for (const [, full] of text.matchAll(/<([A-Z][^>]*)>/g)) {
