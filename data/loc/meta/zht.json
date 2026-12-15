@@ -5744,29 +5744,6 @@
     "at": "2026-11-16"
    }
   },
-  "text:Player must choose one of two debuffs:": {
-   "text": "玩家必須從兩種弱化效果中選擇一種：",
-   "by": "engine",
-   "engine": "claude-code",
-   "model": "claude-opus-5-5",
-   "at": "2026-11-16",
-   "page": "encounter knowledge-demon",
-   "review": {
-    "text": "玩家必須從兩種弱化效果中選擇一種：",
-    "back": "The player must choose one of two debuffs:",
-    "verdict": "ok",
-    "backBy": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5",
-     "translator": ""
-    },
-    "judge": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5"
-    },
-    "at": "2026-11-16"
-   }
-  },
   "text:Positions {n1} & {n2} start {m1}, positions {n3} & {n4} start {m2}.": {
    "text": "第 {n1}、{n2} 位以{m1}開場，第 {n3}、{n4} 位以{m2}開場。",
    "by": "engine",
@@ -8826,52 +8803,6 @@
     "at": "2026-11-16"
    }
   },
-  "text:{n1}nd choice: {p1} {n2} or {p2}": {
-   "text": "第 {n1} 次選擇：{p1} {n2} 或{p2}",
-   "by": "engine",
-   "engine": "claude-code",
-   "model": "claude-opus-5-5",
-   "at": "2026-11-16",
-   "page": "encounter knowledge-demon",
-   "review": {
-    "text": "第 {n1} 次選擇：{p1} {n2} 或{p2}",
-    "back": "Choice #{n1}: {p1} {n2} or {p2}",
-    "verdict": "ok",
-    "backBy": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5",
-     "translator": ""
-    },
-    "judge": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5"
-    },
-    "at": "2026-11-16"
-   }
-  },
-  "text:{n1}rd Choice: {p1} {n2} or {p2}": {
-   "text": "第 {n1} 次選擇：{p1} {n2} 或{p2}",
-   "by": "engine",
-   "engine": "claude-code",
-   "model": "claude-opus-5-5",
-   "at": "2026-11-16",
-   "page": "encounter knowledge-demon",
-   "review": {
-    "text": "第 {n1} 次選擇：{p1} {n2} 或{p2}",
-    "back": "Choice #{n1}: {p1} {n2} or {p2}",
-    "verdict": "ok",
-    "backBy": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5",
-     "translator": ""
-    },
-    "judge": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5"
-    },
-    "at": "2026-11-16"
-   }
-  },
   "text:{n1}rd follower opens with {m1}.": {
    "text": "第 {n1} 名信徒以{m1}開場。",
    "by": "engine",
@@ -8882,29 +8813,6 @@
    "review": {
     "text": "第 {n1} 名信徒以{m1}開場。",
     "back": "Cultist #{n1} (the {n1}th believer) opens with {m1}.",
-    "verdict": "ok",
-    "backBy": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5",
-     "translator": ""
-    },
-    "judge": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5"
-    },
-    "at": "2026-11-16"
-   }
-  },
-  "text:{n1}st choice: {p1} {n2} or {p2}": {
-   "text": "第 {n1} 次選擇：{p1} {n2} 或{p2}",
-   "by": "engine",
-   "engine": "claude-code",
-   "model": "claude-opus-5-5",
-   "at": "2026-11-16",
-   "page": "encounter knowledge-demon",
-   "review": {
-    "text": "第 {n1} 次選擇：{p1} {n2} 或{p2}",
-    "back": "Choice #{n1}: {p1} {n2} or {p2}",
     "verdict": "ok",
     "backBy": {
      "engine": "claude-code",
@@ -9175,6 +9083,29 @@
      "model": "claude-opus-5-5"
     },
     "at": "2026-11-16"
+   }
+  },
+  "text:{p1} {n1} or {p2}": {
+   "text": "{p1} {n1} 或 {p2}",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-12-15",
+   "page": "encounter knowledge-demon",
+   "review": {
+    "text": "{p1} {n1} 或 {p2}",
+    "back": "{p1} {n1} or {p2}",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-12-15"
    }
   },
   "text:{p1}, {p2} {n1} and {p3} {n2}": {

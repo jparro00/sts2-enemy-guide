@@ -62,7 +62,7 @@ function scaleEffects(text) {
   const scalableKeys = Object.keys(powersRef).filter(k => powersRef[k].scalesInMultiplayer);
   if (scalableKeys.length === 0) return text;
   const keyPattern = scalableKeys.map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|');
-  const re = new RegExp(`(\\{(${keyPattern})\\})\\s*(\\d+(?:\\s*\\(\\d+\\))?)`, 'g');
+  const re = new RegExp(`(\\{(${keyPattern})(?:\\|icon)?\\})\\s*(\\d+(?:\\s*\\(\\d+\\))?)`, 'g');
   return text.replace(re, (match, tag, key, nums) => {
     const scaleFn = powerScaleFn(key);
     const scaled = nums.replace(/\d+/g, n => scaleFn(parseInt(n, 10)));
@@ -308,12 +308,16 @@ function renderMoveRefs(text, enemyKey, marked) {
 function renderPowerRefs(text, enemyKey, marked) {
   // First handle move refs (with enemy context for tooltips), then power refs
   let result = renderMoveRefs(text, enemyKey, marked);
-  result = result.replace(/\{(\w+)\}/g, (match, key) => {
+  // {power|icon}: the icon without the name. A one-digit amount right after it gets a figure space, so lines
+  // like Curse of Knowledge's "{disintegration|icon} 8 or …" / "… 10 or …" line up
+  result = result.replace(/(\{\w+\|icon\} )(\d)(?= \p{L})/gu, '$1$2 ');
+  result = result.replace(/\{(\w+)(\|icon)?\}/g, (match, key, iconOnly) => {
     const ref = powersRef[key];
     if (!ref) return match;
     const name = powerName(key);
     const tooltip = ref.desc ? `<span class="power-tooltip">${renderInline(powerDesc(key))}</span>` : '';
-    return `<span class="power-ref"><img class="power-icon-inline" src="media/powers/${ref.image}" alt="${name}" onerror="this.style.display='none'"><span class="starts-with-power">${name}</span>${tooltip}</span>`;
+    const label = iconOnly ? '' : `<span class="starts-with-power">${name}</span>`;
+    return `<span class="power-ref"><img class="power-icon-inline" src="media/powers/${ref.image}" alt="${name}" onerror="this.style.display='none'">${label}${tooltip}</span>`;
   });
   return result;
 }

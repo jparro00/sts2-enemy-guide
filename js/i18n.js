@@ -409,7 +409,7 @@ function withTxSource(source, draw) {
 // covers every cell worded the same, and the values, which ascension, Dread and player count rewrite before
 // this runs, pass through untouched.
 const TX_NUM = String.raw`\d+(?:x(?:\d+|N))?(?:\s*-\s*\d+(?:x(?:\d+|N))?)?`;
-const TX_RE = new RegExp(String.raw`<([A-Z][^>]*)>|\{(\w+)\}|(${TX_NUM}(?:\s*\((?:A8 )?${TX_NUM}\))?)`, 'g');
+const TX_RE = new RegExp(String.raw`<([A-Z][^>]*)>|\{(\w+)(?:\|icon)?\}|(${TX_NUM}(?:\s*\((?:A8 )?${TX_NUM}\))?)`, 'g');
 
 function txTemplate(text) {
   const args = { m: [], p: [], n: [] };
