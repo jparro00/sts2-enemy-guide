@@ -5744,29 +5744,6 @@
     "at": "2026-11-16"
    }
   },
-  "text:Player must choose one of two debuffs:": {
-   "text": "Oyuncu iki güçsüzleştirmeden birini seçmek zorundadır:",
-   "by": "engine",
-   "engine": "claude-code",
-   "model": "claude-opus-5-5",
-   "at": "2026-11-16",
-   "page": "encounter knowledge-demon",
-   "review": {
-    "text": "Oyuncu iki güçsüzleştirmeden birini seçmek zorundadır:",
-    "back": "The player must choose one of two debuffs:",
-    "verdict": "ok",
-    "backBy": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5",
-     "translator": ""
-    },
-    "judge": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5"
-    },
-    "at": "2026-11-16"
-   }
-  },
   "text:Positions {n1} & {n2} start {m1}, positions {n3} & {n4} start {m2}.": {
    "text": "{n1}. ve {n2}. sıradakiler {m1} ile, {n3}. ve {n4}. sıradakiler {m2} ile başlar.",
    "by": "engine",
@@ -8826,52 +8803,6 @@
     "at": "2026-11-16"
    }
   },
-  "text:{n1}nd choice: {p1} {n2} or {p2}": {
-   "text": "{n1}. seçim: {p1} {n2} veya {p2}",
-   "by": "engine",
-   "engine": "claude-code",
-   "model": "claude-opus-5-5",
-   "at": "2026-11-16",
-   "page": "encounter knowledge-demon",
-   "review": {
-    "text": "{n1}. seçim: {p1} {n2} veya {p2}",
-    "back": "Choice {n1}: {p1} {n2} or {p2}",
-    "verdict": "ok",
-    "backBy": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5",
-     "translator": ""
-    },
-    "judge": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5"
-    },
-    "at": "2026-11-16"
-   }
-  },
-  "text:{n1}rd Choice: {p1} {n2} or {p2}": {
-   "text": "{n1}. Seçim: {p1} {n2} veya {p2}",
-   "by": "engine",
-   "engine": "claude-code",
-   "model": "claude-opus-5-5",
-   "at": "2026-11-16",
-   "page": "encounter knowledge-demon",
-   "review": {
-    "text": "{n1}. Seçim: {p1} {n2} veya {p2}",
-    "back": "Choice {n1}: {p1} {n2} or {p2}",
-    "verdict": "ok",
-    "backBy": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5",
-     "translator": ""
-    },
-    "judge": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5"
-    },
-    "at": "2026-11-16"
-   }
-  },
   "text:{n1}rd follower opens with {m1}.": {
    "text": "{n1}. Kabile Üyesi {m1} ile başlar.",
    "by": "engine",
@@ -8882,29 +8813,6 @@
    "review": {
     "text": "{n1}. Kabile Üyesi {m1} ile başlar.",
     "back": "Tribe Member {n1} starts with {m1}.",
-    "verdict": "ok",
-    "backBy": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5",
-     "translator": ""
-    },
-    "judge": {
-     "engine": "claude-code",
-     "model": "claude-opus-5-5"
-    },
-    "at": "2026-11-16"
-   }
-  },
-  "text:{n1}st choice: {p1} {n2} or {p2}": {
-   "text": "{n1}. seçim: {p1} {n2} veya {p2}",
-   "by": "engine",
-   "engine": "claude-code",
-   "model": "claude-opus-5-5",
-   "at": "2026-11-16",
-   "page": "encounter knowledge-demon",
-   "review": {
-    "text": "{n1}. seçim: {p1} {n2} veya {p2}",
-    "back": "Choice {n1}: {p1} {n2} or {p2}",
     "verdict": "ok",
     "backBy": {
      "engine": "claude-code",
@@ -9175,6 +9083,29 @@
      "model": "claude-opus-5-5"
     },
     "at": "2026-11-16"
+   }
+  },
+  "text:{p1} {n1} or {p2}": {
+   "text": "{p1} {n1} veya {p2}",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-12-15",
+   "page": "encounter knowledge-demon",
+   "review": {
+    "text": "{p1} {n1} veya {p2}",
+    "back": "{p1} {n1} or {p2}",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-12-15"
    }
   },
   "text:{p1}, {p2} {n1} and {p3} {n2}": {
