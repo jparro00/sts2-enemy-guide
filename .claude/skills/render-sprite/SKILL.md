@@ -113,6 +113,12 @@ canvas.save('media/enemies/{key}.webp', 'WEBP', quality=90)
 
 Read and display the saved webp so the user can visually inspect it.
 
+## Half-Size Monsters
+
+Crop-to-fit makes every sprite fill its tile, so a small variant looks as big as its medium one. After rendering
+these, shrink the sprite to half size with its feet on the same line (scale 0.5 about the content's bottom centre,
+same canvas): Leaf Slime (S) `leaf-slime-small`, Twig Slime (S) `twig-slime-small`.
+
 ## Multi-Track Monsters
 
 Some monsters need a `--track1=` overlay animation to look correct. Auto-apply these:
