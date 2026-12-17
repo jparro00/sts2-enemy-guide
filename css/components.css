@@ -201,6 +201,9 @@
 .dread-value {
   color: var(--dread-bright);
   font-weight: 600;
+  /* Segoe UI's semibold 1 is narrower than its other digits; the regular weight's are all one width. Curse of
+     Knowledge's Dread "8 or" / "10 or" lines up only with them alike (the 8 padded by a figure space) */
+  font-variant-numeric: tabular-nums;
 }
 .dread-notes {
   border-left: 2px solid var(--dread);
