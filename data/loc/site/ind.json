@@ -956,6 +956,7 @@
     "Weights:": "Bobot:",
     "When allies ≤ {n1}: Chooses randomly from {m1}, {m2}.": "Saat sekutu ≤ {n1}: Memilih secara acak dari {m1}, {m2}.",
     "When allies ≥ {n1}: Always uses {m1}.": "Saat sekutu ≥ {n1}: Selalu menggunakan {m1}.",
+    "When an ally dies, this creature gains [blue]{n1}[/blue] [gold]Strength[/gold] and [blue]{n2}[/blue] [gold]Block[/gold].": "Saat seorang teman mati, makhluk ini mendapatkan [blue]{n1}[/blue] [gold]Kekuatan[/gold] dan [blue]{n2}[/blue] [gold]Blok[/gold].",
     "When killed, summons {n1} Sneaky Gremlin and {n2} Fat Gremlin (they start stunned).": "Saat dibunuh, memanggil {n1} Tuyul Cerdik dan {n2} Tuyul Gemuk (mereka mulai dalam keadaan Linglung).",
     "When killed: Revives after {n1} turn with {n2} HP and continues from next move.": "Saat dibunuh: Hidup kembali setelah {n1} giliran dengan {n2} HP dan melanjutkan dari gerakan berikutnya.",
     "When killed: Revives next turn in Stage {n1}.": "Saat dibunuh: Hidup kembali giliran berikutnya di Tahap {n1}.",

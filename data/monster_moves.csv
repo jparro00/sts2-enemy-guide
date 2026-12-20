@@ -101,8 +101,8 @@ owl-magistrate,Peck Assault,Damage 4x6,,multi_attack,,,,PECK_ASSAULT
 owl-magistrate,Judicial Flight,Gain {soar},,buff,,,,JUDICIAL_FLIGHT
 owl-magistrate,Verdict,Damage 33 (36); Apply 4 {vulnerable}; Lose {soar},,"attack, debuff",,,,VERDICT
 punch-construct,READY,{block} 10,,block,,,,READY_MOVE
-punch-construct,Strong Punch,Damage 14 (16),,attack,,,,STRONG_PUNCH_MOVE
 punch-construct,Fast Punch,Damage 5x2 (6x2); Apply 1 {frail},,"multi_attack, debuff",,,,FAST_PUNCH_MOVE
+punch-construct,Strong Punch,Damage 14 (16),,attack,,,,STRONG_PUNCH_MOVE
 ruby-raider-assassin,Killshot,Damage 10 (11),,attack,,,,KILLSHOT_MOVE
 ruby-raider-axe,Swing,Damage 5 (6); {block} 5 (6),,"attack, block",,,,SWING_1;SWING_2
 ruby-raider-axe,Big Swing,Damage 12 (13),,attack,,,,BIG_SWING

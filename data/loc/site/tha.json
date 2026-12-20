@@ -956,6 +956,7 @@
     "Weights:": "ค่าน้ำหนัก:",
     "When allies ≤ {n1}: Chooses randomly from {m1}, {m2}.": "เมื่อพันธมิตร ≤ {n1}: สุ่มเลือกจาก {m1}, {m2}",
     "When allies ≥ {n1}: Always uses {m1}.": "เมื่อพันธมิตร ≥ {n1}: ใช้ {m1} เสมอ",
+    "When an ally dies, this creature gains [blue]{n1}[/blue] [gold]Strength[/gold] and [blue]{n2}[/blue] [gold]Block[/gold].": "เมื่อพันธมิตรตาย สิ่งมีชีวิตนี้ได้รับ [blue]{n1}[/blue] [gold]ความแข็งแรง[/gold]และ [blue]{n2}[/blue] [gold]บล็อก[/gold]",
     "When killed, summons {n1} Sneaky Gremlin and {n2} Fat Gremlin (they start stunned).": "เมื่อถูกฆ่า จะอัญเชิญ Sneaky Gremlin {n1} ตัว และ Fat Gremlin {n2} ตัว (เริ่มต้นโดยติดสตัน)",
     "When killed: Revives after {n1} turn with {n2} HP and continues from next move.": "เมื่อถูกฆ่า: ฟื้นคืนชีพหลังผ่านไป {n1} เทิร์นโดยมี {n2} HP และใช้ท่าถัดไปต่อ",
     "When killed: Revives next turn in Stage {n1}.": "เมื่อถูกฆ่า: ฟื้นคืนชีพในเทิร์นถัดไปเป็นร่างที่ {n1}",

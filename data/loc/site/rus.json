@@ -956,6 +956,7 @@
     "Weights:": "Веса:",
     "When allies ≤ {n1}: Chooses randomly from {m1}, {m2}.": "Когда союзников ≤ {n1}: случайно {m1} или {m2}.",
     "When allies ≥ {n1}: Always uses {m1}.": "Когда союзников ≥ {n1}: всегда {m1}.",
+    "When an ally dies, this creature gains [blue]{n1}[/blue] [gold]Strength[/gold] and [blue]{n2}[/blue] [gold]Block[/gold].": "Получает [blue]{n1}[/blue] [gold]силы[/gold] и [blue]{n2}[/blue] [gold]защиты[/gold] при гибели союзника.",
     "When killed, summons {n1} Sneaky Gremlin and {n2} Fat Gremlin (they start stunned).": "После гибели призывает Коварного гремлина ×{n1} и Толстого гремлина ×{n2} (они начинают бой оглушенными).",
     "When killed: Revives after {n1} turn with {n2} HP and continues from next move.": "После гибели: возрождается с {n2} ОЗ (ходов до возрождения: {n1}) и продолжает со следующего действия.",
     "When killed: Revives next turn in Stage {n1}.": "После гибели: возрождается в следующем ходу на стадии {n1}.",

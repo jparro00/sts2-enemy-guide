@@ -956,6 +956,7 @@
     "Weights:": "Ağırlıklar:",
     "When allies ≤ {n1}: Chooses randomly from {m1}, {m2}.": "Müttefik sayısı ≤ {n1} iken: {m1}, {m2} arasından rastgele seçer.",
     "When allies ≥ {n1}: Always uses {m1}.": "Müttefik sayısı ≥ {n1} iken: Her zaman {m1} hamlesini kullanır.",
+    "When an ally dies, this creature gains [blue]{n1}[/blue] [gold]Strength[/gold] and [blue]{n2}[/blue] [gold]Block[/gold].": "Bir oyuncu öldüğünde bu yaratık [blue]{n1}[/blue] [gold]Kuvvet[/gold] ve [blue]{n2}[/blue] [gold]Blok[/gold] elde eder.",
     "When killed, summons {n1} Sneaky Gremlin and {n2} Fat Gremlin (they start stunned).": "Öldürüldüğünde {n1} Sinsi Gremlin ve {n2} Şişko Gremlin çağırır (sersemlemiş olarak başlarlar).",
     "When killed: Revives after {n1} turn with {n2} HP and continues from next move.": "Öldürüldüğünde: {n1} tur sonra {n2} CP ile dirilir ve sonraki hamleden devam eder.",
     "When killed: Revives next turn in Stage {n1}.": "Öldürüldüğünde: Sonraki tur {n1}. Aşama'da dirilir.",
