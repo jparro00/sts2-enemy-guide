@@ -916,6 +916,7 @@
     "Weights:": "가중치:",
     "When allies ≤ {n1}: Chooses randomly from {m1}, {m2}.": "아군이 {n1}체 이하일 때: {m1}, {m2} 중에서 무작위로 선택합니다.",
     "When allies ≥ {n1}: Always uses {m1}.": "아군이 {n1}체 이상일 때: 항상 {m1}을(를) 사용합니다.",
+    "When an ally dies, this creature gains [blue]{n1}[/blue] [gold]Strength[/gold] and [blue]{n2}[/blue] [gold]Block[/gold].": "아군이 죽을 시, 이 생물이 [gold]힘[/gold]을 [blue]{n1}[/blue], [gold]방어도[/gold]를 [blue]{n2}[/blue] 얻습니다.",
     "When killed, summons {n1} Sneaky Gremlin and {n2} Fat Gremlin (they start stunned).": "처치되면 교활한 그렘린 {n1}마리와 뚱뚱한 그렘린 {n2}마리를 소환합니다(기절한 상태로 시작).",
     "When killed: Revives after {n1} turn with {n2} HP and continues from next move.": "처치 시: {n1}턴 후 체력이 {n2}인 상태로 부활하며, 다음 행동부터 이어 갑니다.",
     "When killed: Revives next turn in Stage {n1}.": "처치 시: 다음 턴에 {n1}단계로 부활합니다.",

@@ -916,6 +916,7 @@
     "Weights:": "Gewichtung:",
     "When allies ≤ {n1}: Chooses randomly from {m1}, {m2}.": "Wenn Verbündete ≤ {n1}: Wählt zufällig aus {m1}, {m2}.",
     "When allies ≥ {n1}: Always uses {m1}.": "Wenn Verbündete ≥ {n1}: Setzt immer {m1} ein.",
+    "When an ally dies, this creature gains [blue]{n1}[/blue] [gold]Strength[/gold] and [blue]{n2}[/blue] [gold]Block[/gold].": "Wenn ein Verbündeter stirbt, erhält diese Kreatur [blue]{n1}[/blue] [gold]Stärke[/gold] und [blue]{n2}[/blue] [gold]Block[/gold].",
     "When killed, summons {n1} Sneaky Gremlin and {n2} Fat Gremlin (they start stunned).": "Beschwört beim Tod {n1} Schleichenden Gremlin und {n2} Fetten Gremlin (sie beginnen betäubt).",
     "When killed: Revives after {n1} turn with {n2} HP and continues from next move.": "Beim Tod: Belebt sich nach {n1} Zug mit {n2} TP wieder und macht mit der nächsten Aktion weiter.",
     "When killed: Revives next turn in Stage {n1}.": "Beim Tod: Belebt sich im nächsten Zug in Stufe {n1} wieder.",

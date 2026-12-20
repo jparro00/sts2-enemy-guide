@@ -6716,6 +6716,33 @@
     "at": "2026-11-16"
    }
   },
+  "text:When an ally dies, this creature gains [blue]{n1}[/blue] [gold]Strength[/gold] and [blue]{n2}[/blue] [gold]Block[/gold].": {
+   "text": "Получает [blue]{n1}[/blue] [gold]силы[/gold] и [blue]{n2}[/blue] [gold]защиты[/gold] при гибели союзника.",
+   "by": "engine",
+   "engine": "claude-code",
+   "model": "claude-opus-5-5",
+   "at": "2026-12-20",
+   "page": "encounter kaiser-crab",
+   "terms": {
+    "powers:STRENGTH_POWER.title": "Сила",
+    "static_hover_tips:BLOCK.title": "Защита"
+   },
+   "review": {
+    "text": "Получает [blue]{n1}[/blue] [gold]силы[/gold] и [blue]{n2}[/blue] [gold]защиты[/gold] при гибели союзника.",
+    "back": "Gains [blue]{n1}[/blue] [gold]strength[/gold] and [blue]{n2}[/blue] [gold]defense[/gold] upon the death of an ally.",
+    "verdict": "ok",
+    "backBy": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5",
+     "translator": ""
+    },
+    "judge": {
+     "engine": "claude-code",
+     "model": "claude-opus-5-5"
+    },
+    "at": "2026-12-20"
+   }
+  },
   "text:When killed, summons {n1} Sneaky Gremlin and {n2} Fat Gremlin (they start stunned).": {
    "text": "После гибели призывает Коварного гремлина ×{n1} и Толстого гремлина ×{n2} (они начинают бой оглушенными).",
    "by": "engine",

@@ -9,7 +9,7 @@ back_attack_left,Back Attack,back_attack_left_power.webp,Deals [blue]50%[/blue] 
 burrowed,Burrowed,burrowed_power.webp,[gold]Block[/gold] is not removed at the start of this creature's turn. [gold]Stunned[/gold] if all [gold]Block[/gold] is removed.,,BURROWED_POWER,
 chains_of_binding,Chains of Binding,chains_of_binding_power.webp,The first [blue]3[/blue] cards drawn each turn are Afflicted with [gold]Bound[/gold].,,CHAINS_OF_BINDING_POWER,Amount=3
 constrict,Constrict,constrict_power.webp,"While the Slithering Strangler is alive, at the end of your turn, take [blue]1[/blue] damage.",,CONSTRICT_POWER,
-crab_rage,Crab Rage,crab_rage_power.webp,"When an ally dies, this creature gains [blue]5[/blue] [gold]Strength[/gold] and [blue]99[/blue] [gold]Block[/gold].",,CRAB_RAGE_POWER,
+crab_rage,Crab Rage,crab_rage_power.webp,"When an ally dies, this creature gains [blue]6[/blue] [gold]Strength[/gold] and [blue]99[/blue] [gold]Block[/gold].",,CRAB_RAGE_POWER,
 curl_up,Curl Up,curl_up_power.webp,"When damaged, rolls up and gains block. (Once per combat)",true,CURL_UP_POWER,
 dampen,Dampen,dampen_power.webp,"While Magi Knight is alive, ALL your cards are [gold]Downgraded[/gold].",,DAMPEN_POWER,
 disintegration,Disintegration,disintegration_power.webp,"At the end of your turn, take [blue]X[/blue] damage.",,DISINTEGRATION_POWER,Amount=X

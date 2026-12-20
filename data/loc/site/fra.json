@@ -916,6 +916,7 @@
     "Weights:": "Pondérations :",
     "When allies ≤ {n1}: Chooses randomly from {m1}, {m2}.": "Avec {n1} alliés ou moins : choisit au hasard entre {m1} et {m2}.",
     "When allies ≥ {n1}: Always uses {m1}.": "Avec {n1} alliés ou plus : utilise toujours {m1}.",
+    "When an ally dies, this creature gains [blue]{n1}[/blue] [gold]Strength[/gold] and [blue]{n2}[/blue] [gold]Block[/gold].": "Lorsqu'un allié périt, cette créature gagne [blue]{n1}[/blue] de [gold]Force[/gold] et [blue]{n2}[/blue] d'[gold]Armure[/gold].",
     "When killed, summons {n1} Sneaky Gremlin and {n2} Fat Gremlin (they start stunned).": "À sa mort, invoque {n1} Diablotin sournois et {n2} Gros diablotin (ils commencent étourdis).",
     "When killed: Revives after {n1} turn with {n2} HP and continues from next move.": "À sa mort : revient à la vie après {n1} tour avec {n2} PV et reprend à l'action suivante.",
     "When killed: Revives next turn in Stage {n1}.": "À sa mort : revient à la vie au tour suivant au stade {n1}.",
